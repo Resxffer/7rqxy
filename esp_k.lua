@@ -1,2 +1,1955 @@
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local CoreGui = game:GetService("CoreGui")
+local UserInputService = game:GetService("UserInputService")
+local HttpService = game:GetService("HttpService")
+local TweenService = game:GetService("TweenService")
+local Lighting = game:GetService("Lighting")
+local TeleportService = game:GetService("TeleportService")
+local LocalPlayer = Players.LocalPlayer
+local Camera = workspace.CurrentCamera
 
-return({h=function(...)return{[1]={...},[0b10]=select("#",...)}end,function(a,b,c,d,e)a.Sa[e]=a.d(a.a(a.d(a.a(c,b)),a.d(d)))+(a.d(a.d(b))+(a.a(a.d(a.a(0xffff,c)),a.a(0xffff,b))*a.a(a.a(0xffff,c),a.d(a.a(b,0xffff)))+a.b(a.a(b,0xffff),a.a(c,0xffff))*a.a(a.a(b,0xffff),a.a(c,0xffff))-a.a(0xffff,b)*a.a(c,0xffff)+-b))return a.Sa[e]end,function(e,f)return function(c)local _,a a=e.Sa[-0x1075]or e:Va(0x69,0x61,0x79,-0x1075)repeat if a>=0x79 then _=f[1][0b10][f[1][0b11]]_[e.Sa[-0x58d2]or e:Ta(e.Ea"KM=U>I2X9~",e.Ea"n%8)2",-0x58d2)]=c a,_=e.Sa[-0x381e]or e:Ua(1,0b1100011,-0x381e),f[0b10][0b10][f[0b10][0b11]]else _()return end until false end end,function(g,i)return function()local n,a,l,f,m,c,b,h,e,k,d,_ n=g.cb[0x5aff]or g:db(0xad4a,0x5aff)while true do if n<=0b1011010 then if n>0x40 then if n<0x4f then if n<=0b1000011 then e=g._[g.cb[-0x715]or g:fb(g.Ea"sh}3Kx&r",g.Ea"+SFt",-0x715)]d,e,h=e[g.Ya[-0x2030]or g:_b(g.Ea"5n;v}Z@>",g.Ea"cMh}",-0x2030)],g.Ya[-0x147b]or g:_b(g.Ea"ZwMxV=6@F42ksQ@B+;n*q(eiw7O4-fE7%2s",g.Ea"N_z%lX5BXVW6n~&cku",-0x147b),i[0b10][0b10][i[0b10][0b11]]f=h[g.Ya[0x4100]or g:_b(g.Ea"MEsLu{+DF",g.Ea"0h00",0x4100)]n=f and 0b1001000-n or(g.Sa[0x70dd]or g:Xa(2226540197,0x29081175,0x52,0x70dd))else h,n,a,m=c,g.Sa[-0x5ede]or g:Wa(0b11111001,-0x5ede),0b10111011,i[0b100][0b10][i[0b100][0b11]]m,_=m.GetPlayers,m end elseif n>0b1001111 then e=i[1][0b10][i[1][0b11]]d=e[g.cb[-0x5198]or g:fb(g.Ea">TuHc7BA~z+2aE^+y",g.Ea"xD~vUb6o",-0x5198)]e,n,d=d,n+0b1001101,d.Wait else d=i[0b11][0b10][i[0b11][0b11]]b=d[g.Sa[0x414a]or g:Ta(g.Ea"$L}}t;4u",g.Ea"MUIy",0x414a)]n=a<=l and 0b1010100-n or 0xaa-n end elseif n<0x1c then if n<=0b101 then if n<=0b11 then b=1 b,n,c=g._[g.Sa[0x2ada]or g:Ta(g.Ea"-5AOm",g.Ea"aj5",0x2ada)],g.Ya[0x2ed7]or g:bb(0x6a7c,0x2ed7),c+b else n,f=g.cb[0x3853]or g:eb(2283228407,0x7588917f,0x3853),g.Sa[0x23d6]or g:Ta(g.Ea"$`O6S1Z)",g.Ea"DN>6",0x23d6)end else n=g.cb[-0x71c1]or g:gb(0x40,1,-0x71c1)e(f,h,m)end elseif n>=0x39 then if n<=0x39 then l,a,b=0b1001100,0b1111101,i[0b11][0b10][i[0b11][0b11]]n=b and n+0x16 or(g.Ya[-0xc3e]or g:hb(1,3110122519,3110122428,-0xc3e))else c,k=0,b n=a<c and 0x10c0/n or 0b10011010-n end else f=g.Sa[0x46c0]or g:Ta(g.Ea"t@i}3^A!",g.Ea"QMUa",0x46c0)n=a>l and 0x62-n or(g.cb[-0x71c1]or g:db(0xad86,-0x71c1))end elseif n>=0xa3 then if n<0xa9 then if n>0xa3 then n=g.Ya[0x6b19]or g:jb(1,0x39,0x6b19)d(e)else n,d=0b10110110-n,d(e,f,h,m)e,m,h=i[0b101][0b10][i[0b101][0b11]],i[0b10][0b10][i[0b10][0b11]],d f,m,e=e,m[g.cb[0x6b34]or g:fb(g.Ea"9cV&2YDPQ",g.Ea"SOy~",0x6b34)],e.SetStatus end elseif n>=0xf9 then if n<=0b11111001 then n,m=g.Ya[0x5eb6]or g:bb(0x6abb,0x5eb6),m(_)m=#m else n,k=g.Sa[-0x34bd]or g:Xa(0x7fac039,0x18041337,0b1000,-0x34bd),k()end else return end elseif n<0b1110111 then if n>0x5b then b=b()e,d=1,b-k n=d>=e and(g.cb[-0x15b7]or g:gb(1,0b1000011,-0x15b7))or(g.Sa[-0x4731]or g:Wa(0b1011010,-0x4731))else a,l=0xc7,0b1110000 n=b and(g.cb[0xd6b]or g:gb(0b11,1,0xd6b))or(g.cb[-0x15e1]or g:db(0xad6f,-0x15e1))end elseif n>0b1110111 then n,k,c=g.cb[0x33c6]or g:eb(3079445758,0x405343fd,0x33c6),g._[g.cb[0x4c27]or g:fb(g.Ea"aOG#`",g.Ea"1dI",0x4c27)],0 else n=f and n+-0x31 or n+-0x5b end end end end,{},function(g,p)return function(c,k)local a,q,n,d,f,b,o,e,h,l,j,m n=0x6c while true do if n>=0x9a then if n>=0xc9 then if n<=0xe4 then if n>=0xcd then if n<=0b11001101 then return b else n=d>e and 0b11001101 or 0x9cc0/n end else n=d<e and 0x196-n or 0x166-n end elseif n>0xed then n,q=0x92,1 j=j+q else n=d<e and 0xbdc9/n or 0b1001010 end elseif n<=0xa2 then if n>=0x9d then if n>0b10011101 then n,m=0b1000000,g.h(m(o,g.i(a)))else h,n,o,m,l,a=p[0b11][0b10][p[0b11][0b11]],0b101001,p[1][0b10][p[1][0b11]],p[0b10][0b10][p[0b10][0b11]],1,c l=d+l end else n=d>e and 0b11001101 or 0x10e-n end else n=f~=f and 0xc9 or n+-0x17 end elseif n>0x6c then if n<0x92 then if n>0b1110010 then n=f<=0 and 0xed or 0x2188/n else n=f>0 and 0xe4 or 0b100100010-n end elseif n>0x92 then n=f<=0 and 0b11001001 or 0x136-n else n,a=0b10100010,g.h(a(l,j))end elseif n>=0x40 then if n<=0b1001010 then if n<=0x40 then h=h(g.i(m))n,b=0x15,b..h else n=f~=f and 0x117-n or 0b10011101 end else h,b,m,d=#c,"",1,0 f,e=m,h-m n=e~=e and 0xcd or 0x72 end elseif n>0x15 then o=o(a,l)l,a,n,q=k,p[1][0b10][p[1][0b11]],0b11110010,#k j=d%q else d=d+f n=f>0 and 0xca2/n or 0x984/n end end end end,function(da,s)return function()local r,A,F,x,K,V,g,i,l,h,ca,p,S,c,o,v,b,J,n,ia,q,H,d,ea,ga,fa,T,W,P,z,X,N,M,t,B,u,R,j,C,ba,ha,L,E,G,U,f,D,k,I,a,_,_a,e,y,w,Q,O,m x=da.Sa[-0x4a91]or da:Wa(0b10001100,-0x4a91)repeat if x>=0xb3 then if x<0x13b then if x>0b11100010 then if x>0xf2 then if x<0x108 then if x>=0b11110110 then if x<0b11111100 then U[da.Sa[-0x7492]or da:Ta(da.Ea"^idbge;mL",da.Ea"c{I5",-0x7492)]=z c=U c={[0b11]=1,[1]=c}c[0b10]=c h,ga,z,B=da.Sa[0x2821]or da:Ta(da.Ea"TYR;gZ(3uwigE",da.Ea"9r?u!4g",0x2821),{},{},da.Sa[-0x6e62]or da:Ta(da.Ea"uppTs",da.Ea"Mfd",-0x6e62)ga[1],ga[0b10]=B,h B,d,H={},ga,da.Sa[0x69ac]or da:Ta(da.Ea">WqLB_415`1?T",da.Ea"hj#blrT",0x69ac)x,B[0b10],B[1]=da.Sa[0x375b]or da:Xa(0x66374963,2303242905,0x83,0x375b),H,h elseif x<=0xfc then Q(M,m)Q,m,x,M=D[0b10][D[0b11]].Tab,da.Sa[-0x78a1]or da:Ta(da.Ea"s9?N{Xrqk",da.Ea"&k6n",-0x78a1),da.Sa[0x27fc]or da:Ua(0b11001,0b11111,0x27fc),D[0b10][D[0b11]]else x,R=0b100111110-x,R(V,r)r=da._[da.Sa[-0x45f]or da:Ta(da.Ea"QG9Jx",da.Ea"I0O",-0x45f)]v,r,V=0,1,r[da.Sa[-0x2c60]or da:Ta(da.Ea"C?hc",da.Ea"Mg",-0x2c60)]end elseif x<=0xf4 then x=E<N and(da.Sa[0xcba]or da:Ua(0xe5,1,0xcba))or(da.Sa[-0x2e4c]or da:Ua(0x9b,1,-0x2e4c))else K=K(R,V)V=da._[da.Sa[0x238d]or da:Ta(da.Ea"yQ7DS+y",da.Ea"=k5",0x238d)]V,x,R=0b101,x+-0b11111,V[da.Sa[-0x4610]or da:Ta(da.Ea">o6gH)$1fZcJ2",da.Ea"niEb!jQ",-0x4610)]r=V end elseif x>0b100110100 then if x>0b100110110 then _(F,ea)A,ea=da.Sa[0x375f]or da:Ta(da.Ea"+a_nGJ;Gt;Z9t_q(|r",da.Ea"4z^gz0!@e",0x375f),{}x,ea[da.Sa[-0x7f7f]or da:Ta(da.Ea"Uovqve*",da.Ea"Qxg",-0x7f7f)]=x+-0b1111101,A A=c[0b10][c[0b11]][da.Sa[-0x7e20]or da:Ta(da.Ea"Z@{~&S>Lg#",da.Ea"$KI<v",-0x7e20)]ea[da.Sa[-0x5772]or da:Ta(da.Ea"P3w36eg",da.Ea"iW>",-0x5772)]=A A=da:R{c,B}ea[da.Sa[0x776b]or da:Ta(da.Ea"b5G*CT~EfgSO",da.Ea")1e_e",0x776b)]=A else x,J=da.Sa[-0x1661]or da:Ua(0xec,1,-0x1661),J(W,fa)y={}end elseif x>0b100001110 then ea(A,f)o,f=da.Sa[0x1159]or da:Ta(da.Ea"#OIA^gLlLZ(Z;kSp=!}V<^",da.Ea"F1-cf1mu;J",0x1159),{}x,f[da.Sa[-0x7f7f]or da:Ta(da.Ea"XcI;kNB",da.Ea"awG",-0x7f7f)]=0x51a-x,o o=c[0b10][c[0b11]][da.Sa[0x7f9e]or da:Ta(da.Ea"!~l64#SUf>^Z",da.Ea"ehOiR",0x7f9e)]f[da.Sa[-0x5772]or da:Ta(da.Ea"R~BsoWB",da.Ea"cL4",-0x5772)]=o o=da:N{c,B}f[da.Sa[0x776b]or da:Ta(da.Ea"#xVrh=rJJF?E",da.Ea"u}5Et",0x776b)]=o ea,A=F.ColorPicker,F elseif x>0b100001011 then x,fa=0x1ce-x,fa(y,b)elseif x<=0b100001000 then ia=ia(S,X)ia={[0b11]=1,[1]=ia}ia[0b10]=ia _,F={},da.Sa[0x5c9b]or da:Ta(da.Ea"nihc3-VZmF7@g6{5__Z",da.Ea"7k#^>^LN(",0x5c9b)x=E<=N and 0xe70/x or x+-0b10010101 else ea(A,f)x,o,f=da.Sa[0x3691]or da:Xa(2566387419,0x440009e1,0x14,0x3691),da.Sa[-0x1557]or da:Ta(da.Ea"#8{Q*o34)GQjqN4iIo",da.Ea"=K8yW`!R?",-0x1557),{}f[da.Sa[-0x7f7f]or da:Ta(da.Ea"jV7Zatp",da.Ea"N5K",-0x7f7f)]=o o=1 f[da.Sa[-0x5afd]or da:Ta(da.Ea"@zv4",da.Ea"yZ",-0x5afd)]=o o=0b100 f[da.Sa[-0xd1d]or da:Ta(da.Ea"ITZ{",da.Ea"bN",-0xd1d)]=o o=0.5 f[da.Sa[-0x30a2]or da:Ta(da.Ea"mph?9",da.Ea"Ps9",-0x30a2)]=o end elseif x<0b11101001 then if x<=0xe6 then if x>0xe5 then i,I,t[0b10][t[0b11]],e=0xa1,{},da:da{c,s[0b110]},0xac u=I u={[0b11]=1,[1]=u}u[0b10]=u I,Q=da:L{u,H},s[0b110][0b10][s[0b110][0b11]]D=Q[da.Sa[0x665]or da:Ta(da.Ea"G!t+`78qqz1p",da.Ea"F%f%r",0x665)]x=D and(da.Sa[-0x52e3]or da:Wa(0b110,-0x52e3))or x+0b11 elseif x>=0xe4 then if x>0b11100100 then m,T=D(Q,M)M=m x=M==nil and x+-0x9b or 0x3f83/x else _a=_a(K,R)R=da._[da.Sa[0x238d]or da:Ta(da.Ea"{e;1-ng",da.Ea"z^D",0x238d)]K,R=R[da.Sa[-0x2c60]or da:Ta(da.Ea"?C13",da.Ea"f&",-0x2c60)],0 x=N>R and(da.Sa[-0x3427]or da:Wa(0b100011,-0x3427))or 0b110010011-x end else l,_a,E=0x34,0.5,0x45 x,ba[da.Sa[-0x7f06]or da:Ta(da.Ea"Cz70pB^ZI4ma-TZl98V>3!I9UwKV",da.Ea"OxF1C?rK8p|MO)",-0x7f06)]=da.Sa[-0x2d6b]or da:Va(0b1100000,0b100,0b10100100,-0x2d6b),_a _a=0 ba[da.Sa[-0x17c1]or da:Ta(da.Ea"Xc@p(q%KKA4A)|)B!5N",da.Ea"8eG9LvUVx",-0x17c1)]=_a K=da._[da.Sa[0x59fb]or da:Ta(da.Ea"?HDqR#TX)-",da.Ea"`9XH1",0x59fb)]_a,K,R=K[da.Sa[-0x2c60]or da:Ta(da.Ea"xw4=",da.Ea"*8",-0x2c60)],da.Sa[-0x1f57]or da:Ta(da.Ea"q~e49hX",da.Ea"km3",-0x1f57),C[0b10][C[0b11]]end elseif x>0b11100111 then x,R,K,_a=0x153-x,0x14,0,-0xaa else ia,x,S=r[0b10][r[0b11]],x+-0b110101,T[0b10][T[0b11]]end elseif x>=0b11101100 then if x>=0b11101101 then if x<=0b11101101 then _a[da.Sa[-0x385f]or da:Ta(da.Ea"R&>h@a&p%T",da.Ea"Ww;v#",-0x385f)]=K V=s[0b1000][0b10][s[0b1000][0b11]]R=V[da.Sa[-0x1556]or da:Ta(da.Ea"*2m|<=K",da.Ea"uYv",-0x1556)]K=R[da.Sa[-0x6bba]or da:Ta(da.Ea"hb>s=G>IWe>MQ",da.Ea"K#xB}%K",-0x6bba)]_a[da.Sa[0x2f3a]or da:Ta(da.Ea"w?z-kz1kGDn?Ntfw#Nzc",da.Ea"z<a3Lr)(tk",0x2f3a)]=K K=0.5 _a[da.Sa[-0x7f06]or da:Ta(da.Ea"!pcDQjNDk4+-#Nd%1!Q@&qasaYq$",da.Ea"!3eVAH?HfQBddS",-0x7f06)]=K K=0 _a[da.Sa[-0x17c1]or da:Ta(da.Ea"%6PFr0rRurZKiY$`Gw>",da.Ea";DKZ$!xxA",-0x17c1)]=K R=da._[da.Sa[0x59fb]or da:Ta(da.Ea"ezesfR<y-2",da.Ea"RHoWD",0x59fb)]R,K=da.Sa[-0x1f57]or da:Ta(da.Ea"WTHd8M*",da.Ea"&>{",-0x1f57),R[da.Sa[-0x2c60]or da:Ta(da.Ea"WN&=",da.Ea"3I",-0x2c60)]x=E>l and(da.Sa[-0x3c98]or da:Xa(4286785534,0x8d80c,0xc4,-0x3c98))or(da.Sa[0x64de]or da:Ua(0b110001,1,0x64de))else x,K=da.Sa[-0x242d]or da:Va(1,0x89,0x6c,-0x242d),K(R,V,r,v)end else b=da.Sa[-0x4131]or da:Ta(da.Ea"IhX%+a*bTK@pN*53;",da.Ea"=pGlI`Fs",-0x4131)y[da.Sa[-0x7f7f]or da:Ta(da.Ea"UXyT_eg",da.Ea"@)7",-0x7f7f)]=b b=c[0b10][c[0b11]][da.Sa[0x6b25]or da:Ta(da.Ea"rYrk|E$9",da.Ea"m_+C",0x6b25)]y[da.Sa[-0x5772]or da:Ta(da.Ea"jB>VSzW",da.Ea"6WR",-0x5772)]=b x,b=0x26c6c/x,da:qa{c,B}y[da.Sa[0x776b]or da:Ta(da.Ea"RL1&iddA*ne*",da.Ea"1G%Uh",0x776b)]=b W,fa=J.Switch,J end elseif x>=0b11101010 then if x<=0xea then E,N=0b11100100,0 w[0b10],w[1]=ca,a ca,j,a,H=da.Sa[0x2821]or da:Ta(da.Ea"2)KCn6bYw#;Ry",da.Ea"W|9cVT>",0x2821),da.Sa[-0x2852]or da:Ta(da.Ea";Hh@USQWysblq(--v",da.Ea"KrF8jz_I",-0x2852),{},w a[1],a[0b10]=ca,j P,x,w,ca=da.Sa[0x7741]or da:Ta(da.Ea"+e}q0+X&`TS2yl9<N",da.Ea"M6X3MC5Z",0x7741),da.Sa[-0x4b63]or da:Va(0b100000,0x22,0b1110,-0x4b63),a,{}ca[0b10],ca[1]=P,j j,a={},ca else H()w={}H=w H={[0b11]=1,[1]=H}H[0b10]=H x=l>=g and x+-0x4b or(da.Sa[0x64de]or da:Ua(0x31,1,0x64de))end else x,Q=x+-0xb9,s[0b110][0b10][s[0b110][0b11]]M,D=I,Q[da.Sa[0x2e32]or da:Ta(da.Ea"s$U#bxmKi%MLa^hP_z",da.Ea"&^6d5eK+X",0x2e32)]D,Q=D.Connect,D end elseif x>=0b11001011 then if x>0xdb then if x>0xdf then if x<=0b11100000 then D=D(Q,M)x,M=x+-0b10,da._[da.Sa[0x5231]or da:Ta(da.Ea";~VuB@&",da.Ea"dY1",0x5231)]Q,M,m=M[da.Sa[-0x106c]or da:Ta(da.Ea"U*WD({iy",da.Ea"-H$c",-0x106c)],H[0b10][H[0b11]],D else _a=_a(K,R,V,r)x,ba[da.Sa[-0x405a]or da:Ta(da.Ea"`pMJ9",da.Ea"ps4",-0x405a)]=da.Sa[0x3176]or da:Ua(0b1011,0x11,0x3176),_a end elseif x>=0xde then if x<=0xde then x=da.Sa[-0x1a48]or da:Ua(1,0b100000,-0x1a48)Q(M,m)else z,B,ga,x,d=d[da.Sa[-0xf73]or da:Ta(da.Ea"?PxpZNE68",da.Ea"R2qu",-0xf73)],0x81,0b10111001,x+-0b11000110,0b10000 end elseif x<=0b11011100 then K=K(R,V,r,v)_a[da.Sa[-0x405a]or da:Ta(da.Ea"ES?3D",da.Ea"_kR",-0x405a)]=K R=da._[da.Sa[0x238d]or da:Ta(da.Ea">TA|QjQ",da.Ea"FTV",0x238d)]x,K,V,R=0x1ce-x,R[da.Sa[-0x2c60]or da:Ta(da.Ea"3<nh",da.Ea"Vg",-0x2c60)],0,0.5 r,v=V,0b1000 else ba=ba(_a,K)x,p[da.Sa[0x3dcb]or da:Ta(da.Ea"xYjIWo`$K|I%AH9",da.Ea"^!o~4x%&",0x3dcb)]=0b110001101-x,ba end elseif x>0xd4 then if x<=0xd6 then if x>0xd5 then R=R(V,r)K[da.Sa[-0x405a]or da:Ta(da.Ea"o*cIj",da.Ea"b<F",-0x405a)]=R V=da._[da.Sa[-0x4b97]or da:Ta(da.Ea"e?{V5PxBi",da.Ea"fgmX",-0x4b97)]V,R=0.5,V[da.Sa[-0x2c60]or da:Ta(da.Ea"p{lq",da.Ea"&j",-0x2c60)]x,r=da.Sa[-0x3b66]or da:Wa(0b1111010,-0x3b66),V else o=da.Sa[-0x4fef]or da:Ta(da.Ea"#?A",da.Ea"wg",-0x4fef)f[da.Sa[0x4385]or da:Ta(da.Ea"#q|d8=@<",da.Ea"V1Sk",0x4385)]=o o=c[0b10][c[0b11]][da.Sa[-0x2d65]or da:Ta(da.Ea"Uz>7@Z~}UfcY#3}U;",da.Ea"Y9#L*@)H",-0x2d65)]f[da.Sa[-0x5772]or da:Ta(da.Ea"0Bt&XGX",da.Ea"3|0",-0x5772)]=o o=da:ra{c,B}f[da.Sa[0x776b]or da:Ta(da.Ea"Q|qQped~ficm",da.Ea"CFO-2",0x776b)]=o x,A,ea=x+0b10100100,F,F.Slider end else x,_,X=da.Sa[0x538f]or da:Ua(1,0x200,0x538f),Q,Q.Card end elseif x>=0b11001111 then if x>0b11001111 then x,y[da.Sa[-0x5772]or da:Ta(da.Ea"u}O<vf&",da.Ea"DCY",-0x5772)]=0x2b5-x,b b=da:B{c,B}y[da.Sa[0x776b]or da:Ta(da.Ea"f0j@*QI>Q$Q~",da.Ea"Tod>(",0x776b)]=b W,fa=J.Switch,J else w=w()w={[0b11]=1,[1]=w}x,w[0b10]=0x6444/x,w ca=da._[da.Sa[0x59fb]or da:Ta(da.Ea"TnT>+bO~=A",da.Ea"cnoJ1",0x59fb)]ca,a=da.Sa[-0x4478]or da:Ta(da.Ea"lu<^uTUY",da.Ea"Dn8N",-0x4478),ca[da.Sa[-0x2c60]or da:Ta(da.Ea"AS*c",da.Ea"P5",-0x2c60)]end elseif x<=0b11001011 then x,R=0x7627/x,R(V,r)K[da.Sa[0x21ba]or da:Ta(da.Ea"XTr9<7gYSZycSX",da.Ea"c-7UcCI",0x21ba)]=R V=da._[da.Sa[0x238d]or da:Ta(da.Ea"p#hyJ#s",da.Ea"Mf3",0x238d)]R,V=V[da.Sa[-0x10d0]or da:Ta(da.Ea"$k`gl{m2x?%K",da.Ea"s&%Wb",-0x10d0)],0.5 r=V else x,V=0b111000001-x,C[0b10][C[0b11]]end elseif x<0xbe then if x>=0b10111001 then if x>0b10111011 then x,_,F=da.Sa[-0x4436]or da:Va(0x200,0b1000000,0x32d,-0x4436),X.Switch,X elseif x<=0xb9 then y(b)b=s[0b1000][0b10][s[0b1000][0b11]]x=e>i and x+-0b10010010 or(da.Sa[0x3d90]or da:Va(0b1100,0b100,0b1010,0x3d90))else K=da._[da.Sa[0x238d]or da:Ta(da.Ea"!Gis(rT",da.Ea"#*_",0x238d)]K,V,x,R,_a=0,0.5,da.Sa[-0x7461]or da:Wa(0x5c,-0x7461),0b1000,K[da.Sa[-0x2c60]or da:Ta(da.Ea"oR@_",da.Ea"@&",-0x2c60)]r=K end elseif x<0b10110101 then l,F,ea,g=0x2d,{},da.Sa[0x52af]or da:Ta(da.Ea"zIi5%SK4A5hQNw(HjqNiAvnkDp8",da.Ea"kEVVBv^M!w5c&",0x52af),0xba F[da.Sa[-0x7f7f]or da:Ta(da.Ea"?5Dz`%m",da.Ea"#-I",-0x7f7f)]=ea ea=c[0b10][c[0b11]][da.Sa[-0x8ce]or da:Ta(da.Ea"Kqxq68;oZp4R9WZ",da.Ea";(8HFK?D",-0x8ce)]F[da.Sa[-0x5772]or da:Ta(da.Ea"k^igfq5",da.Ea"p2q",-0x5772)]=ea ea=da:t{c,B}x,F[da.Sa[0x776b]or da:Ta(da.Ea"WqoN7OMOipP5",da.Ea"cq$Vr",0x776b)]=0x26b82/x,ea X,_=S.Switch,S elseif x<=0xb5 then a,k,ca,L=da.Sa[0x3c8]or da:Ta(da.Ea"T5o)FVE",da.Ea"01f",0x3c8),0b11001010,da.Sa[-0x3a46]or da:Ta(da.Ea"u{v}n-4k~;",da.Ea"QW9VN",-0x3a46),0x3b w[1],w[0b10]=a,ca j,H,a,ca=da.Sa[0x24c8]or da:Ta(da.Ea"yP!!xo#|ptjs",da.Ea"C@#tA",0x24c8),w,{},da.Sa[0x3c8]or da:Ta(da.Ea"8!J6GAO",da.Ea"L{9",0x3c8)a[1],a[0b10]=ca,j w=a d[0b100],d[1],d[0b10],d[0b101],d[0b11]=H,ga,B,w,h z=d z={[0b11]=1,[1]=z}z[0b10]=z x=E>=N and 0xa791/x or(da.Sa[0x395a]or da:Xa(0x744a11ec,0xb04a27a,0,0x395a))else Q=s[0b1000][0b10][s[0b1000][0b11]]D,M,Q=Q[da.Sa[-0x6563]or da:Ta(da.Ea"vnp(WEOh",da.Ea"0z>2",-0x6563)],da.Sa[-0x2a9f]or da:Ta(da.Ea"K*RoAF0txYCj",da.Ea"1h0{I",-0x2a9f),{}Q[da.Sa[0x3b4c]or da:Ta(da.Ea"+Bf<#>i",da.Ea"UXB",0x3b4c)]=M S,x,m=c[0b10][c[0b11]][da.Sa[-0x7492]or da:Ta(da.Ea"$N>}ZFBtp",da.Ea"ePo3",-0x7492)],da.Sa[-0x4f0c]or da:Ua(1,0x3ec,-0x4f0c),da.Sa[0x70c9]or da:Ta(da.Ea"eHYBhq)rO",da.Ea">?A7",0x70c9)ia=S[da.Sa[0x1b5f]or da:Ta(da.Ea"<Icd!",da.Ea"udM",0x1b5f)]S,ia=ia,ia.upper end elseif x<=0b11000101 then if x<=0b11000100 then if x<0xc0 then K,_a,x,ba=C[0b10][C[0b11]],da.Sa[-0x1f57]or da:Ta(da.Ea"h}o~ks{",da.Ea"tIh",-0x1f57),da.Sa[-0x4d10]or da:Va(0,0,0b100010,-0x4d10),_a[da.Sa[-0x2c60]or da:Ta(da.Ea"jE9u",da.Ea";s",-0x2c60)]elseif x>0b11000000 then _(F,ea)A,ea=da.Sa[0x4c67]or da:Ta(da.Ea"X_-TG!AVY)5LCfH",da.Ea"C!hc@@GS",0x4c67),{}x,ea[da.Sa[-0x7f7f]or da:Ta(da.Ea"LFjMnVE",da.Ea"i46",-0x7f7f)]=da.Sa[0x329f]or da:Va(0x200,0x300,0x21d,0x329f),A A=c[0b10][c[0b11]][da.Sa[0x13b3]or da:Ta(da.Ea"pBu&ZqshMq%kG55",da.Ea"pyz<9bIb",0x13b3)]ea[da.Sa[-0x5772]or da:Ta(da.Ea"nRcUMss",da.Ea"7ta",-0x5772)]=A A=da:sa{c,B}ea[da.Sa[0x776b]or da:Ta(da.Ea"E%XrX1N1cG1^",da.Ea"hEtki",0x776b)]=A _,F=X.Switch,X else q,x,n={},da.Sa[-0x42d8]or da:Wa(0x322,-0x42d8),da.Sa[-0x3f44]or da:Ta(da.Ea"OhCg1s)0FO>^p+BZ2",da.Ea"#p_9r4jB",-0x3f44)q[da.Sa[-0x6b5a]or da:Ta(da.Ea"$VB8-",da.Ea"A)E",-0x6b5a)]=n n=da:O{a,H,s[1],s[0b10],w,O}q[da.Sa[-0x4789]or da:Ta(da.Ea"*`~hwp`QH",da.Ea"{m7O",-0x4789)]=n y,b=fa.Button,fa end else C=C(p,ba)C={[0b11]=1,[1]=C}C[0b10]=C ba=da._[da.Sa[0x238d]or da:Ta(da.Ea"{;|TCnE",da.Ea"^{W",0x238d)]ba,x,p=0x96,x+-0x85,ba[da.Sa[-0x4610]or da:Ta(da.Ea"Ijv@cG&#9?iw^",da.Ea"d+rI}Uj",-0x4610)]_a=ba end elseif x>0xc6 then y[da.Sa[-0x5772]or da:Ta(da.Ea"PtSGRd;",da.Ea"t{D",-0x5772)]=b b=da:C{c,B}y[da.Sa[0x776b]or da:Ta(da.Ea"3*#AjCF4DJAO",da.Ea"5?YN!",0x776b)]=b W,x,fa=J.Slider,x+0x2bc,J else x,N,j,ca,E=da.Sa[-0x49c3]or da:Va(0,0b1000000,0b1010001,-0x49c3),0x65,da:na{a,s[0b100]},da._[da.Sa[0x18bf]or da:Ta(da.Ea"-gnP<!T",da.Ea"6s`",0x18bf)],0x5f end elseif x<0x2ab then if x<=0b110101101 then if x>0b101101101 then if x>=0b110010111 then if x<0x1a1 then x=da.Sa[0x33b2]or da:Va(0x14,0b110,0x10,0x33b2)_(F,ea)A,ea=da.Sa[-0x6f85]or da:Ta(da.Ea"TMzIFwrmvSK$m;",da.Ea"`6-BC82",-0x6f85),{}ea[da.Sa[-0x7f7f]or da:Ta(da.Ea"$hYRR=l",da.Ea")`S",-0x7f7f)]=A A=c[0b10][c[0b11]][da.Sa[-0x2b9a]or da:Ta(da.Ea"L%v97X?49>MtJ",da.Ea"94Ii+0R",-0x2b9a)]elseif x>0b110100001 then _(F,ea)A,ea=da.Sa[0x292d]or da:Ta(da.Ea"^qiqLgVfoSK99%",da.Ea"_gldEyZ",0x292d),{}ea[da.Sa[-0x7f7f]or da:Ta(da.Ea"Ven7%K>",da.Ea"ku3",-0x7f7f)]=A A=c[0b10][c[0b11]][da.Sa[-0x68e8]or da:Ta(da.Ea"C+z38+Xvm_qT2",da.Ea"uiA!*Zv",-0x68e8)]ea[da.Sa[-0x5772]or da:Ta(da.Ea"PC0ZfeE",da.Ea"SQr",-0x5772)]=A x,A=da.Sa[0x1776]or da:Ua(0b1101100,1,0x1776),da:A{c,B}ea[da.Sa[0x776b]or da:Ta(da.Ea"KVXyq5n!+l6a",da.Ea"Xx9#K",0x776b)]=A else ea(A,f)x,ea=0x418-x,{[0b11]=1,[1]=ea}ea[0b10]=ea o,ea[0b10][ea[0b11]],J={},da:T{s[0b10],s[0b110]},da.Sa[0x143c]or da:Ta(da.Ea"pZI&ENnHEIuJvr7SV6S-",da.Ea"mfI*S!wH$o",0x143c)o[da.Sa[0x3b4c]or da:Ta(da.Ea"*gE(>=>",da.Ea"Q;Y",0x3b4c)]=J f,A=M,M.Card end elseif x<0b101111001 then M=M(m,T)Q[da.Sa[-0x405a]or da:Ta(da.Ea"@srq}",da.Ea"`l0",-0x405a)]=M M=c[0b10][c[0b11]][da.Sa[-0x7492]or da:Ta(da.Ea"c#$MPzb{M",da.Ea"O7t}",-0x7492)]x,Q[da.Sa[0x24b5]or da:Ta(da.Ea"9}lpaCk33CG5",da.Ea"{nubi",0x24b5)]=0x218-x,M elseif x>0x179 then _(F,ea)x,ea=0xabb4/x,{}else ea(A,f)f,o={},da.Sa[0x5a63]or da:Ta(da.Ea"@Lm`Bwg)WPM*+NvP6F8",da.Ea"cqiJNbw9i",0x5a63)f[da.Sa[-0x7f7f]or da:Ta(da.Ea"e4SF6Tm",da.Ea"{4f",-0x7f7f)]=o x,o=da.Sa[-0x4d99]or da:Va(0,0b10010,0b11010,-0x4d99),0b1010 end elseif x>0b101100001 then if x<0b101101010 then J(W,fa)fa,y={},da.Sa[0x4a1e]or da:Ta(da.Ea">ju}4IZZrxcZeg|i#<avb8!",da.Ea"1szB(SpBwcr~",0x4a1e)x,fa[da.Sa[0x3b4c]or da:Ta(da.Ea"9y>lhF8",da.Ea"Qc3",0x3b4c)]=0x299-x,y J,W=m.Card,m elseif x>0b101101010 then X(_,F)ea,F=da.Sa[0x6513]or da:Ta(da.Ea"hL~(da*>s2NI3",da.Ea"QY#Jp(f",0x6513),{}F[da.Sa[-0x7f7f]or da:Ta(da.Ea"N%Cj*X#",da.Ea"lLY",-0x7f7f)]=ea x=L<k and(da.Sa[-0x5432]or da:Va(0x40,0b10001,0b10010,-0x5432))or x+-0x160 else x=x+-0b10110111 X(_,F)end elseif x>0b101000001 then X(_,F)ea,F=da.Sa[-0x7b4]or da:Ta(da.Ea"r(XkO8KaS(3?(cfse*w",da.Ea"@WxF;W-Rg",-0x7b4),{}F[da.Sa[-0x7f7f]or da:Ta(da.Ea"gCDIMqW",da.Ea"e$M",-0x7f7f)]=ea ea=c[0b10][c[0b11]][da.Sa[0x53f7]or da:Ta(da.Ea"m6t%`>#wb+O4{MPvj",da.Ea"&W^Sv<iG",0x53f7)]F[da.Sa[-0x5772]or da:Ta(da.Ea"ms71rqy",da.Ea"GQj",-0x5772)]=ea ea=da:K{c,B}x=e<=i and x+-0b101001011 or(da.Sa[-0x24c]or da:Va(0b10,0b110,0x4f,-0x24c))elseif x>0b100111100 then _(F,ea)A,ea=da.Sa[-0xcb3]or da:Ta(da.Ea"lsQQWRkVC+1XB",da.Ea"A!R6B+y",-0xcb3),{}ea[da.Sa[-0x7f7f]or da:Ta(da.Ea"G-DcP6a",da.Ea"0(b",-0x7f7f)]=A A=c[0b10][c[0b11]][da.Sa[0xc05]or da:Ta(da.Ea"Nd9_k?{f",da.Ea"8=C+",0xc05)]x=E>N and(da.Sa[-0x7214]or da:Wa(0x27,-0x7214))or 0x196-x elseif x<=0x13b then y(b)return else F=F(ea,A)x,o,f=x+-0xa6,da.Sa[0x5cb8]or da:Ta(da.Ea"wQDr$?DLC$Eu_o;",da.Ea"nyAW53it",0x5cb8),{}end elseif x>0x23d then if x<=0x296 then if x<0x277 then J(W,fa)fa,y={},da.Sa[0x37d8]or da:Ta(da.Ea"Hj#NU;a2!a&^DVDBk)V@S)>",da.Ea"@Eoccv3E7pVg",0x37d8)fa[da.Sa[-0x6b5a]or da:Ta(da.Ea"DFy`>",da.Ea"V|@",-0x6b5a)]=y x=l<=g and x+-0b110101110 or 0x48e4/x elseif x<=0x277 then A=A(f,o)x,J=da.Sa[0x1a60]or da:Wa(0b1000,0x1a60),{}else W=W(fa,y)q,b=da.Sa[-0x76b9]or da:Ta(da.Ea"B(QKt5zZnYuw_he%0wy",da.Ea"0*hS*G5%o",-0x76b9),{}x=L<k and 0x29e-x or(da.Sa[0x3f2d]or da:Xa(3489529928,0x30019148,0,0x3f2d))end elseif x<=0x297 then S(X,_)x,S=da.Sa[-0xa7a]or da:Xa(3872910961,0x80092,0xe4,-0xa7a),ia else W(fa,y)y,b={},da.Sa[-0x4a7c]or da:Ta(da.Ea"UnaktamQjU`M+wzW&",da.Ea"t{?T;NEQ",-0x4a7c)x,y[da.Sa[-0x7f7f]or da:Ta(da.Ea"qq>d0g8",da.Ea"+wT",-0x7f7f)]=da.Sa[0x781e]or da:Wa(0b11010100,0x781e),b b=c[0b10][c[0b11]][da.Sa[0x799]or da:Ta(da.Ea"d~qg!YAr<",da.Ea"Kp!;",0x799)]end elseif x>0x213 then if x<=0x22d then x=0x282-x F(ea,A)f,A=da.Sa[-0x5e42]or da:Ta(da.Ea"cQJN+B(DPuWp*aCO#",da.Ea"-9aB0Ln8",-0x5e42),{}else F(ea,A)f,A=da.Sa[-0x54a0]or da:Ta(da.Ea"mK0It;q>(7EJ5V$prH",da.Ea"($s{BC}70",-0x54a0),{}x,A[da.Sa[0x3b4c]or da:Ta(da.Ea"AG$xkE&",da.Ea"(@O",0x3b4c)]=0x379-x,f F,ea=Q.Card,Q end elseif x>0x200 then W=W()J[da.Sa[0x42d4]or da:Ta(da.Ea"muc3qcFd~",da.Ea"q8Zo",0x42d4)]=W W=da.Sa[0x788b]or da:Ta(da.Ea"Ty=bZ",da.Ea"8WI",0x788b)J[da.Sa[-0x5772]or da:Ta(da.Ea"!>{?f@B",da.Ea"&Xo",-0x5772)]=W x,W=da.Sa[0x7056]or da:Wa(0x2c5,0x7056),da:la{ha,s[0b10]}J[da.Sa[0x776b]or da:Ta(da.Ea"$_WC0<OwEn;Q",da.Ea"7eQx*",0x776b)]=W o,f=A,A.Select elseif x>0b111100001 then X=X(_,F)ea,A={},da.Sa[-0x2f0a]or da:Ta(da.Ea"D9pU!Z*|xL!?oabGWZ_",da.Ea"kX0Ov-K1*",-0x2f0a)ea[da.Sa[-0x7f7f]or da:Ta(da.Ea"XoN<9NB",da.Ea"<s<",-0x7f7f)]=A x,A=da.Sa[0x11c8]or da:Va(0,0,0b110001100,0x11c8),c[0b10][c[0b11]][da.Sa[-0x1610]or da:Ta(da.Ea"T@!y6Z2",da.Ea"dma",-0x1610)]ea[da.Sa[-0x5772]or da:Ta(da.Ea"`&Gd~$N",da.Ea"G_3",-0x5772)]=A A=da:S{c,B}ea[da.Sa[0x776b]or da:Ta(da.Ea";ACae&SXK~%K",da.Ea"x+V&*",0x776b)]=A _,F=X.Switch,X elseif x>0b110110110 then W(fa,y)b,y=da.Sa[-0x7466]or da:Ta(da.Ea"rpZ-zA5!ZH#J=8KZaz!u34j",da.Ea"<ZO>SZ3QsD=>",-0x7466),{}x,y[da.Sa[-0x7f7f]or da:Ta(da.Ea"`Ty7Z*#",da.Ea"p0x",-0x7f7f)]=0x10169/x,b b=c[0b10][c[0b11]][da.Sa[0x65cf]or da:Ta(da.Ea"Z}H%ey@FEU=b5~t",da.Ea"$JzCTfjj",0x65cf)]y[da.Sa[-0x5772]or da:Ta(da.Ea"gIT#vum",da.Ea"IMo",-0x5772)]=b b=da:U{B,s[0b110],c}y[da.Sa[0x776b]or da:Ta(da.Ea"x`$p(l!tmikp",da.Ea"B^~MY",0x776b)]=b else _(F,ea)x,ea=da.Sa[0x5ae9]or da:Va(0b10001,0x30,0b110010,0x5ae9),{}end elseif x<0x354 then if x<=0x2ec then if x<=0x2c6 then if x>0x2c5 then S=S(X,_)F,ea={},da.Sa[-0x4ae9]or da:Ta(da.Ea"6=+Z%(byzQ16C0++|F=oA^",da.Ea"4g|fud@%-4",-0x4ae9)F[da.Sa[-0x7f7f]or da:Ta(da.Ea"VY^SiK>",da.Ea"+AR",-0x7f7f)]=ea ea=c[0b10][c[0b11]][da.Sa[0x482f]or da:Ta(da.Ea"G=lOIfc6y",da.Ea"lk9N",0x482f)]F[da.Sa[-0x5772]or da:Ta(da.Ea"(O2t3;s",da.Ea"Hir",-0x5772)]=ea ea=da:z{B,D,c}x,F[da.Sa[0x776b]or da:Ta(da.Ea"hT(TksNqvXtp",da.Ea"CNz)9",0x776b)]=x+-0x23c,ea X,_=S.Switch,S elseif x<=0x2c3 then if x>0x2ab then m=m(T,ia)ia,T,x,S=D[0b10][D[0b11]],D[0b10][D[0b11]].Tab,da.Sa[-0x121d]or da:Ua(0b11,0b100111001,-0x121d),da.Sa[-0x4fdb]or da:Ta(da.Ea"S;}X?",da.Ea"qZ9",-0x4fdb)else o=o(J,W)x=e>=i and x+-0x2a2 or(da.Sa[0x1b76]or da:Xa(2506273230,0x4a0900b5,1,0x1b76))end else f=f(o,J)x,f=da.Sa[-0x2e4c]or da:Va(0x89,0b10000,0x13,-0x2e4c),{[0b11]=1,[1]=f}f[0b10]=f end elseif x>=0x2dc then if x>0x2dc then x=x+-0x29e Q(M,m)else ea(A,f)f,o={},da.Sa[0x2ad5]or da:Ta(da.Ea"=#iSOMNk(L?HYyIk(<0iT3#gkR=vs",da.Ea"(mIr9emyMJ_2ak",0x2ad5)f[da.Sa[-0x7f7f]or da:Ta(da.Ea">czyt$^",da.Ea"q^1",-0x7f7f)]=o o=c[0b10][c[0b11]][da.Sa[-0x1ef5]or da:Ta(da.Ea"ErJu>Ac!8o5d",da.Ea"uX5*O",-0x1ef5)]f[da.Sa[-0x5772]or da:Ta(da.Ea"Z2?ymUH",da.Ea"U^@",-0x5772)]=o x=E>=N and 0x4a58/x or(da.Sa[0x756a]or da:Wa(0x6e,0x756a))end else x=0x788f1/x o(J,W)fa,W=da.Sa[-0x21e5]or da:Ta(da.Ea"b-dhG>}_UXzS>ykcQp",da.Ea"Mj44QuH7L",-0x21e5),{}W[da.Sa[0x3b4c]or da:Ta(da.Ea"K?`9HZ~",da.Ea"Vif",0x3b4c)]=fa J,o=M,M.Card end elseif x<0x31d then if x<=0x2f6 then x,ia=0x31e-x,ia(S,X)X=da._[da.Sa[0x5231]or da:Ta(da.Ea"Jbo&3Ed",da.Ea"A4m",0x5231)]else Q=Q(M,m)T,x,M,m=da.Sa[-0x2511]or da:Ta(da.Ea"Pg6O3S3d",da.Ea"OEMb",-0x2511),0x69b-x,D[0b10][D[0b11]].Tab,D[0b10][D[0b11]]end elseif x>0x322 then X(_,F)x,F,ea=0x495ac/x,{},da.Sa[-0x6d78]or da:Ta(da.Ea"@eBG{(Hme6VAMhY#vAHUzy>TNe8>Sg",da.Ea"Qev$XXAE+)Fo|NP",-0x6d78)F[da.Sa[-0x7f7f]or da:Ta(da.Ea"<j~60!~",da.Ea"v8V",-0x7f7f)]=ea ea=c[0b10][c[0b11]][da.Sa[-0x197a]or da:Ta(da.Ea"+z(nw;sZ)y",da.Ea"3Mpoa",-0x197a)]F[da.Sa[-0x5772]or da:Ta(da.Ea"pa_~AlK",da.Ea"Y4!",-0x5772)]=ea ea=da:ea{c,B}F[da.Sa[0x776b]or da:Ta(da.Ea"b+jyTTeJv#UH",da.Ea"8E@J;",0x776b)]=ea _,X=S,S.Switch elseif x<=0x31d then _(F,ea)x,ea=da.Sa[-0x45d]or da:Ua(0b11,0b100,-0x45d),{}else x=da.Sa[0x6073]or da:Wa(0xb9,0x6073)y(b,q)b=da._[da.Sa[0x6202]or da:Ta(da.Ea"D9kU$",da.Ea"ty}",0x6202)]y,b=b[da.Sa[-0x328f]or da:Ta(da.Ea"o?wh;g8",da.Ea"5bX",-0x328f)],da:V{s[1],c,w,s[0b10],ia}end elseif x<0x39b then if x>=0x376 then if x>=0x384 then if x<=0x384 then W(fa,y)b,y=da.Sa[-0x1361]or da:Ta(da.Ea"4w27`GLg@MC;",da.Ea"=ceUb",-0x1361),{}x,y[da.Sa[0x3b4c]or da:Ta(da.Ea"SK@c)W&",da.Ea"ivs",0x3b4c)]=da.Sa[0xda5]or da:Xa(0x53e28ea6,2148029069,0b10010010,0xda5),b W,fa=T.Card,T else x,M=x+-0x36b,M(m,T)ia,m,T=da.Sa[0x6a1b]or da:Ta(da.Ea"rTU)m",da.Ea"mFN",0x6a1b),D[0b10][D[0b11]].Tab,D[0b10][D[0b11]]end else x=da.Sa[0x416f]or da:Ua(1,0b11011011,0x416f)X(_,F)ea,F=da.Sa[0x6f57]or da:Ta(da.Ea"v->>Ra1N8j370_;",da.Ea"Vm0|}sP+",0x6f57),{}F[da.Sa[0x3b4c]or da:Ta(da.Ea"I7Aph2>",da.Ea"Eo=",0x3b4c)]=ea end elseif x>=0x35c then if x>0x35c then _(F,ea)A,ea=da.Sa[0x10f5]or da:Ta(da.Ea"g3x{uI*HtE7Iv=",da.Ea"8g(DF$^",0x10f5),{}ea[da.Sa[-0x7f7f]or da:Ta(da.Ea"o+q#)z5",da.Ea"M$!",-0x7f7f)]=A A=c[0b10][c[0b11]][da.Sa[0x4608]or da:Ta(da.Ea"D9lr6C<)t9U=9",da.Ea"YYZ}}U;",0x4608)]x,ea[da.Sa[-0x5772]or da:Ta(da.Ea"SQKIaYX",da.Ea"bq)",-0x5772)]=da.Sa[0x3451]or da:Va(0x20,0b10,0x1b6,0x3451),A A=da:I{c,B}ea[da.Sa[0x776b]or da:Ta(da.Ea"F`X0kADuV*8U",da.Ea"o>23C",0x776b)]=A F,_=X,X.Switch else F(ea,A)A,f={},da.Sa[0x168a]or da:Ta(da.Ea"u!p0II&dwNT0cjXhoZnvMkR$>E<g",da.Ea"Gh9FBL^K-U%;@|",0x168a)A[da.Sa[-0x7f7f]or da:Ta(da.Ea"?Zd;z%>",da.Ea"qM-",-0x7f7f)]=f x,f=da.Sa[-0x5364]or da:Wa(0x3b2,-0x5364),c[0b10][c[0b11]][da.Sa[-0x643f]or da:Ta(da.Ea"DT;>DdKZL>+*}p",da.Ea"F1hLDWd",-0x643f)]A[da.Sa[-0x5772]or da:Ta(da.Ea"Fuw|`0{",da.Ea"-ev",-0x5772)]=f f=da:M{c,B}A[da.Sa[0x776b]or da:Ta(da.Ea"MW47CYoDAHZU",da.Ea"ar^NK",0x776b)]=f ea,F=_,_.Switch end else F(ea,A)A,f={},da.Sa[0x27de]or da:Ta(da.Ea"lzgguw*F>%lwbZ3i|Qmxr~",da.Ea"JWH7QQQisL",0x27de)A[da.Sa[-0x7f7f]or da:Ta(da.Ea"FX92_4*",da.Ea"gJS",-0x7f7f)]=f x,f=da.Sa[-0x1401]or da:Va(0,0,0b1101010,-0x1401),c[0b10][c[0b11]][da.Sa[-0x657a]or da:Ta(da.Ea"Yy-jEQ9kJEPy",da.Ea"org>#",-0x657a)]end elseif x<=0x3c7 then if x>=0x3b2 then if x>0x3b2 then x=0xb2f3a/x ia(S)X,ia=da:y{V,T},T[0b10][T[0b11]][da.Sa[0x2e32]or da:Ta(da.Ea"2Y|1>T@f%LnvbYh7a#",da.Ea"L~=aL&get",0x2e32)]S,ia=ia,ia.Connect else F(ea,A)x,A=0x1417e/x,{}end elseif x<=0x39b then fa(y,b)q,b=da.Sa[-0x147b]or da:Ta(da.Ea"#`!Pd<uL",da.Ea"T!57",-0x147b),{}b[da.Sa[0x3b4c]or da:Ta(da.Ea"fKi}Su>",da.Ea"IMe",0x3b4c)]=q q=true b[da.Sa[-0x4bbd]or da:Ta(da.Ea"bN0_UCdYR4!aFU&",da.Ea"wL@N^mp1",-0x4bbd)]=q y,x,fa=T,0x4a9-x,T.Card else T=T(ia,S)x,X,_=da.Sa[-0x5f6c]or da:Ua(0x108,1,-0x5f6c),{},da.Sa[0x2341]or da:Ta(da.Ea"ZKXg=9SUlw_Qkx~1iwsF5e8$m{?+`G3I",da.Ea"z0$0V!3Jw|I4R2{",0x2341)X[da.Sa[-0x6b5a]or da:Ta(da.Ea"7z;ES",da.Ea"ZcG",-0x6b5a)]=_ S,ia=Q,Q.Telemetry end elseif x<0x3ec then ea(A,f)f,x,o={},x+-0x338,da.Sa[0x5826]or da:Ta(da.Ea"h&%95v?|-@Lwl?>=1ukm(W`i9",da.Ea"8W+dDM%FolQr-",0x5826)elseif x<=0x3ec then ia=ia(S)S=da.Sa[-0x6889]or da:Ta(da.Ea"wE)TK-5tV=",da.Ea"$%a&w",-0x6889)x=E<=N and(da.Sa[0x33b2]or da:Xa(0xb7e6379,0x20001c14,0x16,0x33b2))or x+-0x3b5 else x,D=da.Sa[0x6f55]or da:Xa(0x673abff6,2294628553,0x2ec,0x6f55),D(Q,M)M=da._[da.Sa[0x5231]or da:Ta(da.Ea"!cEjb(*",da.Ea"EVc",0x5231)]m,Q,M=D,M[da.Sa[-0x106c]or da:Ta(da.Ea"X9w478_)",da.Ea"q-hQ",-0x106c)],H[0b10][H[0b11]]end elseif x>0b1010111 then if x>0b10000111 then if x>=0b10010110 then if x<=0b10101011 then if x<0xa0 then if x>0x98 then W,x,fa={},da.Sa[-0x2b9d]or da:Ua(1,0x2d3,-0x2b9d),da.Sa[-0x54bd]or da:Ta(da.Ea"IN^EkbcG+V4JPGg_+$1P*$zG",da.Ea"U65DSF}**eY5",-0x54bd)W[da.Sa[-0x6b5a]or da:Ta(da.Ea"lg7W-",da.Ea"qsI",-0x6b5a)]=fa fa=da:s{s[0b1000],ea,f}W[da.Sa[-0x4789]or da:Ta(da.Ea"<+VD-vKqk",da.Ea"dE2T",-0x4789)]=fa o,J=A.Button,A elseif x<=0b10010110 then f[da.Sa[-0x7f7f]or da:Ta(da.Ea"C|(9y2m",da.Ea"KV$",-0x7f7f)],g,l=o,0xa0,0b11000111 o=0x64 f[da.Sa[-0x5afd]or da:Ta(da.Ea"$?fU",da.Ea"ga",-0x5afd)]=o o=0x1388 f[da.Sa[-0xd1d]or da:Ta(da.Ea"V^3B",da.Ea"E&",-0xd1d)]=o x,o=da.Sa[0x4a47]or da:Wa(0x60,0x4a47),0x32 f[da.Sa[-0x30a2]or da:Ta(da.Ea"H$nkM",da.Ea"He>",-0x30a2)]=o o="m"f[da.Sa[0x4385]or da:Ta(da.Ea">UO%{YNP",da.Ea"+yl7",0x4385)]=o o=c[0b10][c[0b11]][da.Sa[0x1d87]or da:Ta(da.Ea"-HwNy0ppvVw+r<",da.Ea"XxabokN",0x1d87)]f[da.Sa[-0x5772]or da:Ta(da.Ea"6f!O*Cj",da.Ea"Q$h",-0x5772)]=o o=da:v{c,B}else z=z(d,ga,B)x,U[da.Sa[0x7f9e]or da:Ta(da.Ea"Q(PU!Qc?oUV*",da.Ea"qi#JB",0x7f9e)]=0x8468/x,z d=da._[da.Sa[-0x4d41]or da:Ta(da.Ea"B<v6f@lO",da.Ea"e1m5",-0x4d41)]end elseif x<=0xa7 then if x>=0b10100010 then if x>0b10100010 then x,Q=da.Sa[0x33e4]or da:Ua(0b10111,1,0x33e4),da.h(Q(M))else x,D=da.Sa[-0x4751]or da:Xa(3381996317,0x36024014,0b101,-0x4751),D(Q)end else x,a=da.Sa[-0x9be]or da:Xa(0x77e8696b,2282918478,0b10001111,-0x9be),s[0b1000][0b10][s[0b1000][0b11]]w=a[da.Sa[-0x1d6c]or da:Ta(da.Ea"lLkbF3}2u",da.Ea"Fk{p",-0x1d6c)]end else W(fa,y)y,b={},da.Sa[-0x4584]or da:Ta(da.Ea"F4vsIFk!YF($M(=eWn}",da.Ea"(-C8@@V0p",-0x4584)y[da.Sa[-0x7f7f]or da:Ta(da.Ea"?HR)z%>",da.Ea"c%c",-0x7f7f)]=b b=0b10000 y[da.Sa[-0x5afd]or da:Ta(da.Ea"l(4q",da.Ea"*#",-0x5afd)]=b b=0b10010110 y[da.Sa[-0xd1d]or da:Ta(da.Ea"{Lsk",da.Ea"u>",-0xd1d)]=b b=1 y[da.Sa[-0x30a2]or da:Ta(da.Ea"_4C8`",da.Ea"ho%",-0x30a2)]=b b=c[0b10][c[0b11]][da.Sa[-0x1d4a]or da:Ta(da.Ea"sfAJ?t(03Xng",da.Ea"OFrcO",-0x1d4a)]x=E<N and(da.Sa[-0x279d]or da:Ua(1,0x91,-0x279d))or 0x173-x end elseif x>0xaf then if x>0xb0 then x=0x2a05e/x ia(S)S,ia=T[0b10][T[0b11]],V[0b10][V[0b11]]else L,ba,g=0b111,da._[da.Sa[0x59fb]or da:Ta(da.Ea"_F%&=-eA){",da.Ea"Td)ql",0x59fb)],0b100011 x,ba,_a,p=0x138-x,da.Sa[-0x5b82]or da:Ta(da.Ea"`PHE_-t(Cv",da.Ea"NAjGk",-0x5b82),C[0b10][C[0b11]],ba[da.Sa[-0x2c60]or da:Ta(da.Ea"M@(J",da.Ea"DF",-0x2c60)]end elseif x<=0xae then if x>0b10101101 then x,f[da.Sa[-0x7f7f]or da:Ta(da.Ea"2udbSC;",da.Ea"D?|",-0x7f7f)]=da.Sa[0x126b]or da:Xa(2584542943,0x24a20248,0b11011100,0x126b),o o=c[0b10][c[0b11]][da.Sa[-0x1803]or da:Ta(da.Ea"{#Til$5Mr*",da.Ea"*Xll~",-0x1803)]f[da.Sa[-0x5772]or da:Ta(da.Ea"w)u?hg#",da.Ea"nBV",-0x5772)]=o o=da:r{c,B}f[da.Sa[0x776b]or da:Ta(da.Ea"g@=K>tB0krt^",da.Ea")WYe?",0x776b)]=o A,ea=F,F.ColorPicker else Q=D x=E>N and(da.Sa[-0x4751]or da:Ua(1,0x15,-0x4751))or(da.Sa[-0x1459]or da:Xa(2429384506,0x2f220894,0x54,-0x1459))end else D,Q=da._[da.Sa[0x7288]or da:Ta(da.Ea"n>Qt!H8%",da.Ea"L`U)",0x7288)],s[0b10][0b10][s[0b10][0b11]]x,Q,M=da.Sa[0x3515]or da:Va(0b10100110,0b100,0x81,0x3515),Q.GetPlayers,Q end elseif x>0x90 then if x>0x93 then if x>0b10010100 then R=R(V,r)K[da.Sa[-0x385f]or da:Ta(da.Ea"(K@eS^*pm@",da.Ea"3EWkI",-0x385f)]=R r=s[0b1000][0b10][s[0b1000][0b11]]V=r[da.Sa[-0x1556]or da:Ta(da.Ea"&i?=V{{",da.Ea"mYM",-0x1556)]R=V[da.Sa[-0x5c16]or da:Ta(da.Ea"4su`(kULgy2Z;",da.Ea"{%8XcPX",-0x5c16)]x,K[da.Sa[0x2f3a]or da:Ta(da.Ea"O$n9q3<`IsVGOnQ2N!DY",da.Ea"-57Xlnf7Q8",0x2f3a)]=da.Sa[0x374a]or da:Xa(0x7b498bfd,2148941830,0b1001,0x374a),R else _=_(F,ea)f,A=da.Sa[0xe5d]or da:Ta(da.Ea"%)~G|T@L=|zy2dCQUc=f",da.Ea"f{<r1OHrzy",0xe5d),{}A[da.Sa[-0x7f7f]or da:Ta(da.Ea"J3tjg8v",da.Ea"A$I",-0x7f7f)]=f f=c[0b10][c[0b11]][da.Sa[-0x4aad]or da:Ta(da.Ea"DhVhZ9y<*",da.Ea"Nqc?",-0x4aad)]A[da.Sa[-0x5772]or da:Ta(da.Ea"b6rVEKm",da.Ea"JS6",-0x5772)]=f f=da:ta{c,B}x,A[da.Sa[0x776b]or da:Ta(da.Ea"@{qZh+>o7>*#",da.Ea"@cRC}",0x776b)]=da.Sa[0x4c1d]or da:Xa(0x2da5577b,3524435977,0x225,0x4c1d),f F,ea=_.Switch,_ end elseif x>=0b10010010 then if x<=0x92 then z=true U[da.Sa[0x4608]or da:Ta(da.Ea"<CBmJgu;Z91EK",da.Ea"$8YiWs{",0x4608)]=z U[da.Sa[0xc05]or da:Ta(da.Ea"1ZCeKbk+",da.Ea"z5q-",0xc05)]=z U[da.Sa[-0x68e8]or da:Ta(da.Ea"v5q6#PLaPS&rS",da.Ea"I=4dW`2",-0x68e8)]=z U[da.Sa[0x6c51]or da:Ta(da.Ea"ySy1ZrnMU`n*",da.Ea"OLo-g",0x6c51)]=z U[da.Sa[0x13b3]or da:Ta(da.Ea"LLN#Ps7PW0L;#OO",da.Ea"A?$7?b`b",0x13b3)]=z U[da.Sa[-0x58d2]or da:Ta(da.Ea"O$yo5N)6e_",da.Ea"q_$!n",-0x58d2)]=z z=false U[da.Sa[-0x197a]or da:Ta(da.Ea"FtljX4!C&x",da.Ea"kQ?1*",-0x197a)]=z U[da.Sa[-0x4aad]or da:Ta(da.Ea"38~vYzQ`^",da.Ea"y4zg",-0x4aad)]=z z=da.Sa[0x758a]or da:Ta(da.Ea"o{~hUl3f",da.Ea"F#X&",0x758a)U[da.Sa[0x11e7]or da:Ta(da.Ea"qSpyYHch$L0Zlql",da.Ea"KT|4brS<",0x11e7)]=z x=E<N and 0xa5-x or 0xfc-x else Q(M,m)x=g>L and x+-0b11 or x+0b11 end else U[da.Sa[-0x1ef5]or da:Ta(da.Ea"X+ykcWJ$4lRR",da.Ea"72PH$",-0x1ef5)]=z z=false U[da.Sa[-0x1ea6]or da:Ta(da.Ea"o2(PvSE;BU&_n",da.Ea"BffUr$N",-0x1ea6)]=z U[da.Sa[0x6b25]or da:Ta(da.Ea"uA23XoaO",da.Ea"mi6E",0x6b25)]=z U[da.Sa[0x65cf]or da:Ta(da.Ea"`{sbzLpH|uhtNV7",da.Ea"b0@szmZ$",0x65cf)]=z z=0b10000 U[da.Sa[-0x1d4a]or da:Ta(da.Ea"cTKRdb6mN<L;",da.Ea"+T1K4",-0x1d4a)]=z z=false U[da.Sa[0x799]or da:Ta(da.Ea"YTtor#EMe",da.Ea"=dmL",0x799)]=z ga=da._[da.Sa[-0x17f6]or da:Ta(da.Ea"lC`3?",da.Ea"+t&",-0x17f6)]d=ga[da.Sa[-0x39d1]or da:Ta(da.Ea"Qn+whvTb|",da.Ea"3Ede",-0x39d1)]z=d[da.Sa[-0x2535]or da:Ta(da.Ea"5SU`^brG3t<8=",da.Ea"0fhzeLI",-0x2535)]x=l<=g and(da.Sa[-0x73d5]or da:Wa(0b11110110,-0x73d5))or(da.Sa[-0x2fde]or da:Ua(1,0b10101101,-0x2fde))end elseif x>0b10001100 then if x<=0x8f then D(Q,M,m,T)x=l>ia and(da.Sa[0xe0c]or da:Wa(0xaf,0xe0c))or 0x651b/x else x,Q=da.Sa[0x6c81]or da:Wa(0b1001001,0x6c81),D end elseif x<0b10001010 then if x<=0b10001000 then p=p(ba,_a)K=s[0b1000][0b10][s[0b1000][0b11]]_a=K[da.Sa[-0x1556]or da:Ta(da.Ea"(cR$K-~",da.Ea"wS@",-0x1556)]ba=_a[da.Sa[-0x6bba]or da:Ta(da.Ea"30pXcX9rg)gns",da.Ea"6X9PnMF",-0x6bba)]p[da.Sa[0x4601]or da:Ta(da.Ea"4ecWBJO",da.Ea"f=&",0x4601)]=ba ba=1.2 p[da.Sa[-0x5360]or da:Ta(da.Ea"P2g;)a^_&UY5",da.Ea"$_0oS",-0x5360)]=ba x,_a=da.Sa[0x44d4]or da:Va(0x24,0b101010,0xb0,0x44d4),da._[da.Sa[0x59fb]or da:Ta(da.Ea"^%$Iy-5893",da.Ea"<?nX9",0x59fb)]else fa,x,W=J,0x134-x,J.Switch end elseif x<=0b10001010 then X(_,F)x=l<=g and(da.Sa[-0x1c8d]or da:Wa(0b1011001,-0x1c8d))or 0b11011111-x else N,l,z,x,U,g,E=0xa3,0b10,true,da.Sa[0x3f05]or da:Wa(0x92,0x3f05),{},0b1100101,0b1111 U[da.Sa[0x482f]or da:Ta(da.Ea"V5Ut+q)9;",da.Ea"EXXA",0x482f)]=z z=false U[da.Sa[0x6daa]or da:Ta(da.Ea"H`V#+AlUuq2m",da.Ea"gqW~n",0x6daa)]=z U[da.Sa[0x53f7]or da:Ta(da.Ea"FDc0q3da{2!zuvO2>",da.Ea"rf){9T6z",0x53f7)]=z z=true U[da.Sa[-0x32ad]or da:Ta(da.Ea"1bVOoMwk",da.Ea"$Q4E",-0x32ad)]=z U[da.Sa[-0x2b9a]or da:Ta(da.Ea"Tbw=uEN!1JBRl",da.Ea"SxrXs82",-0x2b9a)]=z U[da.Sa[-0x1610]or da:Ta(da.Ea"x&E8`i2",da.Ea"mih",-0x1610)]=z z=false U[da.Sa[-0x7e20]or da:Ta(da.Ea"pO6YesgD3b",da.Ea"FK_$I",-0x7e20)]=z end elseif x<0x6e then if x<0b1100111 then if x>=0x5e then if x<0b1100000 then x,D=da.Sa[-0x292b]or da:Va(0b11000,0,0x60,-0x292b),D(Q,M)M=da._[da.Sa[0x5231]or da:Ta(da.Ea"q8_vpvj",da.Ea"f7S",0x5231)]m,M,Q=D,H[0b10][H[0b11]],M[da.Sa[-0x106c]or da:Ta(da.Ea"%^=>vJlO",da.Ea"txlu",-0x106c)]elseif x>0b1100000 then Q=s[0b101][0b10][s[0b101][0b11]]D,M=Q[da.Sa[-0x14b8]or da:Ta(da.Ea"g{YJxQ>v_tHgdZ",da.Ea"0aN+i&j",-0x14b8)],da:Q{c,s[0b110]}Q,x,D=D,da.Sa[-0x7436]or da:Ua(0x5e,1,-0x7436),D.Connect else x,f[da.Sa[0x776b]or da:Ta(da.Ea"7W7;jIP`cHJp",da.Ea"b03;n",0x776b)]=0b101101011-x,o ea,A=F.Slider,F end elseif x<=0x5b then if x<=0b1011001 then ea,F=da.Sa[0x7a6]or da:Ta(da.Ea"8C;>TTMJ6yfpb{",da.Ea"66JvyD*",0x7a6),{}x,F[da.Sa[-0x7f7f]or da:Ta(da.Ea"su+YEiU",da.Ea"dFB",-0x7f7f)]=da.Sa[-0x92]or da:Va(0,0b1101001,0x125,-0b10010010),ea ea=c[0b10][c[0b11]][da.Sa[0x70c2]or da:Ta(da.Ea"F){}-5d",da.Ea"Q)2",0x70c2)]F[da.Sa[-0x5772]or da:Ta(da.Ea"@)pPf!2",da.Ea"ccc",-0x5772)]=ea ea=da:q{c,B}F[da.Sa[0x776b]or da:Ta(da.Ea"4MoG0BSq(#CI",da.Ea"{D3P$",0x776b)]=ea X,_=S.Switch,S else R[da.Sa[0x3dcb]or da:Ta(da.Ea"J_Zojx-TyX2H&bK",da.Ea"UEj81X?*",0x3dcb)],E,N=V,0x53,0xb2 R={[0b11]=1,[1]=R}R[0b10]=R x,R[0b10][R[0b11]]=da.Sa[0x526]or da:Xa(0x4de94366,2953227371,0xe6,0x526),da:F()V={[0b11]=1,[1]=V}V[0b10]=V V[0b10][V[0b11]]=da:X{z,U,j}r={[0b11]=1,[1]=r}r[0b10]=r r[0b10][r[0b11]]=da:ba{a,R,ca,c}v={[0b11]=1,[1]=v}v[0b10]=v v[0b10][v[0b11]]=da:u()O={[0b11]=1,[1]=O}O[0b10]=O O[0b10][O[0b11]]=da:ca{P,j,ca}t={[0b11]=1,[1]=t}t[0b10]=t end else _a=_a(K,R,V,r)ba[da.Sa[-0x385f]or da:Ta(da.Ea"%JBuo?)MqO",da.Ea"tahH7",-0x385f)]=_a R=s[0b1000][0b10][s[0b1000][0b11]]K=R[da.Sa[-0x1556]or da:Ta(da.Ea"FWny49s",da.Ea"wR-",-0x1556)]_a=K[da.Sa[-0x6bba]or da:Ta(da.Ea"f$UZsSC8OF5l;",da.Ea"BXlu^%>",-0x6bba)]ba[da.Sa[0x2f3a]or da:Ta(da.Ea"RCg9F-rpX}cycx=)xraf",da.Ea"zHzO&Ms*ez",0x2f3a)]=_a x=E>=V and 0x5194/x or 0x4eb4/x end elseif x<=0b1101010 then if x<=0x69 then if x<=0b1101000 then if x>0x67 then d={[0b11]=1,[1]=d}d[0b10]=d d[0b10][d[0b11]]=da:E()ga={[0b11]=1,[1]=ga}ga[0b10]=ga ga[0b10][ga[0b11]]=da:_a()B={[0b11]=1,[1]=B}B[0b10]=B B[0b10][B[0b11]],h=da:D{s[0b111],d,c},da:w{ga,c,s[0b111]}x,H=0b101010011-x,h else p=p(ba,_a)_a=da._[da.Sa[-0x45f]or da:Ta(da.Ea"5a=wy",da.Ea"tVI",-0x45f)]K,_a,x,ba=0b1010,0,0b101000100-x,_a[da.Sa[-0x2c60]or da:Ta(da.Ea"EhaP",da.Ea"Lj",-0x2c60)]end else E,x,G=0b110000,0x1554/x,C[da.Sa[-0x2c60]or da:Ta(da.Ea"zO|<",da.Ea"&;",-0x2c60)]end else A[da.Sa[-0x5772]or da:Ta(da.Ea"v961{f&",da.Ea"&*u",-0x5772)]=f f=da:ga{c,B}x,A[da.Sa[0x776b]or da:Ta(da.Ea"w-5qNnGhyGoB",da.Ea"B|(1p",0x776b)]=0xed42/x,f ea,F=_,_.Switch end elseif x>0x6b then x,F,_=x+0b1011000,X,X.Switch else p=p(ba,_a,K,R)C[0b10][C[0b11]][da.Sa[-0x385f]or da:Ta(da.Ea"GSN8r7S|;I",da.Ea"kxRZ}",-0x385f)]=p _a=s[0b1000][0b10][s[0b1000][0b11]]ba=_a[da.Sa[-0x1556]or da:Ta(da.Ea"^M1m6!T",da.Ea"7N-",-0x1556)]p=ba[da.Sa[0x6c9c]or da:Ta(da.Ea"U2AM_",da.Ea"3Lg",0x6c9c)]x,C[0b10][C[0b11]][da.Sa[0x2f3a]or da:Ta(da.Ea"U!odN3?wfbbEi5~2RSlb",da.Ea"Za`LRJ9)z$",0x2f3a)]=da.Sa[-0x6411]or da:Wa(0x3b,-0x6411),p p=0 C[0b10][C[0b11]][da.Sa[-0x17c1]or da:Ta(da.Ea"p7are2Q;g-;Rd%0KAo@",da.Ea"_(o#qW1HL",-0x17c1)]=p p=c[0b10][c[0b11]][da.Sa[0x70c2]or da:Ta(da.Ea"!9Djq;Q",da.Ea"T$2",0x70c2)]end elseif x>=0x7c then if x>=0x85 then if x<=0x86 then if x<=0b10000101 then N,E=0xb1,0b10000010 B[0b10],B[1]=H,h h,w,ga={},da.Sa[-0x15d2]or da:Ta(da.Ea"8)2ihcSX0X",da.Ea"!Nmku",-0x15d2),B x,h[0b10],h[1]=x+0x30,w,H H,a,B,w={},da.Sa[-0x7ba4]or da:Ta(da.Ea"R|6zSaY_PGXa",da.Ea"AVX>e",-0x7ba4),h,da.Sa[0x3c8]or da:Ta(da.Ea"wnLC#jQ",da.Ea"EaC",0x3c8)H[0b10],H[1]=a,w w,h={},H else _(F,ea)ea,A={},da.Sa[0x16bd]or da:Ta(da.Ea"&GOcDqf+lRzo7PHv`_11",da.Ea"6`UZ(7Po+z",0x16bd)ea[da.Sa[0x3b4c]or da:Ta(da.Ea"ba_;KMF",da.Ea"5Fh",0x3b4c)]=A F,_=Q,Q.Card x=l<=g and(da.Sa[0x6fde]or da:Wa(0x4d,0x6fde))or(da.Sa[-0x7c0]or da:Xa(0x3fd011d0,0x402d28c3,0b1000,-0x7c0))end else ha,N={},0b11011100 ca,ha=ha,{}j,ha=ha,{}P=ha ca={[0b11]=1,[1]=ca}ca[0b10]=ca j={[0b11]=1,[1]=j}j[0b10]=j P={[0b11]=1,[1]=P}P[0b10]=P x,ha=x+-0b11110,nil ha={[0b11]=1,[1]=ha}ha[0b10]=ha C=da._[da.Sa[-0x38a0]or da:Ta(da.Ea"4clooRx2y&aU@nXEC",da.Ea"ST|M>x?c",-0x38a0)]end elseif x<=0b10000011 then if x<=0b1111100 then a=a(ca)a={[0b11]=1,[1]=a}a[0b10]=a ca=da.Sa[0x5de0]or da:Ta(da.Ea"Ov`u9m%7*-(Q4m`n#Bk",da.Ea"vGVS=2Dy6",0x5de0)a[0b10][a[0b11]][da.Sa[0x1b5f]or da:Ta(da.Ea"u7Qn(",da.Ea";NS",0x1b5f)]=ca x=L>k and(da.Sa[0x38ae]or da:Va(0,0b11110,0b1111,0x38ae))or 0x5fe8/x else h,H,ga,w={},da.Sa[0x2821]or da:Ta(da.Ea"zV%%-w7=?KBdG",da.Ea"#!xMV>i",0x2821),B,da.Sa[0x7907]or da:Ta(da.Ea"eq-Frr5!?J$o_%=",da.Ea"ZScRk1~L",0x7907)h[0b10],h[1]=w,H a,B,H=da.Sa[0x1557]or da:Ta(da.Ea"Jg2evv*ZV-rOl1z",da.Ea"i~o$*!f*",0x1557),h,{}H[1],x,H[0b10]=w,da.Sa[-0x1045]or da:Xa(0x42b4f3ea,0x1d42004d,0xea,-0x1045),a w,h,ca={},H,da.Sa[0x723b]or da:Ta(da.Ea"yiH!%xJg#X",da.Ea"tT-s}",0x723b)end else x,E,z=0x11c-x,0x64,0b1101 U[da.Sa[-0x7f03]or da:Ta(da.Ea"$|+>i*CBJ$",da.Ea"wh2gt",-0x7f03)]=z z=0x12c U[da.Sa[0x1d87]or da:Ta(da.Ea"l(F1AUaF+U7F4_",da.Ea"H+ZDb*#",0x1d87)]=z d=da._[da.Sa[-0x4d41]or da:Ta(da.Ea"rdG0wOYH",da.Ea"-Z|v",-0x4d41)]z,ga,d,B=d[da.Sa[-0xf73]or da:Ta(da.Ea"1(!7rw;dq",da.Ea"TIFK",-0xf73)],0b10000010,0x3b,0xf6 end elseif x<=0b1110110 then if x>0x73 then z=z(d,ga,B)x=E<=B and(da.Sa[0x5ae9]or da:Xa(0x27dd4c71,3223494699,0x13,0x5ae9))or(da.Sa[-0x279d]or da:Ua(1,0b10010001,-0x279d))elseif x>0b1101111 then x,_[da.Sa[0x3b4c]or da:Ta(da.Ea"i}kDUx&",da.Ea"oZk",0x3b4c)]=0x339-x,F X,S=Q,Q.Card elseif x>0x6e then A=da.Sa[-0x1fed]or da:Ta(da.Ea"@<4&Ww`<-=)a<-^",da.Ea"0@JSaFR%",-0x1fed)ea[da.Sa[-0x7f7f]or da:Ta(da.Ea"Y=uIBOa",da.Ea"<RA",-0x7f7f)]=A A=c[0b10][c[0b11]][da.Sa[-0x32ad]or da:Ta(da.Ea"a4h<F5Yh",da.Ea"f<rO",-0x32ad)]ea[da.Sa[-0x5772]or da:Ta(da.Ea"d)YzFNB",da.Ea"xGe",-0x5772)]=A x,A=da.Sa[-0x602e]or da:Va(0b11,0b10010010,0b110010100,-0x602e),da:oa{c,B}ea[da.Sa[0x776b]or da:Ta(da.Ea"yz?fElJf$Amj",da.Ea"<Yk@n",0x776b)]=A F,_=X,X.Switch else o=da:x{c,B}x,f[da.Sa[0x776b]or da:Ta(da.Ea"z2;7oljdrfmH",da.Ea"{0)fm",0x776b)]=da.Sa[0x1913]or da:Ua(1,0x1a1,0x1913),o A,ea=F,F.ColorPicker end elseif x<=0b1111000 then x=x+0x35 Q(M,m)else x=da.Sa[0x57f8]or da:Va(0b11,0x83,0b11001010,0x57f8)end elseif x>0x30 then if x<=0b1001000 then if x<=0x3e then if x>=0x37 then if x<0x3d then if x<=0x37 then T,N,E=ia..S,0x2b,0x3d x,M=da.Sa[0x743a]or da:Xa(0x41016767,2432434492,0b1010110,0x743a),m..T Q[da.Sa[-0x8cd]or da:Ta(da.Ea"no=gDpi?Nd",da.Ea"&_pN6",-0x8cd)]=M m=da._[da.Sa[0x238d]or da:Ta(da.Ea"pz)m8#{",da.Ea"we<",0x238d)]T,m,M=0x26c,0x1c2,m[da.Sa[-0x4610]or da:Ta(da.Ea"tJM=(AgjR-Q5y",da.Ea"Z!~<T%>",-0x4610)]else C[0b10][C[0b11]][da.Sa[0x553b]or da:Ta(da.Ea"QFD84cw}M",da.Ea"2pR_",0x553b)]=p x,ba=da.Sa[0x81b]or da:Va(0,0b100001,0b1000110,0x81b),da._[da.Sa[0x59fb]or da:Ta(da.Ea"oM*Zqv}dX@",da.Ea"RLKd|",0x59fb)]p,ba,_a=ba[da.Sa[-0x2c60]or da:Ta(da.Ea"TTns",da.Ea"H2",-0x2c60)],da.Sa[-0x863]or da:Ta(da.Ea"W*zICK|0NW",da.Ea"^Qcra",-0x863),C[0b10][C[0b11]]end elseif x<=0x3d then K,ba,C,l,g=da.Sa[0x3bfe]or da:Ta(da.Ea"%r_&d>KH4n>H",da.Ea"!bD!4",0x3bfe),{},p,0b1110010,0b1101000 ba[0b10],ba[1]=K,_a x,p=0b11000010-x,ba z[0b110],z[0b1011],z[0b1100],z[0b11],z[0b1010],z[0b1001],z[0b1110],z[0b1101],z[0b10],z[1],z[0b101],z[0b1000],z[0b100],z[0b111]=w,ha,G,B,P,j,p,C,ga,d,H,ca,h,a U=z U={[0b11]=1,[1]=U}U[0b10]=U d,H,h,B={},da.Sa[0x3c8]or da:Ta(da.Ea"w?~m%i~",da.Ea"DB}",0x3c8),da.Sa[-0x6e62]or da:Ta(da.Ea"hy<Yp",da.Ea"VZZ",-0x6e62),{}else x,Q=da.Sa[-0x710a]or da:Wa(0b11100000,-0x710a),s[1][0b10][s[1][0b11]]D,M=Q[da.Sa[0x4ac4]or da:Ta(da.Ea"<v8fZJm}H",da.Ea"jZC%",0x4ac4)],da:Y{s[0b110],u,c}Q,D=D,D.Connect end elseif x>0b110011 then G=G()G={[0b11]=1,[1]=G}G[0b10]=G x,ba=da.Sa[0x38ae]or da:Ua(0b11111,1,0x38ae),da._[da.Sa[-0x17f6]or da:Ta(da.Ea"<h<0s",da.Ea"(xC",-0x17f6)]p=ba[da.Sa[-0x47ae]or da:Ta(da.Ea"i)D#u6VNC6uxNyC0QV})yZ",da.Ea"yi=oc3-AQl",-0x47ae)]C=p[da.Sa[-0x5885]or da:Ta(da.Ea"mlz|y6(qL",da.Ea"Kw#1",-0x5885)]G[0b10][G[0b11]][da.Sa[0x3416]or da:Ta(da.Ea"<_>uC_tG<M_xA",da.Ea"l7|#$pa",0x3416)]=C C=true G[0b10][G[0b11]][da.Sa[-0x69bf]or da:Ta(da.Ea"uytAuKAc5W7AcD",da.Ea"Oky+=`2",-0x69bf)]=C p=da._[da.Sa[0x59fb]or da:Ta(da.Ea"by^Y$U0MPd",da.Ea"ePJ{_",0x59fb)]p,C=da.Sa[-0x1f57]or da:Ta(da.Ea"BZCB-00",da.Ea"@nr",-0x1f57),p[da.Sa[-0x2c60]or da:Ta(da.Ea"Qdvs",da.Ea"JO",-0x2c60)]elseif x<=0b110001 then x=da.Sa[-0x5205]or da:Wa(0x134,-0x5205)else i,e,A=0b100001,0b10100100,da.Sa[0x3489]or da:Ta(da.Ea"SOgIj+ZZS&5dqs7",da.Ea"YQAi6Xb1",0x3489)ea[da.Sa[-0x7f7f]or da:Ta(da.Ea"#RTgB<p",da.Ea"Wr+",-0x7f7f)]=A A=c[0b10][c[0b11]][da.Sa[0x6c51]or da:Ta(da.Ea"OdW=NQ51x3Yy",da.Ea"3+Z(q",0x6c51)]ea[da.Sa[-0x5772]or da:Ta(da.Ea"Jn{zS4*",da.Ea"lWG",-0x5772)]=A A=da:ja{c,B}x,ea[da.Sa[0x776b]or da:Ta(da.Ea">-=c5#r#aZzy",da.Ea"+bfc!",0x776b)]=x+0b100001110,A _,F=X.Switch,X end elseif x>=0x45 then if x>0x47 then b[da.Sa[-0x6b5a]or da:Ta(da.Ea"nm4v4",da.Ea"QqB",-0x6b5a)]=q x,q=da.Sa[0x292c]or da:Ua(1,0x39b,0x292c),da:W{s[0b1000]}b[da.Sa[-0x4789]or da:Ta(da.Ea"KQEmeD7_m",da.Ea"-a&8",-0x4789)]=q fa,y=W.Button,W elseif x>0b1000101 then T={[0b11]=1,[1]=T}T[0b10]=T ia=s[0b110][0b10][s[0b110][0b11]]x=T[0b10][T[0b11]]~=ia and(da.Sa[-0x1109]or da:Wa(0b11100111,-0x1109))or 0x12c-x else D=D(Q,M)M=da._[da.Sa[0x5231]or da:Ta(da.Ea"+8fLk%K",da.Ea"dae",0x5231)]Q,x,m,M=M[da.Sa[-0x106c]or da:Ta(da.Ea"GV`H6@1_",da.Ea"(w$o",-0x106c)],da.Sa[-0x69e2]or da:Va(0x81,0x91,0b11,-0x69e2),D,H[0b10][H[0b11]]end elseif x>=0x41 then if x>0x41 then F,x,ea=_.Select,da.Sa[-0x6b3f]or da:Wa(0x35c,-0x6b3f),_ else x,V=x+0x1a,V(r,v)end else x,p=da.Sa[0x88b]or da:Wa(0b11101000,0x88b),p(ba,_a)C[0b10][C[0b11]][da.Sa[-0x405a]or da:Ta(da.Ea"DkcLe",da.Ea"Pk8",-0x405a)]=p ba=da._[da.Sa[0x238d]or da:Ta(da.Ea"SLtiOFa",da.Ea"tpW",0x238d)]ba,p=1,ba[da.Sa[-0x2c60]or da:Ta(da.Ea"s-d$",da.Ea"!~",-0x2c60)]end elseif x<=0b1010000 then if x<=0b1001110 then if x<=0b1001101 then if x<=0b1001010 then if x<=0x49 then x,Q=0x11fb9/x,s[0b10][0b10][s[0b10][0b11]]M,D=O[0b10][O[0b11]],Q[da.Sa[-0x7493]or da:Ta(da.Ea"l!>Ony;e@4h^Wr7N_z",da.Ea"93<Gd$K}K",-0x7493)]D,Q=D.Connect,D else x,Q=0x8f-x,s[0b10][0b10][s[0b10][0b11]]D,M=Q[da.Sa[-0x567c]or da:Ta(da.Ea"I!7wo));Cp#?}r",da.Ea"v!Y8YY5",-0x567c)],da:H{H,r,s[0b110],V}D,Q=D.Connect,D end else N,x,E=0b1111011,0xe1-x,0b110111 end else N,x,Q,E=0x49,0x106-x,D,0x68 end elseif x<=0x4f then x,F[da.Sa[0x776b]or da:Ta(da.Ea"?K?$+!#iP*#s",da.Ea">IPM!",0x776b)]=0x10022/x,ea X,_=S.Switch,S else a[0b10][a[0b11]][da.Sa[0x414a]or da:Ta(da.Ea"6YftY;Yk",da.Ea"J&!{",0x414a)]=w[0b10][w[0b11]]x=E<N and x+0x37 or 0x4830/x end elseif x>0b1010100 then if x>0x55 then k,L,f=0x6e,0xf4,da.Sa[0x16cb]or da:Ta(da.Ea"^j?JzbIA=(k`(1Yj|FaoC{u+|",da.Ea"H0wHKq#AeXETj",0x16cb)A[da.Sa[-0x7f7f]or da:Ta(da.Ea"Ij9$`82",da.Ea"$#n",-0x7f7f)]=f x,f=da.Sa[-0x4838]or da:Va(0x204,0x200,0x354,-0x4838),c[0b10][c[0b11]][da.Sa[0x6b18]or da:Ta(da.Ea"`6AS%-2T8M!jatl%m",da.Ea"leOKuP^k",0x6b18)]A[da.Sa[-0x5772]or da:Ta(da.Ea"G;a=j2L",da.Ea"4q^",-0x5772)]=f f=da:fa{c,B}A[da.Sa[0x776b]or da:Ta(da.Ea"F`F>AADa}q8U",da.Ea"-*feT",0x776b)]=f ea,F=_,_.Switch else A[da.Sa[-0x7f7f]or da:Ta(da.Ea"Rj_-sbp",da.Ea"(HQ",-0x7f7f)]=f o,W,J,fa={},da.Sa[-0x30e6]or da:Ta(da.Ea"#<m0TwjT",da.Ea"ZPSG",-0x30e6),da.Sa[0x758a]or da:Ta(da.Ea"z+ck#U&{",da.Ea"rZ9p",0x758a),da.Sa[-0x3025]or da:Ta(da.Ea"5!NZnIR",da.Ea"xm*",-0x3025)o[1],o[0b10],o[0b11]=J,W,fa f=o A[da.Sa[0x42d4]or da:Ta(da.Ea"k#<?PX+y0",da.Ea"Ee75",0x42d4)]=f f=c[0b10][c[0b11]][da.Sa[0x11e7]or da:Ta(da.Ea"cIrC#JbG>FGW;-R",da.Ea"2w9t3m?8",0x11e7)]A[da.Sa[-0x5772]or da:Ta(da.Ea"d{0JOPX",da.Ea"E-C",-0x5772)]=f f=da:ha{c,B}A[da.Sa[0x776b]or da:Ta(da.Ea"1v*GeD>`gOE&",da.Ea"BMVeY",0x776b)]=f x=L<k and 0b10011100-x or x+-0x12 end elseif x>=0x53 then if x>0x53 then M,D,X=da.Sa[-0x7874]or da:Ta(da.Ea"IhfOqpw{TYXNAnEl;P;y",da.Ea"vVnlv_M++z",-0x7874),s[1][0b10][s[1][0b11]],da._[da.Sa[-0x17f6]or da:Ta(da.Ea"FtY%#",da.Ea"-E{",-0x17f6)]x,S=x+0b111011,X[da.Sa[0x19c0]or da:Ta(da.Ea"SP_sa=2BXC9g#fhRC5",da.Ea"3Lt|{{&Wf",0x19c0)]ia=S[da.Sa[-0x2501]or da:Ta(da.Ea"q3q9x|HA",da.Ea"qK)D",-0x2501)]T,ia=ia[da.Sa[-0x5772]or da:Ta(da.Ea"M#+5Lbp",da.Ea"s1N",-0x5772)],1 Q,m,D,T=D,T+ia,D.BindToRenderStep,da:P{G,j,ha,V,v,C,s[0b11],c,ca,s[0b101],t,s[0b110],P}else k,ea,x,L=0x83,c[0b10][c[0b11]][da.Sa[0x6daa]or da:Ta(da.Ea"HR5EfBJW_L3I",da.Ea"!3Bq5",0x6daa)],x+0b100001110,0xb3 F[da.Sa[-0x5772]or da:Ta(da.Ea"_6f`##Q",da.Ea"XrK",-0x5772)]=ea ea=da:aa{c,B}F[da.Sa[0x776b]or da:Ta(da.Ea"d+T9+RqI7?Py",da.Ea"6(WT+",0x776b)]=ea X,_=S.Switch,S end else ca(j)j=a[0b10][a[0b11]][da.Sa[0x414a]or da:Ta(da.Ea"3>pAA6$S",da.Ea"a(i3",0x414a)]ca=not j x=ca and x+-1 or(da.Sa[0x2f52]or da:Wa(0x87,0x2f52))end elseif x<=0x19 then if x>0b1101 then if x<0x16 then if x>=0b10011 then if x>0b10011 then L,k=0b1011000,0b10110101 D={[0b11]=1,[1]=D}D[0b10]=D m,M,x,Q=c[0b10][c[0b11]][da.Sa[0x482f]or da:Ta(da.Ea"l#=bUkm<D",da.Ea"jQr6",0x482f)],D[0b10][D[0b11]],da.Sa[0x1c90]or da:Ua(0xfc,1,0x1c90),D[0b10][D[0b11]].SetActiveLED else z=false U[da.Sa[-0x643f]or da:Ta(da.Ea"NmMg{@poE3j@Nb",da.Ea"rR!Wf1p",-0x643f)]=z U[da.Sa[0x6b18]or da:Ta(da.Ea"fw)eZ(}cLbSgzBDv;",da.Ea">AK<}%Fz",0x6b18)]=z z=true U[da.Sa[-0x8ce]or da:Ta(da.Ea"=T!a}y6C`I%MHKd",da.Ea"hTCk7J)-",-0x8ce)]=z z=false x,U[da.Sa[-0x657a]or da:Ta(da.Ea";^td?-`jFZ-T",da.Ea"Jsqj7",-0x657a)]=da.Sa[-0x3ade]or da:Xa(0x6af24594,0x1a8ea,0x84,-0x3ade),z U[da.Sa[0x70c2]or da:Ta(da.Ea"Xfj?hNB",da.Ea"Q#t",0x70c2)]=z z=0b110010 U[da.Sa[-0x4ae5]or da:Ta(da.Ea"ys&@W<Yj@Of5F3P",da.Ea"44|(b)$#",-0x4ae5)]=z z=1.5 U[da.Sa[-0x2d65]or da:Ta(da.Ea"Z|sTtRcK1)jPPW0Py",da.Ea"00Exog(C",-0x2d65)]=z end else y,q,x,b=b[da.Sa[-0x14d5]or da:Ta(da.Ea"l@Hdk2HO",da.Ea"qF~z",-0x14d5)],da.Sa[-0x7a35]or da:Ta(da.Ea"I2oaMc1x9We*",da.Ea"0MKg>",-0x7a35),da.Sa[0x2756]or da:Xa(3707049895,0x2100895b,0x13b,0x2756),{}b[da.Sa[0x3b4c]or da:Ta(da.Ea"JBu5R3I",da.Ea";%@",0x3b4c)]=q q=da.Sa[0x2c48]or da:Ta(da.Ea"I$r",da.Ea"Yy",0x2c48)b[da.Sa[-0x6b5a]or da:Ta(da.Ea"1sN#_",da.Ea"d{F",-0x6b5a)]=q q=da.Sa[-0x2a4d]or da:Ta(da.Ea"2DEiHq-7=",da.Ea"7Qs~",-0x2a4d)b[da.Sa[0x6b46]or da:Ta(da.Ea"O}J^K",da.Ea"!5I",0x6b46)]=q q=0b11 b[da.Sa[0x58a8]or da:Ta(da.Ea"_`Hv#$e@y|",da.Ea"#r?^=",0x58a8)]=q end elseif x<0b10111 then ea[da.Sa[-0x5772]or da:Ta(da.Ea"kcFy|qW",da.Ea"<i-",-0x5772)],N,x,E=A,0b10010000,da.Sa[-0x51dc]or da:Ua(1,0x139,-0x51dc),0xdb A=da:G{c,B}ea[da.Sa[0x776b]or da:Ta(da.Ea"lAwePyr7@~xc",da.Ea"WXI0k",0x776b)]=A _,F=X.Switch,X elseif x>0x17 then x,z=da.Sa[0x2fd2]or da:Va(0x44,0x24,0x16,0x2fd2),z(d,ga,B)U[da.Sa[-0x1803]or da:Ta(da.Ea"kGkiIw!izk",da.Ea"$&}OC",-0x1803)]=z d=da._[da.Sa[-0x4d41]or da:Ta(da.Ea"mA6j0su2",da.Ea"BG}d",-0x4d41)]z,ga,B,d=d[da.Sa[-0xf73]or da:Ta(da.Ea"Pr778noMf",da.Ea"3&<$",-0xf73)],0x9e,0b1011,0xf5 else D,Q,M=D(da.i(Q))D,Q,M=da.g(D,Q,M)m,T=D(Q,M)M=m x=M==nil and 0b1100001-x or x+0b110000 end elseif x>0b1000 then if x>=0b1100 then if x>0b1100 then R=0 K[da.Sa[-0x17c1]or da:Ta(da.Ea"cT!@$DlMm6M|FxOCy`k",da.Ea"^j}Zf5Ir>",-0x17c1)]=R x,V=x+0xf0,da._[da.Sa[0x59fb]or da:Ta(da.Ea"!y9|$>l<tI",da.Ea"kqC8)",0x59fb)]r,V,R=K,da.Sa[-0x863]or da:Ta(da.Ea"uY@9<h@%96",da.Ea"@?p*T",-0x863),V[da.Sa[-0x2c60]or da:Ta(da.Ea"^#AP",da.Ea"ng",-0x2c60)]else A=da.Sa[0x5b98]or da:Ta(da.Ea"bK5=|03lP(YbPH*S^",da.Ea"QE+ohsx|",0x5b98)ea[da.Sa[-0x7f7f]or da:Ta(da.Ea"xi6P1nE",da.Ea"PW1",-0x7f7f)]=A A=c[0b10][c[0b11]][da.Sa[-0x58d2]or da:Ta(da.Ea"5@iB^6=DKp",da.Ea"2yG2P",-0x58d2)]ea[da.Sa[-0x5772]or da:Ta(da.Ea"WWZk3R{",da.Ea"p)v",-0x5772)]=A A=da:J{c,B}x,ea[da.Sa[0x776b]or da:Ta(da.Ea"P>am-ev9b-dj",da.Ea"n~&um",0x776b)]=0x92-x,A _,F=X.Switch,X end else i,fa,y,e=0x67,{},da.Sa[-0x4fee]or da:Ta(da.Ea"xUUw}A`DHA|0mWY3S6H",da.Ea"Ic-+AbKmO",-0x4fee),0b100100 fa[da.Sa[-0x7f7f]or da:Ta(da.Ea"qY#Z0g8",da.Ea"aqj",-0x7f7f)]=y y=false x,fa[da.Sa[-0x5772]or da:Ta(da.Ea"FZ>ng8~",da.Ea"op}",-0x5772)]=0x15de/x,y y=da:pa{c}fa[da.Sa[0x776b]or da:Ta(da.Ea"E7XvS1=O^L00",da.Ea"<I}oi",0x776b)]=y W,J=o,o.Switch end elseif x>=0b111 then if x<=0b111 then Q(M,m)x,Q=x+0x37,D else E,N,W=0xcd,0b1001,da.Sa[0x16ba]or da:Ta(da.Ea"$+4~~r>(k#t}ea2=l",da.Ea"*~Cx6)S3",0x16ba)x,J[da.Sa[-0x7f7f]or da:Ta(da.Ea"e*RGUUH",da.Ea"pE3",-0x7f7f)]=da.Sa[-0x700a]or da:Xa(3465074443,0x30150ac3,0x212,-0x700a),W W=ea[0b10][ea[0b11]]end elseif x>1 then D,x,Q=I,x+-0b101,s[0b110][0b10][s[0b110][0b11]]Q=Q[da.Sa[0x665]or da:Ta(da.Ea">oU`l$vMV_+5",da.Ea";Idk%",0x665)]else x=0b11101010-x D(Q)end elseif x>0x27 then if x>0b101010 then if x>0x2e then D=D(Q,M)M=da._[da.Sa[0x5231]or da:Ta(da.Ea"3d0=E8v",da.Ea"qJ9",0x5231)]m,M,x,Q=D,H[0b10][H[0b11]],da.Sa[-0x42ac]or da:Va(0,0b100,0b11,-0x42ac),M[da.Sa[-0x106c]or da:Ta(da.Ea"`vFAv9YX",da.Ea"H*b;",-0x106c)]else ha=da.Sa[-0x196d]or da:Ta(da.Ea"GDS1t6l68$1O",da.Ea"iBv3L",-0x196d)j[1],j[0b10]=P,ha P,ca,G,ha={},j,da.Sa[0x3d0d]or da:Ta(da.Ea"_6x<O15nBf(Va6#",da.Ea"AXd?%Zn^",0x3d0d),da.Sa[0x69ac]or da:Ta(da.Ea"v6F3h@~M+(Ztn",da.Ea"fE^nA{Q",0x69ac)P[0b10],P[1]=G,ha ha,C,j={},da.Sa[0x51f0]or da:Ta(da.Ea"4--cI&Py~CQpV>)",da.Ea"B!Y?{c0&",0x51f0),P ha[1],ha[0b10]=G,C P=ha x=E<N and x+0x3c or(da.Sa[-0x354f]or da:Ua(0b101010,1,-0x354f))end elseif x>=0x29 then if x>0b101001 then p,G=da.Sa[0x2ac4]or da:Ta(da.Ea"0JLgh3ch1u",da.Ea"6%5f#",0x2ac4),{}G[0b10],G[1]=p,C C,p,ha,ba={},da.Sa[0x69ac]or da:Ta(da.Ea"Ncz<*wNU!dI;a",da.Ea"$4R1<1O",0x69ac),G,da.Sa[-0x3692]or da:Ta(da.Ea"+`Z9V@Q(hZ(?`g@=>",da.Ea"+k`c?)Q$",-0x3692)C[1],C[0b10]=p,ba x,G,_a,p=da.Sa[0x4c21]or da:Xa(0xc2586bc,0x608a0932,0b111101,0x4c21),C,da.Sa[-0x555]or da:Ta(da.Ea"?{L>++7r@l)p_DN+5",da.Ea"U#<(V8NC",-0x555),{}p[0b10],p[1]=_a,ba else g,x,l=0b11001110,x+0x29a,0b110000 end else x,E,N,X,_,S=da.Sa[0x7da2]or da:Va(0x200,0,0b10010111,0x7da2),0x92,0x97,H[0b10][H[0b11]],ia,X[da.Sa[-0x106c]or da:Ta(da.Ea"jW)i4D!B",da.Ea"%~<3",-0x106c)]end elseif x>0b100000 then if x<=0b100011 then if x>0x22 then x,V=da.Sa[0x4388]or da:Wa(0b11011100,0x4388),1 r,v=V,-0b10000 else x,ba=da.Sa[0x65b7]or da:Ua(1,0b11100010,0x65b7),ba(_a,K)K=da._[da.Sa[0x238d]or da:Ta(da.Ea"qr{)>!~",da.Ea"fc5",0x238d)]K,R,V,_a=1,-0b10000,0,K[da.Sa[-0x2c60]or da:Ta(da.Ea"9~1@",da.Ea"aR",-0x2c60)]r=K end else ea[da.Sa[-0x5772]or da:Ta(da.Ea"80#YcD*",da.Ea"icS",-0x5772)]=A A=da:ia{c,B}ea[da.Sa[0x776b]or da:Ta(da.Ea"Fry0f9-}V!8v",da.Ea"ok`7q",0x776b)]=A F,x,_=X,da.Sa[-0x1ef3]or da:Xa(0xfe8d22,0x3e0013f0,0b110101101,-0x1ef3),X.Switch end elseif x<0b11111 then if x>0x1a then y=true fa[da.Sa[-0x4efd]or da:Ta(da.Ea"H<2R~oHP",da.Ea"K=O6",-0x4efd)]=y x,y=0x299a/x,da:ma{s[0b1000],s[0b110],ha}fa[da.Sa[-0x4789]or da:Ta(da.Ea"i(wC_W-qS",da.Ea"Ob^5",-0x4789)]=y W,J=o,o.Button else f[da.Sa[-0x5afd]or da:Ta(da.Ea"@5{^",da.Ea"q5",-0x5afd)]=o o=0b10110 f[da.Sa[-0xd1d]or da:Ta(da.Ea"cUwX",da.Ea"Is",-0xd1d)]=o o=1 f[da.Sa[-0x30a2]or da:Ta(da.Ea"R}*0u",da.Ea"X9N",-0x30a2)]=o o=da.Sa[-0x4103]or da:Ta(da.Ea"pri",da.Ea"&;",-0x4103)x,f[da.Sa[0x4385]or da:Ta(da.Ea"uW(+PY(M",da.Ea"I0gI",0x4385)]=da.Sa[0x64de]or da:Wa(0x31,0x64de),o o=c[0b10][c[0b11]][da.Sa[-0x7f03]or da:Ta(da.Ea")m?{B$W@R~",da.Ea"HR?Q@",-0x7f03)]f[da.Sa[-0x5772]or da:Ta(da.Ea"4tF$TJp",da.Ea"7FY",-0x5772)]=o o=da:ka{c,B}f[da.Sa[0x776b]or da:Ta(da.Ea"<*yeS%dayR&H",da.Ea"a#X>p",0x776b)]=o A,ea=F,F.Slider end elseif x<=0x1f then x,ba=x+0xa6,w[0b10][w[0b11]]else l,x,Q=0b1000011,da.Sa[0x369b]or da:Xa(2343419365,0x70504037,0b1100001,0x369b),D end until false end end,function(e,f)return function(c)local _,a a=e.Ya[0x2279]or e:hb(0,3034931307,3034931273,0x2279)repeat if a<=0b100010 then _=f[1][0b10][f[1][0b11]]_[e.kb[0x3caa]or e:lb(e.Ea"zKmvxn{}B",e.Ea">i!1",0x3caa)]=c a,_=e.Sa[0x23c1]or e:Wa(0xe9,0x23c1),f[0b10][0b10][f[0b10][0b11]]else _()return end until false end end,function(e,f)return function(c)local _,a a=e.Sa[-0x4e4e]or e:Wa(0b110100,-0x4e4e)while true do if a>0b110100 then _()return else _=f[1][0b10][f[1][0b11]]a,_[e.Sa[-0x1d4a]or e:Ta(e.Ea"Xg}TbY%bLLTL",e.Ea"pRry)",-0x1d4a)]=e.Sa[-0x6197]or e:Va(0,0,0x95,-0x6197),c _=f[0b10][0b10][f[0b10][0b11]]end end end end,function(e,f)return function(c)local a,_ a=e.Sa[0x6839]or e:Wa(0b10101100,0x6839)while true do if a>=0xac then _=f[1][0b10][f[1][0b11]]_[e.Sa[0x799]or e:Ta(e.Ea"|AS=wm~X}",e.Ea"0`0Z",0x799)]=c a,_=e.Sa[0x2c03]or e:Wa(0x21,0x2c03),f[0b10][0b10][f[0b10][0b11]]else _()return end end end end,function(g,i)return function()local l,k,d,c,j,h,f,e,b j=g.Sa[-0x5bf1]or g:Wa(0b11101,-0x5bf1)while true do if j>=0x9c then if j<0b10111100 then if j>0b10100001 then h=g.Sa[-0x1ea6]or g:Ta(g.Ea"S>t{$2y5qZA{z",g.Ea"d`ugY3I",-0x1ea6)j=e~=h and 0x5d30/j or(g.Sa[-0x4bfb]or g:Ua(1,0b10111100,-0x4bfb))elseif j>0b10100000 then j,c[e]=g.Sa[-0x4bfb]or g:Va(0,0x88,0b10110100,-0x4bfb),f elseif j<=0x9c then h=h(l)l=g.Sa[-0x4d41]or g:Ta(g.Ea"4gCZm;9C",g.Ea"Xp&9",-0x4d41)j=h==l and(g.Sa[-0x381e]or g:Xa(0x8bbd57b,4144234690,0x23,-0x381e))or 0x6180/j else j,h,l=0x97e0/j,g._[g.Sa[0x2745]or g:Ta(g.Ea"_D0I*P}~",g.Ea"x<7&",0x2745)],f end elseif j<=0b11100011 then if j>0xbd then j,e=g.Sa[0x42f5]or g:Xa(0x1b5ce8bc,3833725267,0b100010,0x42f5),g.h(e(f,h))elseif j<=0b10111100 then e,f=k(b,d)d=e j=d==nil and j+0b110110 or(g.Sa[-0x67a2]or g:Va(0b100000,0b101000,0b10101000,-0x67a2))else h=h(l)j,c[e]=g.Sa[-0x4bfb]or g:Xa(3830547932,0x108e7a19,0b10110100,-0x4bfb),h end elseif j>0xf2 then h=h(l)l=g.Sa[-0x29a0]or g:Ta(g.Ea"+KgI+)|N_y",g.Ea"=`Z4+",-0x29a0)j=h==l and j+-0xa5 or(g.Sa[-0x29a]or g:Ua(1,0b10100001,-0x29a))else h,e,k,j,d,b=c,i[1][0b10][i[1][0b11]],g._[g.Sa[0x18bf]or g:Ta(g.Ea"I?pS>CI",g.Ea"tV#",0x18bf)],g.Sa[0x7556]or g:Wa(0xe3,0x7556),g.Sa[-0x5595]or g:Ta(g.Ea"LWt4pXix2pYPB4l|HUFc#F1;g",g.Ea"(*)wK5D}B0`gH",-0x5595),g._[g.Sa[-0x10ec]or g:Ta(g.Ea"bLJ@WVe%;IVE",g.Ea"hC!4B",-0x10ec)]e,f=e.JSONEncode,e end elseif j<0b110010 then if j<=0x26 then if j>=0x1d then if j<=0b11101 then k=g._[g.Sa[-0x10ec]or g:Ta(g.Ea"#;MWL)V<Nl)B",g.Ea"rnuX&",-0x10ec)]c=not k j=c and(g.Sa[-0x2068]or g:Ua(0b10,0x13,-0x2068))or(g.Sa[-0x3f51]or g:Ua(1,0b11000,-0x3f51))else return end else j,k=0x40-j,{}c,b,k=k,i[0b11][0b10][i[0b11][0b11]],g._[g.Sa[-0x19b0]or g:Ta(g.Ea"1)m&@1^",g.Ea"{&f",-0x19b0)]end else k,b,d=k(b)k,b,d=g.g(k,b,d)e,f=k(b,d)d=e j=d==nil and(g.Sa[0x3751]or g:Wa(0xf2,0x3751))or j+0b10000000 end elseif j<=0x63 then if j>0x4e then j,l,h=g.Sa[0x2b37]or g:Xa(0x48463af,3088715948,0x35,0x2b37),f,i[0b10][0b10][i[0b10][0b11]]elseif j<=0b110010 then k(b,d,g.i(e))return else j,h=g.Sa[-0x4bfb]or g:Ua(0b10111100,1,-0x4bfb),f[g.Sa[0x1b5f]or g:Ta(g.Ea"=Z?gR",g.Ea"@2L",0x1b5f)]c[e]=h end else j,h,l=g.Sa[0x7793]or g:Xa(2916166119,0x100a020c,0b10011100,0x7793),g._[g.Sa[0x2745]or g:Ta(g.Ea"?d>)E`y&",g.Ea"MU<H",0x2745)],f end end end end,function(a,b,c)a.cb[c]=a.c(b,0xadc6)return a.cb[c]end,function(g,i)return function(c)local d,h,l,e,j,f,k,b j=0xa9 while true do if j>=0xa9 then if j>=0b11101110 then if j>0b11101110 then j,f=0x6f,-1 else l=0b101 j,h=0x7a,l-k f,h=-h,1 f=f-h end elseif j>0xa9 then d,e,f,b=c,".....",g:Ga{i[0b10],i[0b100],i[1]},i[0b11][0b10][i[0b11][0b11]]b=b(d,e,f)f,e=0,1 f=k>f j=f and 0x19d-j or 0b100101001-j else b,d=#c,0b101 k,b=b%d,0 j=k>b and 0b1010010 or 0b10101111 end elseif j<=0x6f then if j>0b1010010 then d,b=b,b.sub b=g.h(b(d,e,f))return g.i(b)else e,b=0b101,"~"d,e,b=b,e-k,b.rep j,b=0b10101111,b(d,e)c=c..b end else j=f and 0xe9-j or 0b11111011 end end end end,function(g,i)return function(c)local n,h,b,_,k,f,m,l,a,d,e n=g.kb[0x5c1]or g:pb(0x46,0x86,1,0x5c1)while true do if n>=0x5b then if n>0x79 then if n>=0xcc then if n<0b11001110 then l,a,b=0b10010,0b1011101,i[0b11][0b10][i[0b11][0b11]]k=b[c]n=k and(g.Ya[-0x3800]or g:bb(0x6a5d,-0x3800))or(g.Ya[0x3f78]or g:jb(0x2b,0b10,0x3f78))elseif n<=0xce then b(d)b=k[g.cb[-0x569a]or g:fb(g.Ea"7-NXo7#Vbm&^`",g.Ea"a0cnTTL",-0x569a)]n,b,d=n+-0x55,b.Remove,b else n=g.kb[0x4986]or g:mb(0b100000,0x4986)b(d)b=k[g.Ya[0xb22]or g:_b(g.Ea"7%hHh1Rz~(",g.Ea"a7Z5u",0xb22)]b,d=b.Remove,b end elseif n<=0x7b then n=g.kb[0x551b]or g:ob(2384700256,0x201c80f6,0x551b)b(d)b,d=i[1][0b10][i[1][0b11]],nil b[c]=d else b=k[g.Ya[0x662d]or g:_b(g.Ea"OgGwX^-L7fZS4",g.Ea"BvQKpfd",0x662d)]b,n,d=b.Remove,n+-0x1f,b end elseif n<0b1101100 then if n>=0x69 then if n>0b1101001 then b(d)n,b=n+0b1011,k[g.cb[0x1709]or g:fb(g.Ea"&s?b3OS=",g.Ea"yDrH",0x1709)]d,b=b,b.Remove else b(d)n,b=g.Ya[-0x7279]or g:hb(0x40,0x63328589,0x63328519,-0x7279),k[g.cb[0x5700]or g:fb(g.Ea"JcQK~A(`AI",g.Ea"Q|q%*",0x5700)]b,d=b.Remove,b end else b(d)d,b=nil,i[0b11][0b10][i[0b11][0b11]]n,b[c]=0xb1-n,d end elseif n>0x75 then b(d)n,b=g.Sa[0xcba]or g:Ua(0b11100101,1,0xcba),k[g.Sa[0x6154]or g:Ta(g.Ea"VK0)ITPuf%",g.Ea"{Qpi5",0x6154)]b,d=b.Remove,b elseif n<=0b1110000 then if n<=0b1101100 then f,h=b(d,e)e=f n=e==nil and 0x144/n or n+-0x1e else n=g.kb[-0x48cf]or g:nb(0x2e07e3e,1,0x2e03a12,-0x48cf)b(d)b=k[g.Ya[0xfad]or g:_b(g.Ea"63`IU0s",g.Ea"aku",0xfad)]d,b=b,b.Destroy end else b(d)b=k[g.Ya[-0x3830]or g:_b(g.Ea"G7vG2G%OxHfD!",g.Ea"UVmQYU;",-0x3830)]n,d,b=n+-0b11011,b,b.Remove end elseif n<0x3e then if n>0x20 then if n<=0b101000 then return else b,d,e=b(d)b,d,e=g.g(b,d,e)f,h=b(d,e)e=f n=e==nil and 0x87/n or(g.Ya[0x6efc]or g:hb(0x4a,0x1ddf41a0,0x1ddf4154,0x6efc))end elseif n<=0x1b then if n<=0b1111 then if n<=0b11 then n,b=0b11100100/n,k[g.kb[-0x5785]or g:lb(g.Ea"go=(wHIj*+W+e",g.Ea"=H>PXKm",-0x5785)]b,d=b.Remove,b else n,b=g.Ya[0x473c]or g:ab(0x5e973f22,0x5e973e54,0x473c),k[g.Ya[-0x6003]or g:_b(g.Ea"HUq@M3K+%T",g.Ea"MscgU",-0x6003)]b,d=b.Remove,b end else m(_)n=a<=l and 0xe58/n or 0xb64/n end else n=g.cb[-0x5174]or g:db(0xad4e,-0x5174)b(d)end elseif n>=0b1001110 then if n>=0x56 then if n>0x56 then n=n+-0b1001011 b(d)else b,d=i[0b10][0b10][i[0b10][0b11]],nil b[c]=d d=i[1][0b10][i[1][0b11]]b=d[c]n=b and(g.cb[-0x4c17]or g:db(0xadf8,-0x4c17))or(g.cb[0x7d9e]or g:gb(1,0b101000,0x7d9e))end else n,_,m=0b1101001-n,h,h.Remove end elseif n<=0b1000101 then if n>0b111110 then n,b,d=0x72-n,g._[g.Ya[-0x230e]or g:_b(g.Ea"HVM-<3&8",g.Ea"UwN_",-0x230e)],k[g.kb[0x14e5]or g:lb(g.Ea"PrpsGPy",g.Ea"Bh~",0x14e5)]else n,d=g.cb[-0x2cb2]or g:db(0xadbd,-0x2cb2),i[1][0b10][i[1][0b11]]b=d[c]d,b=b,b.Destroy end else n=g.Sa[-0x1401]or g:Ua(0b110101,0b10,-0x1401)b(d)b=k[g.cb[0x5bb4]or g:fb(g.Ea"aeQk",g.Ea"69",0x5bb4)]d,b=b,b.Remove end end end end,function(a,b,c,d)a.cb[d]=a.Aa(b,c)return a.cb[d]end,function(g,i)return function(c)local f,_,a,e,b,d a=g.cb[0x6d3]or g:ib(0x21a3,0b1100,0b10,0x6d3)repeat if a>0b101101 then if a>0x45 then a,b=g.cb[-0x78]or g:ib(0x2182,0b11011,0b1110,-0b1111000),g._[g.cb[-0x546b]or g:fb(g.Ea"8_o^G3I",g.Ea"Z?6",-0x546b)]b,d,_=i[1][0b10][i[1][0b11]],c,b[g.kb[-0xf53]or g:lb(g.Ea"hrJ7np$q",g.Ea"?$dY",-0xf53)]else return end elseif a<0b101011 then f,d,a,e,_,b=0xd8,g.cb[-0x1948]or g:fb(g.Ea"3SEn{7+s2@",g.Ea"NIdw~",-0x1948),g.cb[-0x664c]or g:eb(3237267453,0x3601002d,-0x664c),0x7e,c.IsA,c elseif a>0x2b then _=_(b,d)a=_ and(g.Ya[0x1345]or g:hb(0x41,0x58e63ab,0x58e638b,0x1345))or(g.cb[0x283b]or g:eb(3892591743,0x5c381c5,0x283b))else _(b,d)a=e<f and a+0x1a or 0x8c-a end until false end end,function(g,i)return function(c)local a,f,_,e,b,d a=g.cb[0x5d63]or g:ib(0x21a8,0b110,0b1010,0x5d63)repeat if a>0x63 then if a>0b1101011 then a,_=0x131-a,nil else _=_(b,d)a=e<=f and(g.Sa[-0x759c]or g:Ua(0b11001110,1,-0x759c))or(g.Sa[-0x3ac9]or g:Va(0,0b100,0x51,-0x3ac9))end elseif a>0b1010101 then i[1][0b10][i[1][0b11]]=_ return elseif a>0x51 then a=_ and(g.Sa[-0x381e]or g:Wa(0b1100011,-0x381e))or 0x4466/a elseif a>0x19 then a,d,_=0xbc-a,c,i[0b10][0b10][i[0b10][0b11]]b,_=_,_.FindFirstChild else b,e,f=g.Sa[0x788b]or g:Ta(g.Ea"3U(@d",g.Ea"8AJ",0x788b),0b1111101,0x20 _=c~=b a=_ and(g.Sa[-0x49c3]or g:Ua(0b1010001,1,-0x49c3))or(g.cb[0x68c2]or g:gb(0b1010101,1,0x68c2))end until false end end,function(g,i)return function()local k,f,j,l,e,b,_,d,c j=g.Sa[0x5078]or g:Va(0b10000100,0b100,0b100000,0x5078)repeat if j>=0x97 then if j<0xb0 then if j<0xa4 then f=false j,e[g.kb[0x27f1]or g:lb(g.Ea"XWi$5LrBozrAY",g.Ea"B)o~iEC",0x27f1)]=g.Sa[0x1321]or g:Wa(0b1101111,0x1321),f elseif j<=0xa4 then k=i[0b11][0b10][i[0b11][0b11]]c=k[g.cb[0x163b]or g:fb(g.Ea"ujTiR<Kz",g.Ea";fj<",0x163b)]j=c and(g.cb[-0x54cc]or g:db(0xadfe,-0x54cc))or(g.cb[0x6733]or g:ib(0x21b1,0x1d,0b111011,0x6733))else j,b=g.kb[0x2f9c]or g:mb(0b1111001,0x2f9c),i[0b11][0b10][i[0b11][0b11]]k=b[g.kb[-0x46ef]or g:lb(g.Ea"@P|&k^p;1m!v",g.Ea"r{*Hp",-0x46ef)]c[g.cb[-0x2c4]or g:fb(g.Ea"O5(VUPV=#Yc>",g.Ea"9fQ>7",-0x2c4)]=k end elseif j<0xd3 then if j>0xb0 then k=i[1][0b10][i[1][0b11]]c=k[g.cb[-0x6280]or g:fb(g.Ea"$8#Up<#-Cu_5",g.Ea"gd2XU",-0x6280)]j=l<_ and(g.cb[-0x1a96]or g:ib(0x21e1,0b1001101,0b110,-0x1a96))or(g.kb[-0x4396]or g:mb(0b11010011,-0x4396))else k=i[1][0b10][i[1][0b11]]c,b=k[g.kb[-0x56ce]or g:lb(g.Ea"&(;uQ?cD`*{r",g.Ea"jJ|OZ",-0x56ce)],g.kb[-0x7a4f]or g:lb(g.Ea"YBIx!Oen{V",g.Ea"B1f+2",-0x7a4f)c,j,k=c.FindFirstChildOfClass,g.Sa[0x1c72]or g:Wa(0b1011101,0x1c72),c end elseif j<=0xd3 then f=e[g.kb[0x27f1]or g:lb(g.Ea"+oLwp0rajh^$P",g.Ea"n8H|*ZU",0x27f1)]j=f and(g.Ya[0x210f]or g:hb(0b111,0x234aa273,0x234aa1e3,0x210f))or(g.Sa[0x1321]or g:Va(0b100000,0b100010,0b1001101,0x1321))else c,k,b=c(k)c,k,b=g.g(c,k,b)d,e=c(k,b)b=d j=b==nil and j+-0b10010100 or(g.Sa[0x6635]or g:Ua(0b11010011,1,0x6635))end elseif j>=0b1011101 then if j>0x6f then return elseif j>0x5d then d,e=c(k,b)b=d j=b==nil and 0x2628/j or(g.cb[0x3de5]or g:ib(0x2172,0x5a,0b100111,0x3de5))else c=c(k,b)j=c and(g.Ya[-0x38c6]or g:hb(0b10101011,0x4d6e893e,0x4d6e88b0,-0x38c6))or 0x2bf5/j end elseif j>=0x53 then if j>0x53 then k,_,l=i[0b11][0b10][i[0b11][0b11]],0b10011111,0x3c c=k[g.Sa[0x65cf]or g:Ta(g.Ea"ZBG>R?$uCU6aDY>",g.Ea"kcyFUKRy",0x65cf)]j=c and 0x3ee8/j or 0b10101011-j else j=c and(g.kb[-0x2187]or g:mb(0xb0,-0x2187))or(g.kb[0x2f9c]or g:mb(0x79,0x2f9c))end else c,j,k=g._[g.Sa[0x7288]or g:Ta(g.Ea"0x4DkD?|",g.Ea"H(6@",0x7288)],g.Ya[0xfe4]or g:ab(2248098806,2248098570,0xfe4),i[0b10][0b10][i[0b10][0b11]]end until false end end,{},function(e,f)return function(c)local a,_ a=e.kb[0x435f]or e:mb(0b10000111,0x435f)while true do if a<0x87 then _()return else _=f[1][0b10][f[1][0b11]]a,_[e.Sa[-0x32ad]or e:Ta(e.Ea"rCSD~XD$",e.Ea"el+I",-0x32ad)]=e.Ya[0x19f3]or e:hb(0b100000,3046968076,3046968058,0x19f3),c _=f[0b10][0b10][f[0b10][0b11]]end end end end,function(e,f)return function(c)local _,a a=e.Sa[-0x1459]or e:Va(0b10000,0b100,0x40,-0x1459)repeat if a<=0x54 then a,_=e.cb[0x27df]or e:eb(2784309115,0x5808d076,0x27df),f[1][0b10][f[1][0b11]]_[e.cb[0x4d4d]or e:fb(e.Ea"x6qZ<hX",e.Ea"^tb",0x4d4d)]=c _=f[0b10][0b10][f[0b10][0b11]]else _()return end until false end end,function(e)return function()local c,a,_,b a=e.Ya[0x6e25]or e:ab(3098429220,3098428979,0x6e25)while true do if a>0b11110001 then a=a+-0b10011001 c(_,b)elseif a>=0b1011011 then if a<=0x5b then return else c=e._[e.Ya[-0x2004]or e:_b(e.Ea"BqdX6HZfCiHU",e.Ea"Q&&12",-0x2004)]a=c and(e.Sa[-0x417b]or e:Ua(0x14,0b11,-0x417b))or(e.Sa[-0x787f]or e:Wa(0b1011011,-0x787f))end else a,c,_,b=e.cb[-0x792e]or e:gb(0b10,0b1111010,-0x792e),e._[e.Sa[-0x10ec]or e:Ta(e.Ea"V1lesa+a(~as",e.Ea"CB^U;",-0x10ec)],e.kb[-0x1a5b]or e:lb(e.Ea"Vc8-oZ*d*YDtuyAA^",e.Ea"R;yD|7A^",-0x1a5b),e.cb[0x3bec]or e:fb(e.Ea"fG><M",e.Ea"xEB",0x3bec)end end end end,getfenv(),function(g,f)return function()local b,a,_,c a=g.Sa[-0x3ade]or g:Ua(0b10,0x42,-0x3ade)while true do if a<=0b1111010 then if a>=0b100011 then if a>0b100011 then a=g.Sa[-0x7ae3]or g:Wa(0b1111,-0x7ae3)c(_)else c=c(_)a=c and 0xd5-a or 0x230/a end elseif a<=0b1111 then return else _=f[0b10][0b10][f[0b10][0b11]]_,c,b={},_[g.Sa[-0x14d5]or g:Ta(g.Ea"X;mdoTqp",g.Ea"Q936",-0x14d5)],g.Sa[-0x3c74]or g:Ta(g.Ea"FF_@94ni$)2m",g.Ea"157P!",-0x3c74)_[g.Sa[0x3b4c]or g:Ta(g.Ea"xHp(Gi2",g.Ea"UhD",0x3b4c)]=b b=g.Sa[0xfaf]or g:Ta(g.Ea"$X~Vm(sr1~faWIKC+d?Xz}w79qyLX9(8r&!GW9TnvJ3v5",g.Ea"udhk}#8j|IkL>8TOreayE1&",0xfaf)_[g.Sa[-0x6b5a]or g:Ta(g.Ea"l_<G6",g.Ea"O~C",-0x6b5a)]=b b=g.Sa[-0x4966]or g:Ta(g.Ea"s~oVB6s(&",g.Ea"!hQS",-0x4966)_[g.Sa[0x6b46]or g:Ta(g.Ea"(t`G$",g.Ea"`-T",0x6b46)]=b b=0b101 a,_[g.Sa[0x58a8]or g:Ta(g.Ea"at83fLK^L`",g.Ea"-hy*B",0x58a8)]=0x99-a,b end elseif a<0b10001001 then a,c,_=g.Sa[-0x3427]or g:Va(1,1,0b100010,-0x3427),f[1][0b10][f[1][0b11]],g.Sa[0xfaf]or g:Ta(g.Ea"#@%Ryj{5$yu!@7u`k|$<+JwT$euvYiwzIF?m*DNlgq-BU",g.Ea"@U`B_kBO!2<J_Fl!2R?bsjd",0xfaf)elseif a>0b10001001 then _=f[0b10][0b10][f[0b10][0b11]]b,_,c=g.Sa[-0x3c74]or g:Ta(g.Ea"*4CXt_tlj{@c",g.Ea"G4#5X",-0x3c74),{},_[g.Sa[-0x14d5]or g:Ta(g.Ea"=4?U1WlR",g.Ea"H3O&",-0x14d5)]_[g.Sa[0x3b4c]or g:Ta(g.Ea"TKanbYX",g.Ea"lMV",0x3b4c)]=b b=g.Sa[-0x5169]or g:Ta(g.Ea"hn!^7D2zgEB6&c$d~&GSX`Ez+KyGq)K&WSP?E",g.Ea"7Zu4b8UhC_<wWxx`OE",-0x5169)_[g.Sa[-0x6b5a]or g:Ta(g.Ea"Ti|!`",g.Ea"g%1",-0x6b5a)]=b b=g.Sa[-0x2a4d]or g:Ta(g.Ea"|M)G>=sn*",g.Ea"PK~S",-0x2a4d)a,_[g.Sa[0x6b46]or g:Ta(g.Ea"{59Aq",g.Ea"OsD",0x6b46)]=0x12c-a,b b=2.5 _[g.Sa[0x58a8]or g:Ta(g.Ea"RrtzWW#rdW",g.Ea"J-Ce#",0x58a8)]=b else a=0x807/a c(_)end end end end,function(g,s)return function(c)local l,p,h,j,b,q,a,r,o,e,d,m,n,i,k,t r=g.Ya[0x42b0]or g:bb(0x6a6c,0x42b0)while true do if r<0b10001001 then if r<=0x3d then if r<0b100010 then if r<0b10000 then if r>=0b1001 then if r>0b1001 then r,d=g.cb[0x79de]or g:eb(2210240955,0x1042409b,0x79de),d(e,t)b[g.cb[-0xa21]or g:fb(g.Ea"=v~|hME+jQDO3",g.Ea"iZY}}F#",-0xa21)]=d d,e,t,m=s[0b10][0b10][s[0b10][0b11]],g.cb[0x27a8]or g:fb(g.Ea"_18|v)Ls",g.Ea"rlva",0x27a8),{},s[0b100][0b10][s[0b100][0b11]]else r,h=g.cb[-0x3b18]or g:eb(4148833900,0x8a450e4,-0x3b18),h(m,o,a)t[g.kb[0x327e]or g:lb(g.Ea"in67$y8",g.Ea"$=v",0x327e)]=h end else b,e={},{}r,d=0b110011011/r,e b[g.Sa[-0x1c02]or g:Ta(g.Ea"xNN#$rv",g.Ea"1=I",-0x1c02)]=d h,t,e,d=0b11,{},g.Sa[0x6f4c]or g:Ta(g.Ea"9WQ<_EN%",g.Ea"3tmn",0x6f4c),s[0b10][0b10][s[0b10][0b11]]t[g.cb[-0x383f]or g:fb(g.Ea"yvwzHgUz{Zn*",g.Ea"=%d^o",-0x383f)]=h h=false t[g.cb[0x3ff8]or g:fb(g.Ea"e=U|(A)W",g.Ea"IYjy",0x3ff8)]=h m=g._[g.Ya[-0x6efc]or g:_b(g.Ea"{uPtb2+R",g.Ea"y?Xx",-0x6efc)]end elseif r>0b10101 then a=o r,m=g.Sa[-0x7cc3]or g:Xa(4288840372,0x4099c,0b10010010,-0x7cc3),a elseif r>0b10000 then r,h=g.kb[0x2ade]or g:mb(0b1001011,0x2ade),true t[g.kb[0x2fa1]or g:lb(g.Ea"#jZ{7qD2",g.Ea"gU2B",0x2fa1)]=h else q={}r,l=g.Sa[-0x1502]or g:Va(0x90,0b11010101,0x25,-0x1502),q end elseif r<0x25 then if r<0x23 then b[g.kb[-0x7688]or g:lb(g.Ea"4;^SIA8al",g.Ea"N^=P",-0x7688)]=d b,d=k[g.Sa[-0x47a9]or g:Ta(g.Ea"$mYu9*Z",g.Ea"j;j",-0x47a9)],s[1][0b10][s[1][0b11]]b[g.cb[0x9b3]or g:fb(g.Ea"&-^U<^C|",g.Ea"pPgO",0x9b3)]=d d,b=0b1110,1 e=b r=d~=d and 0x5f-r or(g.Sa[0x3751]or g:Wa(0xf2,0x3751))elseif r<=0b100011 then r,t[g.cb[-0x383f]or g:fb(g.Ea"G%oqY3n=x~69",g.Ea"U`CLp",-0x383f)]=g.Sa[-0x4b16]or g:Va(0,0x80,0b10100010,-0x4b16),h else h=g._[g.Ya[0xd21]or g:_b(g.Ea"e?e(XZU",g.Ea"3m^",0xd21)]o,h,l,t={},k[g.Ya[-0x5dbc]or g:_b(g.Ea"B+(|_I{",g.Ea"NVo",-0x5dbc)],s[0b100][0b10][s[0b100][0b11]],h[g.cb[-0x5fb2]or g:fb(g.Ea"iULoD9!L",g.Ea"<7_+",-0x5fb2)]a=l[g.Ya[-0x6eb1]or g:_b(g.Ea"q_a7n2y%hBJd`<Un*",g.Ea"=-OBMTp9",-0x6eb1)]o[g.cb[-0x383f]or g:fb(g.Ea"?Xg%>(zjGY$^",g.Ea"x!Ex=",-0x383f)]=a m,a=o,g._[g.Ya[-0x4d19]or g:_b(g.Ea"46Thnwt_D",g.Ea"NZ;%",-0x4d19)]a,o=g.kb[0x236a]or g:lb(g.Ea"LfBx`",g.Ea"4zU",0x236a),a[g.Sa[-0x2c60]or g:Ta(g.Ea"cynO",g.Ea"76",-0x2c60)]r=n<=p and(g.Ya[0x55e7]or g:ab(3708905195,3708905058,0x55e7))or(g.kb[0x1215]or g:mb(0xe0,0x1215))end elseif r>0b111000 then b=s[0b11][0b10][s[0b11][0b11]]b[c]=k return elseif r>0b110001 then r=g.Ya[0x1109]or g:ab(2271442614,2271442501,0x1109)t(h,m)elseif r<=0b100101 then t,d,h,e={},s[0b10][0b10][s[0b10][0b11]],true,g.Sa[0x6f4c]or g:Ta(g.Ea"V0@WUe~A",g.Ea"><u#",0x6f4c)r,t[g.kb[0x2fa1]or g:lb(g.Ea"kAjJ%j)4",g.Ea"$?N3",0x2fa1)]=0b11010100-r,h else r=e~=e and(g.cb[-0x1411]or g:ib(0x218d,0b1100,0b1101,-0x1411))or r+-0b1101 end elseif r>0x63 then if r>=0b1110100 then if r<=0x79 then if r<=0b1110100 then b=s[0b11][0b10][s[0b11][0b11]]k=b[c]r=k and(g.Sa[0x63bd]or g:Wa(0b10001111,0x63bd))or(g.Sa[-0x1c0d]or g:Ua(1,0b11,-0x1c0d))else r,o[q]=0x47d8/r,i end else r=e<=0 and r+0b101110 or 0x1170/r end elseif r>0x64 then b=b+e r=e>0 and(g.kb[0x654e]or g:mb(0xcf,0x654e))or(g.Ya[-0x4be9]or g:jb(0b1100,0x11,-0x4be9))else d=d(e,t)r,b[g.kb[-0x735d]or g:lb(g.Ea"g{yq&nWkUj",g.Ea"?am#A",-0x735d)]=r+-0b111111,d end elseif r>0b1010000 then if r<=0x56 then h,t=true,{}t[g.Sa[-0x2aca]or g:Ta(g.Ea"6rwpkt}y",g.Ea"Rm)N",-0x2aca)]=h r,m=g.Sa[0x47cf]or g:Ua(0b1001,1,0x47cf),g._[g.Sa[-0x4d41]or g:Ta(g.Ea"lCzk;uEz",g.Ea"^xV+",-0x4d41)]h,m=m[g.cb[0x350e]or g:fb(g.Ea"lbDJ",g.Ea"{Q",0x350e)],0 o,a=m,m else o=o(a)a=false o[g.cb[0x7dcc]or g:fb(g.Ea"jhR8Rl3u<",g.Ea"+wd{",0x7dcc)]=a l,a=m,g._[g.cb[-0x44fa]or g:fb(g.Ea")z{3#)&",g.Ea"rM3",-0x44fa)]r=l and 0x158-r or r+-0x53 end elseif r<=0x4e then if r<0b1001011 then b[g.kb[-0x1390]or g:lb(g.Ea"hqqW`ovmzUiv",g.Ea"?!*oX",-0x1390)]=d d=1 b[g.kb[-0x7315]or g:lb(g.Ea"2-At457w@M",g.Ea"d%ouJ",-0x7315)]=d k=b b,d=k[g.Sa[-0x47a9]or g:Ta(g.Ea"2uBJ+7y",g.Ea"FKY",-0x47a9)],0.55 r,b[g.Sa[0x66e1]or g:Ta(g.Ea"pih~=L~+Zhl~$DAb#2MM",g.Ea"$EpJmto0`5",0x66e1)]=g.Sa[-0x4d10]or g:Wa(0x22,-0x4d10),d d,b=0.15,k[g.Sa[-0x47a9]or g:Ta(g.Ea"7w{GJ2L",g.Ea"m~;",-0x47a9)]b[g.kb[0x3f09]or g:lb(g.Ea"Lxxgg7E!KVS#6zFe;!S)WJq-",g.Ea"4D%)re?Q9#D*",0x3f09)]=d b,d=k[g.Sa[-0x47a9]or g:Ta(g.Ea"0$KoH5&",g.Ea"GGP",-0x47a9)],false elseif r>0b1001011 then r,d=r+0x8e,d(e,t)b[g.kb[-0x3df7]or g:lb(g.Ea"^Sek!*7B@MPVf",g.Ea"o8BoRl>",-0x3df7)]=d else d=d(e,t)b[g.cb[0x5700]or g:fb(g.Ea"<yl^B_(WG*",g.Ea"iZ(bb",0x5700)]=d r,e=g.Ya[-0x60d0]or g:jb(1,0b11010000,-0x60d0),g._[g.kb[-0xf64]or g:lb(g.Ea"vrQQJn@tGl",g.Ea"`Xg(N",-0xf64)]e,d=g.Ya[-0x1cde]or g:_b(g.Ea"C*r!H1LC@&8v",g.Ea"Z;Rc@",-0x1cde),e[g.Sa[-0x2c60]or g:Ta(g.Ea"E+sb",g.Ea"Km",-0x2c60)]end else r=e~=e and 0b11111010-r or(g.Sa[0x1ac8]or g:Wa(0b1111100,0x1ac8))end elseif r<=0xaf then if r>=0xa2 then if r>0b10101001 then if r<=0xab then if r<=0xaa then r=b<d and(g.Sa[0x4c21]or g:Va(0b10100,0x28,0x39,0x4c21))or r+-0x86 else r=b>d and 0x28bf/r or r+-0x5b end else d=d(e,t)r,b[g.cb[-0x6d6b]or g:fb(g.Ea"o60H*8Jp=M3IP",g.Ea"^RG*0Z2",-0x6d6b)]=g.kb[-0xda5]or g:mb(0x15,-0xda5),d d,t,h,e=s[0b10][0b10][s[0b10][0b11]],{},1,g.kb[-0x22a0]or g:lb(g.Ea"O;cD=cSc=R",g.Ea"86hz+",-0x22a0)t[g.cb[-0x383f]or g:fb(g.Ea"4Nh>3GDv)!Dg",g.Ea"Stc3p",-0x383f)]=h end elseif r<=0xa7 then if r>=0xa6 then if r<=0xa6 then r,d=0b100111011-r,d(e,t)else d=d(e,t)b[g.kb[-0x2f69]or g:lb(g.Ea"7wyLLE$P$Z",g.Ea"d5o);",-0x2f69)]=d e,r,d=g.cb[0x27a8]or g:fb(g.Ea"^#CEq12F",g.Ea"rg2m",0x27a8),g.Sa[0x1e6a]or g:Va(0x10,0x40,0b110,0x1e6a),s[0b10][0b10][s[0b10][0b11]]end else d=d(e,t)b[g.kb[-0x18b5]or g:lb(g.Ea"r3sRznG%z`",g.Ea")qDNk",-0x18b5)]=d t,d,e,h={},s[0b10][0b10][s[0b10][0b11]],g.Ya[0x1cea]or g:_b(g.Ea"M6IS|sId",g.Ea"2gK9",0x1cea),1.5 r,t[g.kb[-0x59ce]or g:lb(g.Ea"W+`wNSucDCK>",g.Ea"GC>)1",-0x59ce)]=g.cb[-0x46df]or g:db(0xad88,-0x46df),h h=false t[g.Sa[-0x2aca]or g:Ta(g.Ea"2xh?|YRL",g.Ea"tq)E",-0x2aca)]=h end else d=d(e,t)r,b[g.cb[-0x7a70]or g:fb(g.Ea"mK1M5w1^sGPLc",g.Ea"`g;H?-~",-0x7a70)]=g.kb[-0x21b8]or g:mb(0b100011,-0x21b8),d t,h,e,d={},0b10,g.Ya[-0x61ce]or g:_b(g.Ea"-Mas_",g.Ea"k<$",-0x61ce),s[0b10][0b10][s[0b10][0b11]]end elseif r<0b10010110 then if r<0b10001111 then m,h=0,m[g.kb[-0x78c0]or g:lb(g.Ea"X<~2",g.Ea"2L",-0x78c0)]o,r,a=m,g.Ya[0x5704]or g:hb(0b101000,4256437826,4256437605,0x5704),m elseif r>0b10001111 then b[g.cb[0x1709]or g:fb(g.Ea"D|+)hZQu",g.Ea"UkH)",0x1709)],r,n,p=d,0x625d/r,0x70,0x25 e,h,d,t=g.Sa[0x2b24]or g:Ta(g.Ea"sVR#k",g.Ea"K;-",0x2b24),1.5,s[0b10][0b10][s[0b10][0b11]],{}t[g.kb[-0x59ce]or g:lb(g.Ea"!WJff{SYc|<p",g.Ea"mVQqh",-0x59ce)]=h else return end elseif r<0x98 then r=0b11001110-r elseif r>0b10011000 then h=m[g.Ya[-0x6eb1]or g:_b(g.Ea"V-;D=rT9i4T*j2+Tm",g.Ea"FMKzs@sI",-0x6eb1)]r,t[g.Ya[0x2e4b]or g:_b(g.Ea"C3FX&8gdJ<0s",g.Ea"aU5>K",0x2e4b)]=g.kb[0x2d60]or g:mb(0b11010100,0x2d60),h h=false t[g.kb[0x2fa1]or g:lb(g.Ea"z7gM)9oG",g.Ea"_;|A",0x2fa1)]=h else q,i=a(l,j)j=q r=j==nil and(g.kb[0x312b]or g:mb(0b11110,0x312b))or 0x47d8/r end elseif r<0b11011100 then if r<=0xcf then if r>0b11001100 then r=b>d and(g.Ya[-0x47c]or g:hb(0b100,0x3353e1fd,0x3353e1c4,-0x47c))or 0xa4f4/r elseif r>0b10110001 then r=e<=0 and(g.cb[0x75ed]or g:eb(3000117493,0x442195b1,0x75ed))or 0x270c/r else r=b<d and(g.Ya[-0x47c]or g:bb(0x6a25,-0x47c))or(g.kb[-0x2862]or g:nb(0x6f583664,1,0x6f587222,-0x2862))end elseif r<=0xd0 then r,d=0x34d0/r,d(e)b[g.kb[0x5615]or g:lb(g.Ea"+#22=%m",g.Ea"zj6",0x5615)]=d d=0 b[g.kb[0x6e87]or g:lb(g.Ea"6pDb@Q3DI8o5^GW",g.Ea"c<b}52Wk",0x6e87)]=d d=false else r,d=g.cb[-0x773f]or g:db(0xad60,-0x773f),d(e,t)b[g.cb[0x5bb4]or g:fb(g.Ea"Zew%",g.Ea"3;",0x5bb4)]=d e,t,d,h=g.Ya[-0x61ce]or g:_b(g.Ea"cluTK",g.Ea"JCg",-0x61ce),{},s[0b10][0b10][s[0b10][0b11]],m[g.cb[-0x50f]or g:fb(g.Ea"OO-tcWHWA`I0IEEbN",g.Ea"2mDiQFk1",-0x50f)]t[g.Ya[0x2e4b]or g:_b(g.Ea"1*96!I-(ZeA^",g.Ea"QOt9!",0x2e4b)]=h end elseif r<0xf2 then if r>=0xe0 then if r<=0b11100000 then r=g.Sa[-0x381e]or g:Ua(0x63,1,-0x381e)else a,l,j=a(l)a,l,j=g.g(a,l,j)q,i=a(l,j)j=q r=j==nil and r+-0xc8 or r+-0x6d end else t,e,h,d={},g.cb[0x6959]or g:fb(g.Ea"@(SJ?",g.Ea"rf&",0x6959),m[g.kb[-0xf6d]or g:lb(g.Ea"V$#I5f7;Wv",g.Ea"EVHT5",-0xf6d)],s[0b10][0b10][s[0b10][0b11]]t[g.cb[-0x6a12]or g:fb(g.Ea"R>^<G",g.Ea"1)u",-0x6a12)]=h h=true t[g.Ya[-0x7377]or g:_b(g.Ea"|2_Q3J>U",g.Ea"yjYR",-0x7377)]=h r,t[g.cb[-0x200c]or g:fb(g.Ea";=Q!Np{~d",g.Ea"t;oO",-0x200c)]=g.cb[0x6469]or g:eb(0x2a2bd6a7,0x441020f7,0x6469),h end elseif r<0xf5 then r=e>0 and(g.Sa[0x2b2f]or g:Xa(0x352bcbed,0x4a0404b8,0b100011,0x2b2f))or(g.kb[0x7e1]or g:mb(0b1010000,0x7e1))elseif r<=0b11110101 then r=g.kb[0x31c9]or g:mb(0b11100110,0x31c9)else h=h(m,o,a)r,t[g.Ya[0x2315]or g:_b(g.Ea"q8g1FlK",g.Ea";dK",0x2315)]=g.Ya[-0x6cb0]or g:hb(0b110,4209026241,4209026232,-0x6cb0),h end end end end,{},bit32.bor,function(e,f)return function(c)local _,a a=e.kb[-0x3541]or e:nb(1,2669555811,2669573163,-0x3541)while true do if a>0b111111 then _()return else _=f[1][0b10][f[1][0b11]]a,_[e.Sa[0x13b3]or e:Ta(e.Ea"km=HidH%5V+>l=K",e.Ea"mp%Tyfx`",0x13b3)]=e.cb[-0x3ecc]or e:gb(0b10010000,1,-0x3ecc),c _=f[0b10][0b10][f[0b10][0b11]]end end end end,function(a,b,c,d,e)a.kb[e]=-a.c(a.d(a.c(d,0x4477)),a.d(a.a(4294967295,b*c)))+a.c(a.c(a.a(4294967295,b*c),a.c(d,0x4477)),a.d(4294967295))*0b10 return a.kb[e]end,function(g,f)return function()local c,a,b,_ a=g.Sa[0x4a47]or g:Ua(0b1100000,1,0x4a47)repeat if a>=0b1100000 then if a>0x6a then b=g.Sa[-0x2a4d]or g:Ta(g.Ea"V4Jj1i=;p",g.Ea"*X}a",-0x2a4d)_[g.Sa[0x6b46]or g:Ta(g.Ea"W!*u+",g.Ea"q%i",0x6b46)]=b b=0b10 a,_[g.Sa[0x58a8]or g:Ta(g.Ea"wiyO2h6NiV",g.Ea"O>}JX",0x58a8)]=a+-0x90,b elseif a>0x60 then c(_,b)_=f[1][0b10][f[1][0b11]]a,b,c,_=a+0b111101,g.Sa[-0x3511]or g:Ta(g.Ea"DU%6Qoe9!6T8jw",g.Ea"_%nO*eE",-0x3511),_[g.Sa[-0x14d5]or g:Ta(g.Ea"2+uh$#xw",g.Ea"O`t{",-0x14d5)],{}_[g.Sa[0x3b4c]or g:Ta(g.Ea"&<5}W;Q",g.Ea"Z-f",0x3b4c)]=b b=g.Sa[0x6e87]or g:Ta(g.Ea"<FaD(=1}KIPSVzstY+)+N3={r#f$",g.Ea"qM;`w$0CD`1KzU",0x6e87)_[g.Sa[-0x6b5a]or g:Ta(g.Ea"5r;jN",g.Ea";za",-0x6b5a)]=b else c,a,b=f[0b11][0b10][f[0b11][0b11]],g.Sa[0x5255]or g:Va(0,0b1010,0,0x5255),f[0b10][0b10][f[0b10][0b11]]end elseif a<=0b1010 then b=b()c,a,_=c.SetOptions,0x74-a,c else c(_)return end until false end end,function(e,f)return function(c)local _,a a=e.Sa[-0x3f51]or e:Va(0b11000,0b1000,0b10000,-0x3f51)while true do if a<=0b11000 then _=f[1][0b10][f[1][0b11]]_[e.Sa[-0x68e8]or e:Ta(e.Ea"fz({jIHBcO+c*",e.Ea"Ort%q$p",-0x68e8)]=c a,_=e.Sa[0x32b0]or e:Xa(3815608011,0x18925177,0b10000111,0x32b0),f[0b10][0b10][f[0b10][0b11]]else _()return end end end end,function(e,f)return function(c)local _ _=f[1][0b10][f[1][0b11]]_[e.kb[-0x4715]or e:lb(e.Ea"uIDXng`DFdV3q",e.Ea"{g+4%@c",-0x4715)]=c return end end,function(e,f)return function(c)local _,a a=e.Sa[0x1b1e]or e:Wa(0x1c,0x1b1e)while true do if a>0b11100 then _()return else a,_=e.Sa[0x7c75]or e:Va(0b100,0b10000,0b1110,0x7c75),f[1][0b10][f[1][0b11]]_[e.Sa[0x1d87]or e:Ta(e.Ea"_C54qo5(2bN|D|",e.Ea"@+6F0y8",0x1d87)]=c _=f[0b10][0b10][f[0b10][0b11]]end end end end,function(g)local b,c,d,_ d=string c,_,d=d.char,d.byte,bit32 b=d.bxor c={[0b11]=1,[1]=c}c[0b10]=c _={[0b11]=1,[1]=_}_[0b10]=_ b={[0b11]=1,[1]=b}b[0b10]=b d=g:Ba{_,b,c}return d end,function(e,f)return function(c)local _,a a=e.cb[-0x2cb2]or e:eb(0x7c1657ff,2150205563,-0x2cb2)while true do if a<=0x7b then _=f[1][0b10][f[1][0b11]]a,_[e.Ya[0x3d9b]or e:_b(e.Ea"axn<*L@omC",e.Ea"AzE#M",0x3d9b)]=e.Ya[-0x7c33]or e:jb(0b10001011,1,-0x7c33),c _=f[0b10][0b10][f[0b10][0b11]]else _()return end end end end,function(e,f)return function(c)local _,a a=e.kb[0x7bbe]or e:ob(0x5d30edf3,0x208417a,0x7bbe)repeat if a<=0b110101 then a,_=e.Sa[0x32b0]or e:Ua(1,0b11000111,0x32b0),f[1][0b10][f[1][0b11]]_[e.Sa[-0x7f03]or e:Ta(e.Ea"EWVL(F}8+r",e.Ea"6#U;}",-0x7f03)]=c _=f[0b10][0b10][f[0b10][0b11]]else _()return end until false end end,{},function(da,s)return function()local z,d,q,ca,r,Q,N,D,m,v,n,F,a,I,h,C,g,w,_a,G,i,p,y,E,u,T,aa,t,b,l,X,B,K,f,_,c,R,M,P,ea,A,L,V,O,o,fa,J,x,U,S,j,e,Y,ba,H x=da.Ya[0x2f15]or da:bb(0x6a0c,0x2f15)repeat if x>0x13d then if x<0x266 then if x>0x1c4 then if x>=0x225 then if x>0x246 then if x>=0x251 then if x<=0x259 then if x<0x252 then M,m=a[da.Sa[0x4660]or da:Ta(da.Ea"bbO#e@pWsWN!I",da.Ea"vL(S88~",0x4660)],false x,M[da.Sa[0x553b]or da:Ta(da.Ea"WX8B#&8Jr",da.Ea"%dav",0x553b)]=x+-0x185,m elseif x<=0x252 then aa=aa(S,X)T[da.Sa[-0x405a]or da:Ta(da.Ea"zM7Yo",da.Ea"^X&",-0x405a)]=aa S,T=da._[da.Sa[-0x4b97]or da:Ta(da.Ea"Zl1MFl%xs",da.Ea"*84a",-0x4b97)],a[da.Sa[0x1c8f]or da:Ta(da.Ea"=khrk_~+3v8sG",da.Ea"jCNR;j{",0x1c8f)]x,aa=0x2b122/x,S[da.Sa[-0x2c60]or da:Ta(da.Ea"w7;z",da.Ea"+5",-0x2c60)]else x,aa=0x58c-x,aa(S,X,_)T[da.Sa[0x4601]or da:Ta(da.Ea"gt@D^wE",da.Ea"*2e",0x4601)]=aa T=a[da.Sa[0x1c8f]or da:Ta(da.Ea"po^(2n4qYkEPw",da.Ea">_Euw$N",0x1c8f)]T[da.Sa[0x6be1]or da:Ta(da.Ea"sg?;sh_IZN4MLc?",da.Ea"!22v{<oy",0x6be1)]=r aa,T=true,a[da.Sa[0x1c8f]or da:Ta(da.Ea"yYePk+`G{(S;P",da.Ea"s5M8I(*",0x1c8f)]end elseif x<=0x25c then T=""x=m~=T and(da.cb[-0x7e20]or da:eb(3977667583,0x10a911f9,-0x7e20))or 0x55614/x else x=da.Sa[-0x4710]or da:Va(0x202,0b100011,0x193,-0x4710)m(T,da.i(aa))end elseif x>=0x24d then if x>0x24d then O=O(t,u)v[da.Sa[-0x405a]or da:Ta(da.Ea"Fk~5M",da.Ea"4Py",-0x405a)]=O x=fa<=t and 0x406-x or 0x15c02/x else aa=aa(S,X)T[da.Sa[-0x405a]or da:Ta(da.Ea"M7(XV",da.Ea")fW",-0x405a)]=aa x,S,T=0xf195/x,da._[da.Sa[-0x4b97]or da:Ta(da.Ea"tVETLPK3w",da.Ea"_96N",-0x4b97)],a[da.Sa[-0x5be2]or da:Ta(da.Ea"wilPfsv5M&",da.Ea"ul91@",-0x5be2)]end elseif x<=0x249 then x,aa=da.cb[-0x7cc4]or da:eb(0x59dbb954,2183136752,-0x7cc4),aa(S,X)T[da.Sa[-0x385f]or da:Ta(da.Ea"!hmk2=7w^j",da.Ea"%pLEN",-0x385f)]=aa else x=da.Sa[-0x7dc2]or da:Va(0x1b,0b10010,0x11b,-0x7dc2)m(T,da.i(aa))end elseif x<=0x23d then if x<0x229 then if x>=0x226 then if x<=0x226 then x,X,aa=x+-0x189,da._[da.Sa[-0x4b97]or da:Ta(da.Ea"Wky&>Oi2L",da.Ea"J0mj",-0x4b97)],a[da.Sa[-0x3d1f]or da:Ta(da.Ea"8i}%c;sl4jbi@",da.Ea"wh`Utb^",-0x3d1f)]_,S,X=M.Y,X[da.Sa[-0x2c60]or da:Ta(da.Ea"1r8h",da.Ea"YX",-0x2c60)],M.X else aa=aa(S,X)aa,x,m,T=1,0x673b0/x,T/aa,0 end else ea,A=ea(A,f)f=F x=f and(da.Sa[0x6bfe]or da:Wa(0x389,0x6bfe))or 0x5ba-x end elseif x>=0x232 then if x>0x232 then j(P)j=s[0b10][0b10][s[0b10][0b11]]x,ca=da.Sa[-0x725f]or da:Va(0x80,0,0b1000000,-0x725f),j[w]else aa,S=a[da.Sa[-0x3d1f]or da:Ta(da.Ea"t^Zcl9JBFS+d2",da.Ea"NWM9c!2",-0x3d1f)],false x,aa[da.Sa[0x553b]or da:Ta(da.Ea"de#m_-4RI",da.Ea"eZMR",0x553b)]=da.Sa[0x4cb9]or da:Ua(1,0x161,0x4cb9),S end else T=da._[da.Sa[0x5231]or da:Ta(da.Ea"EpR)1JO",da.Ea"5m^",0x5231)]T,x,S,m=M,da.Ya[-0x5f3e]or da:ab(0x6cdd95a1,0x6cdd94f5,-0x5f3e),da._[da.Ya[0xe9c]or da:_b(da.Ea"`fX?6cX9",da.Ea"i5V3",0xe9c)],T[da.Ya[0x5760]or da:_b(da.Ea"S}Ar`HE{",da.Ea"Ge-p",0x5760)]aa,S,_=S[da.Ya[-0x2030]or da:_b(da.Ea")D>yp8*c",da.Ea"vU(c",-0x2030)],da.Ya[0x4b6a]or da:_b(da.Ea"Y|it4yUG",da.Ea"H|v)",0x4b6a),da._[da.Sa[-0x68a3]or da:Ta(da.Ea"ix-j}",da.Ea"cIE",-0x68a3)]_,X=p[da.Ya[0x6240]or da:_b(da.Ea"-F#2^ZAJ",da.Ea"l^HG",0x6240)],_[da.Ya[-0x11b1]or da:_b(da.Ea"LW)a?Rs",da.Ea"B<2",-0x11b1)]end elseif x<0x245 then if x>0x23f then T,x,aa=a[da.Ya[0x4df9]or da:_b(da.Ea"{d%*S$9|@Z",da.Ea"lN;Xu",0x4df9)],x+-0x14b,false T[da.cb[0x7dcc]or da:fb(da.Ea"#oej;*0%N",da.Ea"leF3",0x7dcc)]=aa else aa,S=M.Z,0 x,T=0x3e4-x,aa>S end elseif x<=0x245 then aa=aa(S)S=0b1011 T=aa*S S,m=da._[da.Sa[-0x68a3]or da:Ta(da.Ea"^>FNY",da.Ea"5ts",-0x68a3)],I+T x=fa<=y and(da.Sa[0x1b76]or da:Xa(2156425426,0x12228501,0x85,0x1b76))or 0xd9e/x else x,aa=0x4a7-x,da.h(aa(S,da.i(X)))end elseif x>=0b111110111 then if x>0x210 then if x>=0x21a then if x>0x21a then x=0x3d9-x else v(O)O=s[0b1000][0b10][s[0b1000][0b11]]v=O[da.Sa[-0x1610]or da:Ta(da.Ea"rFVyNl>",da.Ea"ALa",-0x1610)]x=v and(da.Sa[0x249c]or da:Wa(0b1001100,0x249c))or x+-0x207 end elseif x<=0x214 then y,fa=0xa0,0xaf x=aa and(da.cb[-0xedd]or da:db(0xaee1,-0xedd))or x+-0b1101 else x=da.Ya[0x3e6b]or da:ab(3423493471,3423492839,0x3e6b)m(T,aa)end elseif x<0x201 then if x<=0x1f9 then if x<=0b111110111 then o=da._[da.Ya[0x6ba4]or da:_b(da.Ea"B4;fCZ9GN",da.Ea"bOKH",0x6ba4)]x,f,o,J=0x5c5-x,o[da.Ya[-0x4bcb]or da:_b(da.Ea"sH3p",da.Ea"#s",-0x4bcb)],_.X,_.Y else T,S=a[da.Sa[0x6154]or da:Ta(da.Ea"bZB*-PHbR~",da.Ea"`WOis",0x6154)],da._[da.Ya[0x6ba4]or da:_b(da.Ea"C&UT`&KpA",da.Ea"aiM7",0x6ba4)]F,X,aa=0b10,Q.X,S[da.Ya[-0x4bcb]or da:_b(da.Ea"kei7",da.Ea"{r",-0x4bcb)]_=D/F X,S,_=Q.Y,X+_,0x12 x,X=0x48201/x,X-_ end else x,m,M=0x65cd0/x,false,a[da.Sa[-0x4fb8]or da:Ta(da.Ea"u-pZw%N7",da.Ea"WUj;",-0x4fb8)]M[da.Sa[0x553b]or da:Ta(da.Ea"WimTjIV4s",da.Ea"NLw=",0x553b)]=m end elseif x>0x207 then m=m(T,aa)M[da.Sa[-0x405a]or da:Ta(da.Ea"UC4CA",da.Ea"p$-",-0x405a)]=m M=a[da.Sa[0x6eec]or da:Ta(da.Ea"dv;*",da.Ea"82",0x6eec)]x,M[da.Sa[-0x385f]or da:Ta(da.Ea"ST6Zjd?@8m",da.Ea"K8isI",-0x385f)]=da.Sa[-0x3ade]or da:Wa(0b10000100,-0x3ade),Q M=a[da.Sa[0x6eec]or da:Ta(da.Ea"w7IS",da.Ea")&",0x6eec)]M[da.Sa[0x4601]or da:Ta(da.Ea"S$=kYXa",da.Ea"5gG",0x4601)]=V M=a[da.Sa[0x6eec]or da:Ta(da.Ea"r>ea",da.Ea"#Q",0x6eec)]elseif x>0x201 then S,F,_="[","]",T[da.Ya[-0x7072]or da:_b(da.Ea"O2KKx",da.Ea"1fT",-0x7072)]X=_..F aa=S..X x=q<n and x+-0b100111101 or 0x52e-x else x,I=0x51a-x,I(D,Q)Q=da._[da.Sa[-0x68a3]or da:Ta(da.Ea"J5eH7",da.Ea"Fjf",-0x68a3)]M,D=0.55,Q[da.Sa[-0x5aeb]or da:Ta(da.Ea"Tu?~",da.Ea"F#",-0x5aeb)]M,Q=0b1000,I*M end elseif x<=0b111001110 then if x<=0b111001001 then if x>0x1c6 then m,M=false,a[da.Sa[-0x5be2]or da:Ta(da.Ea"0E}d>9Dzrq",da.Ea"!v*PR",-0x5be2)]M[da.Sa[0x553b]or da:Ta(da.Ea"HCI~-Tto%",da.Ea"C_ZB",0x553b)]=m x,M=da.Sa[-0x5e00]or da:Wa(0b101010001,-0x5e00),a[da.Sa[0x1c8f]or da:Ta(da.Ea"l>7XnA(Ytkqd5",da.Ea"RnMKC`~",0x1c8f)]M[da.Sa[0x553b]or da:Ta(da.Ea"E570swfz_",da.Ea"k=K0",0x553b)]=m elseif x>0b111000101 then ba,_a=ba(_a,K)x,V,R=0x245-x,0,ba.Z r,K=s[0b1000][0b10][s[0b1000][0b11]],R<V V=r[da.Sa[-0x4ae5]or da:Ta(da.Ea"F?(4@LE;Q*SzBiA",da.Ea"iv=|}9)A",-0x4ae5)]else x=M and 0x34d-x or(da.Sa[0x551a]or da:Ua(0x125,1,0x551a))end elseif x<=0x1cb then T=s[0b1000][0b10][s[0b1000][0b11]]m=T[da.Sa[-0x2d65]or da:Ta(da.Ea"heD{@Ugx4nt<i7%xB",da.Ea"j|#uWE6V",-0x2d65)]M[da.Sa[-0x5360]or da:Ta(da.Ea"YM=JbRhjzUO#",da.Ea"t)KTk",-0x5360)]=m M=a[da.Sa[-0x4fb8]or da:Ta(da.Ea"fk{V}UQ_",da.Ea"COh>",-0x4fb8)]M[da.Sa[0x6be1]or da:Ta(da.Ea"W_V#!u%A<SWmBM*",da.Ea"@54O+3Ni",0x6be1)]=r M,m=a[da.Sa[-0x4fb8]or da:Ta(da.Ea"3B$%7)YS",da.Ea"r?Gt",-0x4fb8)],true x,M[da.Sa[0x553b]or da:Ta(da.Ea"a+gL;oLNB",da.Ea"HU1<",0x553b)]=da.Sa[-0x503e]or da:Va(0b100000000,0,0x330,-0x503e),m else m=m(T,aa)S,x,T=da._[da.Sa[-0x4b97]or da:Ta(da.Ea"`4)%U9G0B",da.Ea"<a4h",-0x4b97)],da.Sa[-0x7146]or da:Xa(0x780e981d,0x79043ab,0x245,-0x7146),a[da.Sa[-0x5be2]or da:Ta(da.Ea"sm0O@waD=R",da.Ea"XS1Ne",-0x5be2)]X,S,aa=I,0b100,S[da.Sa[-0x2c60]or da:Ta(da.Ea";_3S",da.Ea"i~",-0x2c60)]end elseif x>0b111100100 then x=aa<=0 and(da.Sa[-0x536b]or da:Wa(0x12b,-0x536b))or 0x2e9-x elseif x>0x1d4 then _,F=_(F,ea)ea,x,f=s[0b111][0b10][s[0b111][0b11]],da.Sa[-0x51b5]or da:Wa(0x225,-0x51b5),X[0b10]f,A,ea=f[da.Sa[-0x385f]or da:Ta(da.Ea"tt6X*i6V!E",da.Ea">*!1U",-0x385f)],ea,ea.WorldToViewportPoint elseif x>0x1d2 then e=e(B,h)h=s[0b1000][0b10][s[0b1000][0b11]]B,h=h[da.Sa[0x11e7]or da:Ta(da.Ea"l&Rt#M@f&V>KaQ`",da.Ea"J0g99+rR",0x11e7)],da.Sa[-0x30e6]or da:Ta(da.Ea"^f-#cIF<",da.Ea"<XyJ",-0x30e6)x=B==h and(da.Sa[-0x4b16]or da:Xa(0x7f57e3ae,2149585011,0xa0,-0x4b16))or(da.Sa[-0x5bf1]or da:Xa(0x6d6cc63d,0x1210290c,0x1d,-0x5bf1))else T=da._[da.Ya[0xd21]or da:_b(da.Ea"0S^}f5C",da.Ea"b#4",0xd21)]T,m,S=M,T[da.Sa[-0x106c]or da:Ta(da.Ea"inKz8s6_",da.Ea"G1}t",-0x106c)],da._[da.Ya[0xe9c]or da:_b(da.Ea"lsI&bB4G",da.Ea"=S&6",0xe9c)]x,_,aa,S=0x36b-x,da._[da.Sa[-0x68a3]or da:Ta(da.Ea"2JIi@",da.Ea"jB5",-0x68a3)],S[da.Sa[-0x6c78]or da:Ta(da.Ea"-m=owywm",da.Ea"pxw9",-0x6c78)],da.Ya[0x7e2c]or da:_b(da.Ea"1A;ut1p",da.Ea"Sf>",0x7e2c)_,X=i,_[da.Ya[-0x11b1]or da:_b(da.Ea"LCQ$URR",da.Ea"C#C",-0x11b1)]end elseif x<0x183 then if x>=0b101011000 then if x>=0x171 then if x<0b101111011 then if x<=0b101110001 then h=h(H,w)x,B[da.Sa[0x5707]or da:Ta(da.Ea"p{FqJhn%sqKjDy`mH",da.Ea"{q>7o#^L",0x5707)]=da.Sa[0x6fde]or da:Wa(0b1001101,0x6fde),h else S[da.Ya[0x2315]or da:_b(da.Ea"6goRPB>",da.Ea"S5*",0x2315)]=V o=s[0b1000][0b10][s[0b1000][0b11]]f=o[da.Sa[-0x2d65]or da:Ta(da.Ea"=q64%H`mQ9OELz`*8",da.Ea"zhhh=Pow",-0x2d65)]S[da.Sa[-0x5360]or da:Ta(da.Ea"JXwTw17C<`8v",da.Ea"7VR-;",-0x5360)]=f S[da.Sa[0x6be1]or da:Ta(da.Ea"nZ2ZH_XDiGplas|",da.Ea"bA$xN&&>",0x6be1)]=r f=true S[da.Sa[0x553b]or da:Ta(da.Ea"k9?l6cY(Y",da.Ea"?G@P",0x553b)]=f x=g<=L and 0x398aa/x or 0x49d-x end elseif x<0b101111101 then F=X[0b10]x,_=x+0x112,F[da.Sa[0x414a]or da:Ta(da.Ea"O$cjv2W<",da.Ea"8EG8",0x414a)]elseif x>0x17d then O=O(t,u)x,u=0x4e1fa/x,da._[da.Sa[-0x45f]or da:Ta(da.Ea"ywZUC",da.Ea"mgx",-0x45f)]u,t,I=1,u[da.Sa[-0x2c60]or da:Ta(da.Ea"CoDb",da.Ea"Nd",-0x2c60)],0 else aa=aa(S,X)T[da.Sa[-0x385f]or da:Ta(da.Ea"<(>~x!I%?O",da.Ea"JACoA",-0x385f)]=aa T=a[da.Sa[0x4660]or da:Ta(da.Ea"08v9?O94hfYHa",da.Ea"2nHfFXa",0x4660)]T[da.Ya[0x2315]or da:_b(da.Ea"FP{LP9s",da.Ea"Z14",0x2315)]=V T=a[da.Sa[0x4660]or da:Ta(da.Ea"sW>k-ny4==KD+",da.Ea"*-}nj!2",0x4660)]T[da.Ya[-0x7319]or da:_b(da.Ea"DJG3}`&1kziFWH<",da.Ea"eN^lih$H",-0x7319)]=r x,T,aa=0x249-x,a[da.Sa[0x4660]or da:Ta(da.Ea"WC82L17#NJ%Ow",da.Ea"K&Ogi3;",0x4660)],true T[da.Ya[-0x4747]or da:_b(da.Ea"3gl}w?{ql",da.Ea"T#Xn",-0x4747)]=aa end elseif x>=0b101100001 then if x<0x165 then m,q,fa,n=s[0b1000][0b10][s[0b1000][0b11]],0xae,0b10001000,0b11101100 M=m[da.Sa[0x6b18]or da:Ta(da.Ea"uwiM_=Y@%9f9L0hg#",da.Ea"=#Hxf6W{",0x6b18)]x=M and 0x2c6-x or(da.Sa[0x2622]or da:Xa(0x1fdeb6fe,2147484664,0x27d,0x2622))elseif x<=0b101100101 then x,M=da.Sa[0x2622]or da:Va(0,0b1000001,0x2bd,0x2622),R else x,B=da.Sa[0x4bfa]or da:Va(1,0,0x41,0x4bfa),B(h,H)end elseif x<=0x158 then x=M and 0x31c-x or x+0x226 else x,j=x+-0x13e,j(P,i)end elseif x<0b101001011 then if x<=0b101000110 then if x>0x141 then m=s[0b1000][0b10][s[0b1000][0b11]]M=m[da.Sa[-0x68e8]or da:Ta(da.Ea"%JrCwe(J=WpMC",da.Ea"3g`Kdf&",-0x68e8)]x=Y<=E and 0x198c6/x or(da.Sa[-0x2cc5]or da:Xa(2895416013,0x53635456,0b110000001,-0x2cc5))elseif x<=0b100111111 then aa=aa(S,X,_)x,T[da.Sa[0xc3f]or da:Ta(da.Ea"jk9C6r*r",da.Ea"2h!g",0xc3f)]=da.Sa[-0x6b2f]or da:Va(0,0x200,0x169,-0x6b2f),aa S,T=da._[da.Sa[-0x4b97]or da:Ta(da.Ea"t{jMr7MaQ",da.Ea">v{M",-0x4b97)],a[da.Sa[0x4660]or da:Ta(da.Ea"i+WG-h>C4Z`K|",da.Ea"%atx4;{",0x4660)]aa=S[da.Sa[-0x2c60]or da:Ta(da.Ea"xw4=",da.Ea"*8",-0x2c60)]else X=false S[da.Sa[0x553b]or da:Ta(da.Ea"7!$oG7@{i",da.Ea"&U#J",0x553b)]=X x=fa>=y and x+0b111001100 or(da.Sa[-0x7ae3]or da:Xa(2999946791,0x91020d3,0b1101,-0x7ae3))end else t=t(u,I,D)x,v=da.Sa[-0x4ca7]or da:Va(1,0b10000000,0b11010001,-0x4ca7),O+t end elseif x<0x150 then if x>0b101001011 then T,S=a[da.Sa[0x4660]or da:Ta(da.Ea"LC3DZFhJ0($QA",da.Ea"bEMCrDF",0x4660)],da._[da.Sa[-0x68a3]or da:Ta(da.Ea"HQX%K",da.Ea"y;u",-0x68a3)]x,aa,X=da.Sa[-0x6082]or da:Ua(1,0x13f,-0x6082),S[da.Sa[-0x67d5]or da:Ta(da.Ea"rNXDfwg",da.Ea"uEq",-0x67d5)],0x3e8 S,X,_=X/i,0b11,0b10110 else x,m=da.Sa[0x191]or da:Va(1,0b111000001,0b100001010,0x191),m(T,aa)M[da.Sa[-0x7de8]or da:Ta(da.Ea"vxo",da.Ea"=K",-0x7de8)]=m M=a[da.Sa[-0x4fb8]or da:Ta(da.Ea"1}kq7JbV",da.Ea"4q0*",-0x4fb8)]M[da.Sa[0x4601]or da:Ta(da.Ea"f^DsBvj",da.Ea"0>J",0x4601)]=V M=a[da.Sa[-0x4fb8]or da:Ta(da.Ea"L=%Bi1d;",da.Ea";9)Q",-0x4fb8)]end elseif x>0b101010001 then x=m>T and 0x3df44/x or x+0x50 elseif x>0x150 then m=s[0b1000][0b10][s[0b1000][0b11]]M=m[da.Sa[-0x4aad]or da:Ta(da.Ea"lcyG>um!X",da.Ea"ch$!",-0x4aad)]x=M and(da.Sa[0x88f]or da:Va(0b1000,0b10001000,0x263,0x88f))or(da.Sa[0x2cd3]or da:Xa(0xb8249f3,0x42991b7,0b11001100,0x2cd3))else T=a[da.Sa[0x6154]or da:Ta(da.Ea"^z1&n&gd(u",da.Ea"-cya5",0x6154)]T[da.cb[0x6959]or da:fb(da.Ea"g|w-q",da.Ea"(a`",0x6959)]=m S,T=s[0b1000][0b10][s[0b1000][0b11]],a[da.cb[0x4b2e]or da:fb(da.Ea"2(+N1GO)F>",da.Ea"X4TEc",0x4b2e)]aa=S[da.Ya[0xc32]or da:_b(da.Ea"&ktd-(g$|2",da.Ea"fo=@c",0xc32)]T[da.Ya[0x3842]or da:_b(da.Ea"*x2#Z",da.Ea"i?I",0x3842)]=aa x,T=0x421-x,a[da.cb[0x4b2e]or da:fb(da.Ea"%qZlW_AK#=",da.Ea"qDhJV",0x4b2e)]T[da.Ya[0x2315]or da:_b(da.Ea"XLU$*Rs",da.Ea"BpL",0x2315)]=V T,S=a[da.Ya[0x4df9]or da:_b(da.Ea"v2Y}gi*zxc",da.Ea"-w{dc",0x4df9)],da._[da.cb[0x7ddd]or da:fb(da.Ea"np=ZX",da.Ea"_c{",0x7ddd)]S,aa=r,S[da.Ya[-0x5c62]or da:_b(da.Ea"JTNH",da.Ea"Q2",-0x5c62)]end elseif x<=0x1a5 then if x>0x199 then if x<0b110100010 then if x>0x19a then _=false x,S[da.Sa[0x553b]or da:Ta(da.Ea"%O%D1F537",da.Ea"woIJ",0x553b)]=da.Sa[-0x4bec]or da:Xa(0x604852a9,2559911233,0x32a,-0x4bec),_ else x=aa~=aa and 0x4a45c/x or(da.Sa[-0xbe5]or da:Ua(0xf7,1,-0xbe5))end elseif x<0x1a4 then t=t(u,I,D)I=da._[da.Sa[-0x68a3]or da:Ta(da.Ea"Ui(M#",da.Ea"nlk",-0x68a3)]x,u,m,M=0x1cc-x,I[da.Sa[-0x67d5]or da:Ta(da.Ea"Ks7=%Qv",da.Ea"St9",-0x67d5)],0x78,O.Z Q,M=M/m,0x44 Q,D=0x4b,Q*M I=D+Q elseif x>0b110100100 then y,fa=0b11111110,0b100111 x=T and 0x1d30c/x or x+0b11011000 else x=m and(da.Sa[-0x1f4a]or da:Va(0x200,0b100000,0x209,-0x1f4a))or 0x1d04c/x end elseif x<0x192 then if x>=0b110001000 then if x<=0b110001000 then q,y,fa,n=0xcb,0xa5,0xe0,0b101100 x=M and(da.Ya[-0x22b6]or da:ab(3866050272,3866049928,-0x22b6))or(da.Ya[0x5558]or da:ab(3367127441,3367126632,0x5558))else x=f and(da.Sa[-0x710a]or da:Wa(0b11100000,-0x710a))or(da.Sa[0xda5]or da:Wa(0x296,0xda5))end else x,h=0x1d0-x,h(H,w)B[da.Sa[0x5707]or da:Ta(da.Ea"coA}ULCI(ZeRx*OPX",da.Ea"s525Da61",0x5707)]=h end elseif x<=0x193 then if x<=0x192 then x,m,M=0x2a9-x,a[da.Sa[-0x1c02]or da:Ta(da.Ea"KZZSuAO",da.Ea"?^6",-0x1c02)],da._[da.Sa[0x7288]or da:Ta(da.Ea"3$w@zvDy",da.Ea"sl#F",0x7288)]else T=da._[da.Ya[0xd21]or da:_b(da.Ea"nZu9Hhy",da.Ea"?V<",0xd21)]T,aa,m=M,w[da.Ya[-0x33ed]or da:_b(da.Ea"MZk{_TVT+#9$I7",da.Ea"0jd0dHv",-0x33ed)],T[da.Sa[-0x106c]or da:Ta(da.Ea"Cq`N;T3r",da.Ea"DJV_",-0x106c)]x=aa and 0x3e155/x or 0x5e8d3/x end else x,X=x+0b10101101,da.h(X(_))end elseif x<0b110111000 then if x>=0b110101110 then if x<=0b110101110 then aa=aa(S)x,S=x+-0b100000000,0b1011 else d=d()B=da._[da.Sa[-0x4b97]or da:Ta(da.Ea"E;F<YIi*S",da.Ea"*H(A",-0x4b97)]H,h,e=0b10,z.X,B[da.Sa[-0x2c60]or da:Ta(da.Ea"VrhE",da.Ea"3;",-0x2c60)]B=h/H x=fa>=H and(da.Sa[-0xc26]or da:Xa(2889890559,0x5327c0b1,0b10010,-0xc26))or 0x36b-x end elseif x<=0x1a6 then x=aa~=aa and 0x1ece2/x or 0x334ec/x else aa=aa(S)S=0x10 T=aa*S x,S,m=da.Sa[0x45ca]or da:Ua(0x332,1,0x45ca),da._[da.Sa[-0x68a3]or da:Ta(da.Ea"q3O8b",da.Ea"h|B",-0x68a3)],I+T S,aa=t,S[da.Sa[0x4b6a]or da:Ta(da.Ea"nwE+",da.Ea"`2",0x4b6a)]end elseif x<=0x1bb then if x>0b110111001 then S,x,aa,T=da.Sa[0x2a73]or da:Ta(da.Ea"0$w>?",da.Ea"F;)",0x2a73),da.cb[0x33c6]or da:db(0xad3a,0x33c6),G,G.FindFirstChildOfClass elseif x>0x1b8 then S=S(X,_)aa[da.Sa[-0x7de8]or da:Ta(da.Ea"+Tj",da.Ea"js",-0x7de8)]=S aa=a[da.Sa[-0x3d1f]or da:Ta(da.Ea"<j_*{)%xCE{qq",da.Ea"ftWqNhy",-0x3d1f)]aa[da.Sa[0x4601]or da:Ta(da.Ea"7Ed`(Cj",da.Ea"AXN",0x4601)]=V aa,X=a[da.Sa[-0x3d1f]or da:Ta(da.Ea"h(gJ{ewIwdvRD",da.Ea"D%Ykh<N",-0x3d1f)],0.75 S=r*X aa[da.Sa[0x6be1]or da:Ta(da.Ea"o#b$-VFjq<bg6L+",da.Ea"brQ!BmdO",0x6be1)]=S aa,S=a[da.Sa[-0x3d1f]or da:Ta(da.Ea"tx_~VP_tY(PId",da.Ea"1S?xT!2",-0x3d1f)],true aa[da.Sa[0x553b]or da:Ta(da.Ea"3pC_3Kl?Z",da.Ea"mt9=",0x553b)]=S x=b>X and x+-0b1011000 or 0x21c-x else M,T=a[da.Sa[-0x7345]or da:Ta(da.Ea"c4^CNN^;6}",da.Ea"6Qmmk",-0x7345)],da._[da.Sa[-0x4b97]or da:Ta(da.Ea"%)o!{%5JC",da.Ea"9Hp8",-0x4b97)]S,aa,m=0b10,z.X,T[da.Sa[-0x2c60]or da:Ta(da.Ea"uBEp",da.Ea"zy",-0x2c60)]aa,T=z.Y,aa/S x,aa=0x67fc0/x,aa/S end elseif x>0x1bd then m={}T,M=s[0b1000][0b10][s[0b1000][0b11]],m m=T[da.Sa[0x6c51]or da:Ta(da.Ea"RafL(NM7bnbp",da.Ea"D~mq{",0x6c51)]x=m and x+-0b110001 or(da.Ya[0x3e6b]or da:bb(0x6860,0x3e6b))else x,M=da.Sa[0x31ac]or da:Ua(0b1100110,1,0x31ac),M(m,T)Q[da.Sa[-0x382c]or da:Ta(da.Ea"gQ_LHu?_",da.Ea"OvTd",-0x382c)]=M end elseif x>0x315 then if x>0x37a then if x>=0x3b3 then if x>=0x3ce then if x<0x3ec then if x<=0x3ce then f=f(o,J)x,S[da.Sa[0x4f04]or da:Ta(da.Ea"dp=Sj",da.Ea"Og#",0x4f04)]=da.Sa[-0x23e8]or da:Xa(3836915451,0x340422c,0xfc,-0x23e8),f o=da._[da.Sa[-0x4b97]or da:Ta(da.Ea"y5-lH@5bH",da.Ea"w1Dg",-0x4b97)]o,J,f=ea.X,ea.Y,o[da.Sa[-0x2c60]or da:Ta(da.Ea"XKa1",da.Ea"2>",-0x2c60)]else aa=true T[da.Sa[0x553b]or da:Ta(da.Ea"Y<?kAbv|D",da.Ea"QWrV",0x553b)]=aa S,x,T=da._[da.Sa[-0x4b97]or da:Ta(da.Ea"eak^#!B80",da.Ea"BCaa",-0x4b97)],da.Sa[0x7a29]or da:Xa(0x23d3fbf6,2147484187,0b1010000,0x7a29),a[da.Sa[0x1c8f]or da:Ta(da.Ea"B+odp*(B^RvB3",da.Ea"t=(CwOa",0x1c8f)]X,S,aa=m,0b10,S[da.Sa[-0x2c60]or da:Ta(da.Ea"CM`b",da.Ea"NB",-0x2c60)]end elseif x<=0x3f4 then if x<=0x3ec then O=O(t,u)u=da._[da.Sa[-0x68a3]or da:Ta(da.Ea"McrJ~",da.Ea"yeI",-0x68a3)]I,u,x,t=O.Z,O.X,da.Sa[0x5cc]or da:Wa(0x293,0x5cc),u[da.Sa[0x601e]or da:Ta(da.Ea"a=UV&Ap",da.Ea"&l3",0x601e)]I=-I else x,O=da.Sa[-0x3b66]or da:Ua(1,0b1111010,-0x3b66),O(t,u)v[da.Sa[0x21ba]or da:Ta(da.Ea"d(zWthDhw+Yllt",da.Ea"=>o94Is",0x21ba)]=O O=0 v[da.Sa[-0x17c1]or da:Ta(da.Ea"ltY_}HFYPyR*b$me-XL",da.Ea"bO%uG=`7X",-0x17c1)]=O t=da._[da.Sa[0x59fb]or da:Ta(da.Ea"63N?vI?2nB",da.Ea"^{A&?",0x59fb)]O,t,u=t[da.Sa[-0x2c60]or da:Ta(da.Ea"IWiy",da.Ea"R{",-0x2c60)],da.Sa[-0x863]or da:Ta(da.Ea"Yy}0wOClrQ",da.Ea"tVT>Z",-0x863),v end else x=m>T and 0x6dc-x or x+-0x135 end elseif x>=0x3c1 then if x<=0x3c1 then x,aa=0x638-x,w[da.Ya[-0x7072]or da:_b(da.Ea"hP9=!",da.Ea"$kY",-0x7072)]else x,m=0x73e-x,m(T,aa)M[da.Sa[0x4f04]or da:Ta(da.Ea"w%(t?",da.Ea"tnd",0x4f04)]=m T,M=da._[da.Sa[-0x4b97]or da:Ta(da.Ea"znC4Jk__7",da.Ea"e*Nh",-0x4b97)],a[da.Sa[-0x7345]or da:Ta(da.Ea"UBkbcVc5Qh",da.Ea";?S`z",-0x7345)]end elseif x>0x3b3 then x,t=x+-0x369,t(u,I)else T=da._[da.Sa[0x5231]or da:Ta(da.Ea"&vn^&-T",da.Ea"6uS",0x5231)]x,m,T,aa=x+-0x132,T[da.Sa[-0x3846]or da:Ta(da.Ea"L;-a~4{r",da.Ea"8*V2",-0x3846)],M," "end elseif x<=0x395 then if x>=0x387 then if x>0x389 then x=f and(da.Sa[-0x313d]or da:Va(0b100000000,0b100000000,0x261,-0x313d))or(da.Sa[-0x3925]or da:Xa(0x1aa5c151,3309311138,0x18a,-0x3925))elseif x<=0x387 then x=aa and 0x5ad-x or 0x5b9-x else x,f=da.Sa[-0x31c7]or da:Xa(4249081845,0x100087,0x390,-0x31c7),A end elseif x<=0x37e then M,m=a[da.Ya[0x4df9]or da:_b(da.Ea"jVD={w<Ao6",da.Ea"<3=?7",0x4df9)],false x,M[da.Ya[-0x4747]or da:_b(da.Ea"agst#nO#B",da.Ea"C;Kq",-0x4747)]=0x36210/x,m else M,m=M(m,T)T=m x=T and(da.Sa[-0x22c9]or da:Wa(0x23f,-0x22c9))or 0x5c814/x end elseif x<=0x39f then if x>0x398 then aa=aa(S,X)T[da.cb[0x60be]or da:fb(da.Ea")<e)Tll$XC)G~we",da.Ea"f-$jN;EM",0x60be)]=aa aa,T=true,a[da.Sa[0x6154]or da:Ta(da.Ea"N&^QMa0e0w",da.Ea"a%y5E",0x6154)]T[da.Sa[0x553b]or da:Ta(da.Ea"6{{yIpg1M",da.Ea"RKi0",0x553b)]=aa x=b<X and x+-0x2c8 or(da.cb[0x3160]or da:eb(4068392446,0xc8000f9,0x3160))elseif x<=0x396 then u=u(I,D)D=da._[da.Sa[-0x68a3]or da:Ta(da.Ea"L@Zq;",da.Ea"O(_",-0x68a3)]Q,I=D,D[da.Sa[-0x5aeb]or da:Ta(da.Ea"Oh8!",da.Ea"Ap",-0x5aeb)]D,Q,M=Q[da.Sa[-0xe33]or da:Ta(da.Ea"czbF",da.Ea"82",-0xe33)],u.Y,t.Y x,Q=0x5fc-x,Q-M else m,M=false,a[da.Sa[-0x7345]or da:Ta(da.Ea"0&$yxK5Ckr",da.Ea"`Sb&F",-0x7345)]M[da.Sa[0x553b]or da:Ta(da.Ea"-&j!KQ%~#",da.Ea"BQc2",0x553b)]=m x=y<=b and(da.Sa[-0x73c6]or da:Xa(0x5333aee,0x2c040b8,0x220,-0x73c6))or 0x3c4-x end else B=B(h)e=B x=y<b and 0x91590/x or 0x13c74/x end elseif x>=0x33d then if x<0x369 then if x>0x356 then if x>0x35f then J,o=0,_.Z f=o>J x=b<J and 0x22a24/x or(da.Sa[-0x3925]or da:Xa(0x695c27cb,2183168410,0x102,-0x3925))else v=v(O,t,u,I)O=v x=O and(da.Sa[0x38ae]or da:Xa(0x6675d1b3,2441617433,0x1e,0x38ae))or(da.Sa[-0x2d6b]or da:Wa(0xe4,-0x2d6b))end elseif x>0x34e then u=u(I,D,Q)x,D=x+-0b11000110,da._[da.Sa[0x238d]or da:Ta(da.Ea"3%WOxYy",da.Ea"{$2",0x238d)]Q,D,I=u,t,D[da.Sa[-0x4610]or da:Ta(da.Ea"(42d<lF*1}y{P",da.Ea"-PjcFwg",-0x4610)]elseif x<=0x33d then t=t(u,I)O[da.Sa[0x3dcb]or da:Ta(da.Ea"owz@<x4ewDDYU1(",da.Ea"&eGjY*WL",0x3dcb)]=t O=s[0b1101][0b10][s[0b1101][0b11]]x,O[w]=da.Sa[-0x3650]or da:Wa(0x42,-0x3650),v else h=h(H,w)x=B~=h and 0x245a/x or x+-0x301 end elseif x<0x371 then if x>0x369 then aa=aa(S)S=0b1011 T=aa*S x,T=da.Sa[0x329f]or da:Wa(0x31d,0x329f),D-T else x,X,S=da.Sa[-0x3476]or da:Wa(0x17d,-0x3476),M.Y,M.X end elseif x>0x376 then x,m=da.Sa[0x369b]or da:Ua(0b1100101,1,0x369b),m(T)M=m*u elseif x<=0x371 then m,S,y,M,fa=1,a[da.Sa[-0x1c02]or da:Ta(da.Ea"U?*ZLe*",da.Ea"P7D",-0x1c02)],0xbd,ca[da.Sa[0x621a]or da:Ta(da.Ea"LV9j+a{",da.Ea"6#x",0x621a)],0xc3 aa,T=m,#S x=T~=T and 0x657-x or 0x3f2-x else x,m,aa,T=da.Sa[0x39e0]or da:Ua(0x317,1,0x39e0),T[da.Sa[-0x2c60]or da:Ta(da.Ea"KQtx",da.Ea"Q2",-0x2c60)],ba.Y,ba.X end elseif x<=0x329 then if x>0x324 then if x>0x327 then m=s[0b1000][0b10][s[0b1000][0b11]]M=m[da.Ya[-0x514d]or da:_b(da.Ea"Pyp55R|nO_",da.Ea"18BOb",-0x514d)]x=fa<y and 0x652-x or 0x43f18/x else m=aa x=fa>=y and(da.Sa[-0x606f]or da:Wa(0x25c,-0x606f))or 0x13815/x end elseif x<0x31d then if x<=0x317 then m=m(T,aa)M[da.Sa[-0x7de8]or da:Ta(da.Ea"6)p",da.Ea"K>",-0x7de8)]=m T,M=s[0b1000][0b10][s[0b1000][0b11]],a[da.Sa[-0x7345]or da:Ta(da.Ea"q|WrGnAP>V",da.Ea"-<!PD",-0x7345)]m=T[da.Sa[-0x1ef5]or da:Ta(da.Ea"vFN!|yyCP@jQ",da.Ea"A=r)o",-0x1ef5)]M[da.Sa[0x4601]or da:Ta(da.Ea"%a-Jp`T",da.Ea"`G^",0x4601)]=m m,M=0.85,a[da.Sa[-0x7345]or da:Ta(da.Ea"bP=-5ND8yj",da.Ea"wB2I_",-0x7345)]M[da.Sa[0x6be1]or da:Ta(da.Ea"n#Jm%8mh0w?w|^z",da.Ea"+G);<x6S",0x6be1)]=m x=fa<=m and(da.Sa[0x453d]or da:Wa(0x2d1,0x453d))or x+-0x225 else D=D(Q,M)M=da._[da.Sa[-0x4b97]or da:Ta(da.Ea"s<C{CyKT+",da.Ea"AJqH",-0x4b97)]m,Q,aa=ba.X,M[da.Sa[-0x2c60]or da:Ta(da.Ea"P+Lg",da.Ea"J^",-0x2c60)],0b10 x=b>=aa and(da.Sa[0x494b]or da:Va(0b10000110,0b110,0b1000100,0x494b))or 0x909f3/x end elseif x<=0x31d then M=M(m,T)Q[da.Sa[0x5c]or da:Ta(da.Ea"z_CmIs$l",da.Ea"BHoY",0b1011100)]=M Q=a[da.Sa[0x78c2]or da:Ta(da.Ea"o~x0)gSME9",da.Ea"{P)E1",0x78c2)]Q[da.Sa[0x4601]or da:Ta(da.Ea"nbNk>r~",da.Ea"z1j",0x4601)]=V x,Q=0x398-x,a[da.Sa[0x78c2]or da:Ta(da.Ea"o`9kKgPo|$",da.Ea"yvOhH",0x78c2)]else m,T=m(T,aa)aa=T x=aa and(da.Sa[0xcba]or da:Ua(1,0xe5,0xcba))or 0x6ab-x end elseif x<0x332 then if x<=0x32b then m=m+aa x=aa>0 and(da.Sa[-0x2c96]or da:Xa(0x6cad6b7a,2416084689,0x3a6,-0x2c96))or x+-0b1101010 else m=s[0b1000][0b10][s[0b1000][0b11]]M=m[da.Sa[-0x643f]or da:Ta(da.Ea"XT~%Xb6LnZ8dX>",da.Ea"Cx2V1D*",-0x643f)]x=M and 0x22770/x or(da.Sa[0x1385]or da:Xa(2215042073,0x6168231a,0b100111101,0x1385))end elseif x<=0x332 then x,aa=da.Sa[0x8b7]or da:Ua(0x57,1,0x8b7),aa(S)S=0b10000 T=aa*S else x,T[da.Sa[0x553b]or da:Ta(da.Ea"cTiMFTT4U",da.Ea"CpjS",0x553b)]=0x43623/x,aa end elseif x<=0x2b0 then if x>=0x27d then if x>0x293 then if x<=0x29d then if x>=0x29a then if x>0x29a then t=t(u,I,D)v=O+t x=fa>I and(da.Sa[0x2f52]or da:Va(0b100,1,0x86,0x2f52))or x+-0b111101110 else x,aa=0x9fff0/x,aa(S,X)T[da.Sa[-0x385f]or da:Ta(da.Ea"CvT!p18KfU",da.Ea"CeZ+Q",-0x385f)]=aa S,T=0.85,a[da.Sa[-0x5be2]or da:Ta(da.Ea"w;7KSs}!sn",da.Ea"eeQhU",-0x5be2)]aa=r*S T[da.Sa[0x6be1]or da:Ta(da.Ea"o`cV?FJY^L%dbCZ",da.Ea"5nREp@yY",0x6be1)]=aa T=a[da.Sa[-0x5be2]or da:Ta(da.Ea"Ns*-URh)<T",da.Ea"pT+bc",-0x5be2)]end else x=f and(da.Ya[0x4c05]or da:ab(0x47885b25,0x4788592e,0x4c05))or(da.Ya[-0x4ecf]or da:ab(2814369917,2814369289,-0x4ecf))end elseif x<=0x2a8 then m,fa,y=s[0b1000][0b10][s[0b1000][0b11]],0xf2,0b1001001 M=m[da.Sa[-0x7e20]or da:Ta(da.Ea"1)x|tGrv+h",da.Ea"RXxjA",-0x7e20)]x=M and 0x619-x or(da.Sa[-0x341f]or da:Wa(0x192,-0x341f))else F=X[1]_=F[da.Sa[0x414a]or da:Ta(da.Ea"uN>W)6Wa",da.Ea"uYLa",0x414a)]x=fa>=y and(da.Sa[-0x66ba]or da:Va(1,0b10001,0x2af,-0x66ba))or 0x5d7-x end elseif x<0x28d then if x<0x281 then x=T and(da.Sa[-0x6922]or da:Xa(0x6379ed7f,0x140012c4,0x10f,-0x6922))or 0x70707/x elseif x>0x281 then T,x,fa,M,y=C[da.Sa[-0x385f]or da:Ta(da.Ea"4}1iLD|#4$",da.Ea">~|Ai",-0x385f)],x+-0x157,0b10000101,s[0b111][0b10][s[0b111][0b11]],0b1000 M,m=M.WorldToViewportPoint,M else m=m(T,aa)aa=s[0b1000][0b10][s[0b1000][0b11]]T=aa[da.Ya[-0x514d]or da:_b(da.Ea"X@m|!Zi5b4",da.Ea"I_zOJ",-0x514d)]x=T and x+-0xc6 or(da.Ya[-0x4f8e]or da:bb(0x6844,-0x4f8e))end elseif x>=0x290 then if x<=0x290 then I=I(D,Q)v[da.Sa[-0x385f]or da:Ta(da.Ea"bZBc*P;Pfs",da.Ea"I~WHf",-0x385f)]=I v[da.Sa[0x2f3a]or da:Ta(da.Ea"|E_}ZSLo#x)2pKOT=n=<",da.Ea"V2YYBn&HpA",0x2f3a)]=V I=true v[da.Sa[0x553b]or da:Ta(da.Ea"@!ZhP*U!Q",da.Ea"qqV0",0x553b)]=I x=fa<=y and(da.Sa[-0x1f4a]or da:Xa(3390618515,0x30a30021,0x229,-0x1f4a))or 0x2bb-x else x,t=da.Sa[0x1ba1]or da:Va(0,0x20,0b1101,0x1ba1),t(u,I)D=da._[da.Sa[-0x68a3]or da:Ta(da.Ea"v{bEK",da.Ea"HQ4",-0x68a3)]end else b=0b11111011 x=_ and(da.Sa[-0x1109]or da:Xa(3369348299,0x24039183,0x64,-0x1109))or 0x427ad/x end elseif x<0x271 then if x>=0x269 then if x>=0x26d then if x<=0x26d then G(C)C=s[0b1101][0b10][s[0b1101][0b11]]G=C[w]x=G and(da.Sa[0x6aba]or da:Ua(0b110,0b1001,0x6aba))or(da.Sa[0x5c1a]or da:Va(0b10100000,0x78,0b11111000,0x5c1a))else Q=Q(M,m)m=s[0b1000][0b10][s[0b1000][0b11]]M=m[da.Sa[-0x32ad]or da:Ta(da.Ea"3zggqsq_",da.Ea"r20t",-0x32ad)]x=M and 0x288-x or(da.Sa[0x781e]or da:Wa(0b11010100,0x781e))end else x,m,M=da.Sa[0x4cb9]or da:Va(0,1,0x161,0x4cb9),false,a[da.Sa[-0x3d1f]or da:Ta(da.Ea"pt*YvcfPlG08s",da.Ea"BV`oU%m",-0x3d1f)]M[da.Sa[0x553b]or da:Ta(da.Ea"B*~{6!nhX",da.Ea")Sz+",0x553b)]=m end elseif x>0x266 then I=I(D,Q)D=0.78 u,x,Q,T=I*D,da.Sa[-0x2eb3]or da:Ua(0b10,0b110111101,-0x2eb3),v.X,da._[da.Sa[-0x68a3]or da:Ta(da.Ea"%`4O*",da.Ea"N}v",-0x68a3)]T,m=t,T[da.Sa[0x58f7]or da:Ta(da.Ea"Av-(",da.Ea"QU",0x58f7)]else D=D(Q)x=fa<=y and x+-0x259 or 0xbfe0/x end elseif x>0x274 then if x>0x277 then T=s[0b1000][0b10][s[0b1000][0b11]]m=T[da.Sa[-0x68e8]or da:Ta(da.Ea"%pe|lZR`;mZEX",da.Ea"85Ms;ga",-0x68e8)]x=m and 0x566-x or 0x41c-x else x=0x48c-x end elseif x<=0x272 then if x>0x271 then O=O(t,u)v,x,t=O,da.Sa[-0xdd7]or da:Va(0b1000,0b1010,0x244,-0xdd7),da._[da.Sa[0x238d]or da:Ta(da.Ea"d+0~O8~",da.Ea"tS$",0x238d)]O,t=t[da.Sa[-0x4610]or da:Ta(da.Ea"wFk3POtllQTXz",da.Ea"13uh!(*",-0x4610)],0b101 u=t else r=r(v,O,t)x=b<O and(da.Sa[-0x7c1a]or da:Ua(0x141,1,-0x7c1a))or 0x16954/x end else f=false x,S[da.Sa[0x553b]or da:Ta(da.Ea"WFp~PDgIX",da.Ea"l1nl",0x553b)]=da.Ya[-0x5a5b]or da:ab(4192417788,4192416977,-0x5a5b),f end elseif x<0x2ee then if x>0x2d1 then if x>=0x2e7 then if x<=0x2e7 then aa,_,X=S[da.Sa[0xfff]or da:Ta(da.Ea"<T7^e2ujo",da.Ea"89;&",0xfff)],0.33,a[da.Sa[0x6c53]or da:Ta(da.Ea"Pw_)&Nc3cP",da.Ea"2P~XC",0x6c53)]_,x,S,X=1,da.Sa[0x2cf2]or da:Va(0b11000,0b10000,0x259,0x2cf2),X*_,0.9 else M=a[da.Sa[-0x4fb8]or da:Ta(da.Ea"NpitnWzq",da.Ea"pa4A",-0x4fb8)]M[da.Sa[0x4f04]or da:Ta(da.Ea"bk$wT",da.Ea"r!o",0x4f04)]=e x,M,T=da.Sa[-0x2b00]or da:Ua(0b101001011,1,-0x2b00),a[da.Sa[-0x4fb8]or da:Ta(da.Ea"1V2m@C|>",da.Ea"ElqF",-0x4fb8)],da._[da.Sa[-0x4b97]or da:Ta(da.Ea"$V+DGL3gY",da.Ea"1umW",-0x4b97)]T,m,aa=ba.X,T[da.Sa[-0x2c60]or da:Ta(da.Ea"Qdvs",da.Ea"JO",-0x2c60)],u.Y end elseif x<=0x2d3 then T,aa=a[da.Ya[0x10b2]or da:_b(da.Ea"9+JkshaZK+wxI",da.Ea"cK4^+!~",0x10b2)],false T[da.Sa[0x553b]or da:Ta(da.Ea"h3#g#=6SX",da.Ea"6@=3",0x553b)]=aa x=N>=l and(da.Sa[-0x3c98]or da:Va(0,0b10000100,0xcc,-0x3c98))or(da.Ya[-0x7652]or da:ab(4007387421,4007387347,-0x7652))else x=C and(da.Sa[-0x295d]or da:Xa(0x266d33b1,0x5110461e,0x312,-0x295d))or 0x6b6c6/x end elseif x>=0x2c1 then if x<0x2c4 then x=aa<=0 and 0x3f0-x or 0x45b-x elseif x<=0x2c4 then x=0x5e8-x else x,X=0xa32cf/x,0.85 end elseif x>0x2ba then x=_ and x+-0b101000100 or(da.Sa[0x14a4]or da:Xa(0x6567f4c1,0x8880317,0x28d,0x14a4))else S=""aa=m~=S x=aa and(da.Sa[0x3746]or da:Wa(0b100101100,0x3746))or(da.Sa[0x3da0]or da:Ua(0b10011,0x1c,0x3da0))end elseif x>0x2fe then if x<=0x312 then if x<=0x30d then if x>0x303 then aa,S=M(m,T)T=aa x=T==nil and(da.Sa[-0x6935]or da:Xa(2189654957,0x600806c4,0x2e2,-0x6935))or 0x44e-x else u=u(I,D,Q)I,t,O=v,s[0b111][0b10][s[0b111][0b11]],t-u t,x,u=t.WorldToViewportPoint,x+0xb6,t end else T,M=C[da.Sa[-0x385f]or da:Ta(da.Ea"Xd<yiOeC#B",da.Ea"EW%AV",-0x385f)],s[0b111][0b10][s[0b111][0b11]]x,m,M=da.Sa[0x1b00]or da:Xa(0x2ea6fb6f,0x41410304,0x280,0x1b00),M,M.WorldToViewportPoint end else O=O(t,u)u=da._[da.Sa[-0x68a3]or da:Ta(da.Ea"PY6~4",da.Ea"X(9",-0x68a3)]M,Q,t=0b1111000,O.X,u[da.Sa[-0x67d5]or da:Ta(da.Ea";5gzr^8",da.Ea"RD%",-0x67d5)]D,Q=Q/M,0b1000100 D,I=0b1001011,D*Q u=I+D x=y<=Q and(da.Sa[-0x700e]or da:Va(0b100000,0b10000101,0b101110010,-0x700e))or 0x296a3/x end elseif x<=0x2fc then if x>0x2f5 then x,f=0x45038/x,f(o,J)S[da.Sa[-0x7de8]or da:Ta(da.Ea">(B",da.Ea"zW",-0x7de8)]=f elseif x<0x2ef then x,m=0x4ce78/x,p elseif x>0x2ef then M=M(m,T)Q[da.Sa[-0x42cf]or da:Ta(da.Ea"Sl^^(#Eb",da.Ea"&9Dd",-0x42cf)]=M m,Q=da._[da.Sa[-0x4b97]or da:Ta(da.Ea"Ioop^(PCW",da.Ea"5Wa5",-0x4b97)],a[da.Sa[0x78c2]or da:Ta(da.Ea"*&7H&#0CL#",da.Ea"1a5S;",0x78c2)]M,S=m[da.Sa[-0x2c60]or da:Ta(da.Ea"^#AP",da.Ea"ng",-0x2c60)],da._[da.Sa[-0x68a3]or da:Ta(da.Ea"AIk>9",da.Ea"s&W",-0x68a3)]S,aa=2.3,S[da.Sa[0x58f7]or da:Ta(da.Ea"YH)V",da.Ea"82",0x58f7)]x,S=x+-0x147,t+S else x,aa=0x53a-x,da.h(aa(S,da.i(X)))end elseif x>0x2fd then M=M(m,T,aa)x=fa<T and 0xc57c/x or(da.Sa[0x1a60]or da:Xa(2728278087,0xc41c480,0b1000,0x1a60))else y,b=0b10100,0b1011111 x=M and x+-0x145 or 0x695-x end elseif x<=0x90 then if x>=0b1001010 then if x<=0b1110101 then if x>=0b1011100 then if x<=0b1100110 then if x>0x63 then if x>0x65 then m,Q=da._[da.Sa[-0x4b97]or da:Ta(da.Ea"<#fEqeyxE",da.Ea"-x0F",-0x4b97)],a[da.Sa[0x78c2]or da:Ta(da.Ea"<)Lvt_`G-s",da.Ea"e;3Y*",0x78c2)]M,x,S=m[da.Sa[-0x2c60]or da:Ta(da.Ea"MonJ",da.Ea"C;",-0x2c60)],da.Sa[-0x6764]or da:Xa(0x3ccfd269,2150641553,0x45,-0x6764),da._[da.Sa[-0x68a3]or da:Ta(da.Ea"1Kt|f",da.Ea"zit",-0x68a3)]S,aa=2.3,S[da.Sa[0x58f7]or da:Ta(da.Ea"rN6i",da.Ea")&",0x58f7)]S=t-S else Q,x,T,I=v.Y,x+0x44,da._[da.Sa[-0x68a3]or da:Ta(da.Ea"|B&XH",da.Ea"@sa",-0x68a3)],Q+M m,T=T[da.Sa[0x4b6a]or da:Ta(da.Ea"OGjG",da.Ea"C;",0x4b6a)],t end elseif x<0x61 then if x>0b1011100 then G=da._[da.Sa[-0x68a3]or da:Ta(da.Ea"xT>L}",da.Ea"%hd",-0x68a3)]i=G[da.Sa[-0x1a53]or da:Ta(da.Ea"-5Jse",da.Ea"Y_$",-0x1a53)]x=fa<y and 0x2341/x or 0x8b-x else h=s[0b11][0b10][s[0b11][0b11]]x,B=da.Sa[-0x24c]or da:Xa(4226762395,0x410b901,0b1001110,-0x24c),h[da.Sa[0x665]or da:Ta(da.Ea"<yw6<$5Ch@)B",da.Ea"L>w}v",0x665)]end elseif x<=0b1100001 then h=s[0b1100][0b10][s[0b1100][0b11]]B=h[da.Sa[0x665]or da:Ta(da.Ea"9#s(9JYEIOF8",da.Ea"sBt}A",0x665)]x=B and 0b101010001-x or 0x5af/x else r=a[da.Sa[0x329a]or da:Ta(da.Ea"=H+-4{Qpc5>H",da.Ea"eJ+-d",0x329a)]x=r and(da.Sa[-0x52e3]or da:Xa(0x6e4182f8,0x10062001,0b110,-0x52e3))or 0b101011001-x end elseif x>0b1101111 then if x<=0x72 then x=j and(da.Sa[0x7c00]or da:Wa(0b10010000,0x7c00))or 0x56d6/x else v=a[da.Sa[0x5f30]or da:Ta(da.Ea"kzQpkf<lgbem}QB",da.Ea"E7V#RKm7",0x5f30)]r,v=d-v,0.15 x=r>v and(da.Sa[-0x29a]or da:Ua(0xa1,1,-0x29a))or 0xd8-x end elseif x<0x69 then q=0x61 x=v and(da.Sa[-0x4b63]or da:Wa(0x2e,-0x4b63))or 0x4440/x elseif x<=0b1101001 then aa,X,_=S[da.Sa[-0x2c60]or da:Ta(da.Ea"=j{F",da.Ea"i2",-0x2c60)],Q.X,0b110 x,X,S=da.Sa[-0x551d]or da:Wa(0x29a,-0x551d),Q.Y,X-_ else P,x,i=ca[da.Sa[0x2d0e]or da:Ta(da.Ea"34beP",da.Ea"7fJ",0x2d0e)],0x316e/x,w[da.Sa[0x665]or da:Ta(da.Ea"L>@U5W)&<0bp",da.Ea"W>|Iy",0x665)]j=P~=i end elseif x>=0b1010000 then if x<=0x56 then if x<=0b1010001 then if x<=0b1010000 then u,x,D=s[0b111][0b10][s[0b111][0b11]],da.Sa[0x37e1]or da:Wa(0x396,0x37e1),O I,u=u,u.WorldToViewportPoint else x=O and(da.Sa[-0x1075]or da:Xa(0xe1e34fe,3766520129,0b111001,-0x1075))or(da.Sa[-0x5ab5]or da:Ua(0xca,1,-0x5ab5))end else y,H,fa,B=0b1111,s[0b1000][0b10][s[0b1000][0b11]],0b10100010,s[0b110][0b10][s[0b110][0b11]]h=H[da.Sa[0x482f]or da:Ta(da.Ea"^oYgNiow+",da.Ea"q~@^",0x482f)]x=h and(da.Sa[-0xe9c]or da:Xa(0x620ef8e3,2509307906,0x4a,-0xe9c))or(da.Sa[-0x2779]or da:Ua(0b10000000,1,-0x2779))end elseif x>0x57 then x,r=0x529e/x,_a else x,T=da.Sa[-0x35f6]or da:Va(0,0x200,0x2f5,-0x35f6),D-T end elseif x<=0b1001101 then if x<0x4c then H=s[0b1000][0b10][s[0b1000][0b11]]h=H[da.Sa[0x70c2]or da:Ta(da.Ea"10OXXBL",da.Ea"eo+",0x70c2)]x=fa>=y and(da.Sa[-0x2779]or da:Wa(0x80,-0x2779))or(da.Sa[-0x5ab5]or da:Xa(0xb7f97e2,3019915462,0b1000,-0x5ab5))elseif x<=0b1001100 then O,v=true,a[da.Sa[-0x47a9]or da:Ta(da.Ea"{B-_t>;",da.Ea"9G?",-0x47a9)]v[da.Sa[0x482f]or da:Ta(da.Ea"qR796%DaO",da.Ea"-lpd",0x482f)]=O x=fa>=y and 0x1dfc/x or x+-0x39 else h,E,x,B,Y=s[0b1001][0b10][s[0b1001][0b11]],0x42,da.Sa[0x5055]or da:Va(0b10000000,0b10111001,0xc6,0x5055),da._[da.Sa[-0x19b0]or da:Ta(da.Ea"AL9n_8~",da.Ea"f^P",-0x19b0)],0x62 end elseif x>0x4e then L,g,y,fa=0b100100,0xeb,0x73,0b10111110 x=B and(da.Sa[-0x51ac]or da:Xa(4110502519,0x848a0af,0x28,-0x51ac))or(da.Sa[0x4bfa]or da:Xa(3235887329,0x13200502,0x41,0x4bfa))else x,u=0xd1-x,da._[da.Sa[-0x17f6]or da:Ta(da.Ea"^()0F",da.Ea"MX&",-0x17f6)]t=u[da.Sa[-0x18f3]or da:Ta(da.Ea"+bx+G0C{ArkJllN1O#1dpq>",da.Ea"`@{nfY;gWWlK",-0x18f3)]O=t[da.Sa[-0x5baf]or da:Ta(da.Ea"x2sy%BZY`V?KOq",da.Ea"TDdL9_5",-0x5baf)]end elseif x>0b10000001 then if x<=0b10000110 then if x<0b10000100 then if x>0x82 then v[da.Sa[-0x7ea5]or da:Ta(da.Ea"`y%N8*9!I!+5",da.Ea"beTuL",-0x7ea5)]=O O,v=true,a[da.Sa[-0x47a9]or da:Ta(da.Ea"rkJFiwg",da.Ea"@Wl",-0x47a9)]x,v[da.Sa[0x482f]or da:Ta(da.Ea"hPq>+xM!y",da.Ea"0@T9",0x482f)]=0x13f5/x,O else return end elseif x<0b10000101 then T=s[0b1000][0b10][s[0b1000][0b11]]m=T[da.Sa[-0x2d65]or da:Ta(da.Ea"b%be(WD!t~Y=Kn@N&",da.Ea"c`)w>?Ku",-0x2d65)]M[da.Sa[-0x5360]or da:Ta(da.Ea"1c&)EJAw5hBL",da.Ea"P>}CX",-0x5360)]=m M=a[da.Sa[0x6eec]or da:Ta(da.Ea"9uou",da.Ea"d;",0x6eec)]M[da.Sa[0x6be1]or da:Ta(da.Ea"WC>|Pxrk8-Z9=Jm",da.Ea"_{uB@doT",0x6be1)]=r m,M=true,a[da.Sa[0x6eec]or da:Ta(da.Ea"PD4}",da.Ea"EC",0x6eec)]M[da.Sa[0x553b]or da:Ta(da.Ea"jtuOv2lKr",da.Ea"pJmt",0x553b)]=m m=T M=m[da.Sa[-0x2b9a]or da:Ta(da.Ea"2uGxa{XRssr0o",da.Ea"h|1h3N&",-0x2b9a)]x=M and(da.Sa[0x33b2]or da:Wa(0x16,0x33b2))or x+-0b1000 elseif x<=0b10000101 then aa,S=S[da.Sa[0x4b6a]or da:Ta(da.Ea"5F7v",da.Ea"a{",0x4b6a)],2.3 x,S=da.Sa[0x3ec2]or da:Xa(4247830383,0xc2427e,0x129,0x3ec2),t-S else x,B=da.Sa[0xe0c]or da:Wa(0xaf,0xe0c),s[0b11][0b10][s[0b11][0b11]]end elseif x>=0b10001111 then if x<=0b10001111 then x,O,u=da.Sa[0x25d6]or da:Va(0x10,0,0x123,0x25d6),v[da.Sa[0x59fb]or da:Ta(da.Ea"u(Rngn6vpH",da.Ea"MVj6D",0x59fb)],G t,O=O,O.IsDescendantOf else x=j and 0x15e-x or x+0x10 end elseif x>0b10000111 then x,v=da.Sa[-0x7c36]or da:Wa(0x271,-0x7c36),da._[da.Sa[-0x68a3]or da:Ta(da.Ea"NA_O-",da.Ea"mnr",-0x68a3)]O,r,I=1,v[da.Sa[-0x67d5]or da:Ta(da.Ea"JCQk%C;",da.Ea"{a6",-0x67d5)],s[0b1000][0b10][s[0b1000][0b11]]u=I[da.Sa[0x1d87]or da:Ta(da.Ea"BAvjR6C8-yuo(&",da.Ea"dfvGFZv",0x1d87)]t=i/u t,O,v=1,0.25,O-t else n,I,fa,x,y,t=0b1100001,da._[da.Sa[-0x63ae]or da:Ta(da.Ea"M>^DHFvTJ",da.Ea"w_gz",-0x63ae)],0b10100101,da.Sa[-0x6880]or da:Ua(0x303,1,-0x6880),0xe9,P[da.Sa[-0x385f]or da:Ta(da.Ea"{vC@&+8dWb",da.Ea"EckM+",-0x385f)]I,D,u=0,0b11,I[da.Sa[-0x2c60]or da:Ta(da.Ea"=I#F",da.Ea"hy",-0x2c60)]Q=I end elseif x>=0x7c then if x>0b1111111 then if x<=0b10000000 then B[da.Sa[0x553b]or da:Ta(da.Ea"A-O>wvR)D",da.Ea"GSGJ",0x553b)]=h H,B,a={},s[1][0b10][s[1][0b11]],s[0b1100][0b10][s[0b1100][0b11]]w,a=a[da.Sa[0x665]or da:Ta(da.Ea"Ak%SQ0@!3o5d",da.Ea"EfBk7",0x665)],s[0b111][0b10][s[0b111][0b11]]H[0b10],H[1]=a,w h=H B[da.Sa[0x71ad]or da:Ta(da.Ea"x3Y*fzIEGiaG3{d)sVH2F_LNQU}BU3V8Q",da.Ea"u?1rK0~DVJ+d|~q@c",0x71ad)]=h h=s[0b1000][0b10][s[0b1000][0b11]]B=h[da.Sa[-0x1ea6]or da:Ta(da.Ea"arn|kz(f4rOVa",da.Ea"v?aHQA^",-0x1ea6)]x=B and 0b100000110-x or(da.Sa[0xe0c]or da:Va(1,0b100,0b10101010,0xe0c))else x=aa>0 and(da.Sa[-0x2d45]or da:Xa(2530478435,0x6823c2de,0b101010100,-0x2d45))or x+0b100100101 end elseif x<=0b1111101 then if x<=0x7c then m,M=false,a[da.Sa[-0x276c]or da:Ta(da.Ea"xGwct5UwrcdjJ",da.Ea"WfhG<+5",-0x276c)]x,M[da.Sa[0x553b]or da:Ta(da.Ea"q2;`u?xT_",da.Ea"&y4o",0x553b)]=da.Sa[-0x1640]or da:Xa(0x44260dab,0x11590004,0b11111101,-0x1640),m else fa,y=0b1100,0b1001001 x=r and(da.Sa[-0x72fa]or da:Ua(0x75,1,-0x72fa))or 0x173-x end else R,V,v=i<=V,r[da.Sa[0x7f9e]or da:Ta(da.Ea"3@E7i4JNnqJO",da.Ea"oZCrG",0x7f9e)],r r=v[da.Sa[0x53f7]or da:Ta(da.Ea"c%Gq;A*4XAtG6q+UH",da.Ea"#YEf0?JW",0x53f7)]x=r and(da.Sa[-0xa7a]or da:Va(0x20,0xc0,0xf4,-0xa7a))or 0x21bc/x end elseif x>0x79 then if x<=0b1111010 then x=x+0x108 else Q[da.Sa[0x6be1]or da:Ta(da.Ea"40rstQxQ3L__jkB",da.Ea"VIbI@1y}",0x6be1)]=r Q,M=a[da.Sa[0x78c2]or da:Ta(da.Ea"4VQ!$5Q>c<",da.Ea"R^s?#",0x78c2)],true x,Q[da.Sa[0x553b]or da:Ta(da.Ea"kf{}~q6(t",da.Ea"X28Y",0x553b)]=x+0b1111101,M end elseif x<0x77 then I,x,v,t,u=s[1][0b10][s[1][0b11]],da.Sa[0x5751]or da:Xa(4074822483,0xc1c22ec,0x35f,0x5751),da._[da.Sa[0x6116]or da:Ta(da.Ea"e8v1uc-rqqZU",da.Ea"C61~K",0x6116)],U,r-U v,O=v.Raycast,v elseif x>0b1110111 then x,a[da.Sa[0x329a]or da:Ta(da.Ea"e?uZZWmy(Ga{",da.Ea"S9CBI",0x329a)]=da.Sa[-0x381e]or da:Xa(3329314693,0x21043060,0x63,-0x381e),O else u,O=da._[da.Sa[-0x63ae]or da:Ta(da.Ea"_U5J3?6i{",da.Ea"#)F^",-0x63ae)],P[da.Sa[-0x385f]or da:Ta(da.Ea"LR4ogW>R}A",da.Ea"MHD*{",-0x385f)]t,u,x,I=u[da.Sa[-0x2c60]or da:Ta(da.Ea">EiG",da.Ea"hX",-0x2c60)],0,da.Sa[-0x6406]or da:Va(0b10100,1,0x28c,-0x6406),2.6 D=u end elseif x<=0b100010 then if x>0b1111 then if x<0b11001 then if x<0b10110 then if x>0x13 then y,b,U,fa=0x5e,0x4e,da._[da.Sa[0x6116]or da:Ta(da.Ea"+E9^B-cN!?$N",da.Ea"CF4J>",0x6116)],0b11001000 c=U[da.Sa[-0x6018]or da:Ta(da.Ea"YY}eP)+}5neaF@?Nd",da.Ea"LbIwIWGD",-0x6018)]s[0b111][0b10][s[0b111][0b11]]=c U=s[0b111][0b10][s[0b111][0b11]]c=not U x=c and(da.Sa[0x33e4]or da:Ua(1,0x17,0x33e4))or(da.Sa[-0x3615]or da:Va(0,0b100,0x25,-0x3615))else y,fa,O=0x8d,0x56,s[0b1000][0b10][s[0b1000][0b11]]v=O[da.Sa[-0x657a]or da:Ta(da.Ea"rrqeho8ZBVng",da.Ea"{H~Je",-0x657a)]x=v and(da.Sa[0x6eac]or da:Wa(0b100,0x6eac))or(da.Sa[0x5c1a]or da:Va(0,0xb0,0x68,0x5c1a))end elseif x<=0b10110 then M,T=a[da.Sa[-0x276c]or da:Ta(da.Ea"JbFD@B`SF=cr^",da.Ea"P!>fMUH",-0x276c)],a[da.Sa[0x6eec]or da:Ta(da.Ea"W@~%",da.Ea"1O",0x6eec)]x,m=da.Sa[-0x34bd]or da:Va(0x21,1,0b11000,-0x34bd),T[da.Sa[-0x405a]or da:Ta(da.Ea"d@WTW",da.Ea"L@x",-0x405a)]M[da.Sa[-0x405a]or da:Ta(da.Ea"9S<}E",da.Ea"W=;",-0x405a)]=m T,M=a[da.Sa[0x6eec]or da:Ta(da.Ea"IW!{",da.Ea"TL",0x6eec)],a[da.Sa[-0x276c]or da:Ta(da.Ea"d&AEi?`^=|JpT",da.Ea"no_r{82",-0x276c)]m=T[da.Sa[-0x385f]or da:Ta(da.Ea"0i6xSC7Th#",da.Ea"tbX!Q",-0x385f)]M[da.Sa[-0x385f]or da:Ta(da.Ea"v)601m(h2#",da.Ea"-59vz",-0x385f)]=m M,aa=a[da.Sa[-0x276c]or da:Ta(da.Ea"N4*#dT~WRXD@_",da.Ea"C`Dk>B>",-0x276c)],s[0b1000][0b10][s[0b1000][0b11]]aa,T=0b10,aa[da.Sa[-0x2d65]or da:Ta(da.Ea"wk#4(Tl|wI7e#94i2",da.Ea"ln*O>Mfv",-0x2d65)]else return end elseif x<=0b11101 then if x>0x1a then h=s[0b1000][0b10][s[0b1000][0b11]]h,B=da.Sa[-0x3025]or da:Ta(da.Ea"zmkWJmj",da.Ea"{qg",-0x3025),h[da.Sa[0x11e7]or da:Ta(da.Ea"BVU?*b`>~Zl6iUw",da.Ea"XA>U#Eq4",0x11e7)]x=B==h and 0xfc-x or x+0b111001 elseif x<=0b11001 then C=P[da.Sa[-0x385f]or da:Ta(da.Ea"erfh_T5sxi",da.Ea"8HENe",-0x385f)]G=U-C i=G[da.Sa[-0x3d46]or da:Ta(da.Ea"2@aw$EgP^qAp",da.Ea"U&U`k",-0x3d46)]x=fa<=y and 0b11110001-x or x+0x3bf else M,T=a[da.Sa[0x6eec]or da:Ta(da.Ea"wYaY",da.Ea"*8",0x6eec)],da._[da.Sa[-0x4b97]or da:Ta(da.Ea"@2mICq2`M",da.Ea"l+L*",-0x4b97)]x,T,aa,m=0x35a0/x,D,I,T[da.Sa[-0x2c60]or da:Ta(da.Ea"Au2c",da.Ea"PX",-0x2c60)]end elseif x<=0x1f then x,O=0x103-x,v[da.Sa[0x59fb]or da:Ta(da.Ea"bsql2T^{b$",da.Ea"u#Ip$",0x59fb)]else fa,y,P=0x4c,0x56,ca x=P and 0b100000101-x or(da.Sa[-0x2d40]or da:Xa(2882801814,0x402a0021,0b11010010,-0x2d40))end elseif x>=0b111 then if x<0b1011 then if x>0b1000 then x,M=0b11111110-x,p elseif x>0b111 then T,X=a[da.Sa[0x6c53]or da:Ta(da.Ea"fWdsIhs0aA",da.Ea"#}lmc",0x6c53)],a[da.Sa[0x6c53]or da:Ta(da.Ea"tmrtTtL-1V",da.Ea"%U6Zp",0x6c53)]X,S=0.25,M-X aa=S*X m=T+aa a[da.Sa[0x6c53]or da:Ta(da.Ea"U61ZbT8hb5",da.Ea"CV}EE",0x6c53)]=m T=da._[da.Sa[-0x68a3]or da:Ta(da.Ea"UeZU~",da.Ea"voi",-0x68a3)]m,S=T[da.Sa[-0x5aeb]or da:Ta(da.Ea"SX4~",da.Ea"H2",-0x5aeb)],0b10 x,aa,S=da.Sa[0x1984]or da:Wa(0b1000000,0x1984),I-S,a[da.Sa[0x6c53]or da:Ta(da.Ea"x%oD8zWfnv",da.Ea"99fjg",0x6c53)]else x,r=da.Sa[0x2fd2]or da:Va(0b100110,0b110,0x56,0x2fd2),P[da.Sa[-0x385f]or da:Ta(da.Ea";Yxi2#Y|xY",da.Ea"Y7Ql_",-0x385f)]end elseif x<=0b1101 then if x>0b1011 then x,fa,Q=da.Sa[0x2036]or da:Va(1,0,0x200,0x2036),0b11000001,0b1100 else H,B=s[0b1100][0b10][s[0b1100][0b11]],s[0b111][0b10][s[0b111][0b11]]w,h=da.Sa[-0x2d4a]or da:Ta(da.Ea"rFmaJgJWAd",da.Ea"UNQ{r",-0x2d4a),H[da.Sa[0x665]or da:Ta(da.Ea"L8)T<W1@HLZ~",da.Ea"i37m`",0x665)]H,x,h=h,x+0x166,h.FindFirstChildOfClass end else x=B and 0xfd-x or 0b1011100-x end elseif x>=0b11 then if x<0b100 then u=da._[da.Sa[-0x17f6]or da:Ta(da.Ea"v;2eq",da.Ea"lJ)",-0x17f6)]t=u[da.Sa[-0x18f3]or da:Ta(da.Ea"NA+FVRiH%nF-!SM#ZiPz`XB",da.Ea"MV=$cIk7sN4*",-0x18f3)]x,O=da.Sa[0x7793]or da:Wa(0x9c,0x7793),t[da.Sa[0x920]or da:Ta(da.Ea"vJTSEhzZok",da.Ea"qp@xM",0x920)]elseif x<=0b100 then x,O=da.Sa[-0x4f0c]or da:Xa(0x1fcc5abc,0x4010a6c0,0x1ec,-0x4f0c),0b10 t,v,u,O=c,z/O,P[da.Sa[-0x385f]or da:Ta(da.Ea"R`siga`U%<",da.Ea"?%0|J",-0x385f)],c.PointToObjectSpace else r=s[0b1000][0b10][s[0b1000][0b11]]x,V=da.Sa[-0x73d5]or da:Ua(0b10,0x7b,-0x73d5),r[da.Sa[-0x1803]or da:Ta(da.Ea"x<tw>gF)6E",da.Ea"Z@De(",-0x1803)]end elseif x<=0 then v=K x=q<n and(da.Sa[0x395a]or da:Va(0,0x68,0,0x395a))or(da.Sa[0x374a]or da:Ua(0b1101,1,0x374a))else v,O=a[da.Sa[-0x47a9]or da:Ta(da.Ea">6`1G`2",da.Ea"^NI",-0x47a9)],false x,v[da.Sa[0x482f]or da:Ta(da.Ea"p5!pO<}|+",da.Ea"QHt9",0x482f)]=0x27/x,O end elseif x<=0x2f then if x>=0x2b then if x<=0b101101 then if x<=0x2c then if x>0b101011 then y,C,fa=0b10010010,s[0b1000][0b10][s[0b1000][0b11]],0x98 G=C[da.Sa[0x1d87]or da:Ta(da.Ea"Po?V)*>SM)B-3X",da.Ea"uu7A}0s",0x1d87)]x=i>G and 0xea-x or x+0x8f else O,N,l=s[0b1000][0b10][s[0b1000][0b11]],0xc7,0xc1 v=O[da.Sa[-0x1610]or da:Ta(da.Ea"cVks%M*",da.Ea"3p4",-0x1610)]x=v and x+0b10000110 or 0x2c-x end else D,x,I,Q=v.X,da.Sa[-0x7872]or da:Ua(1,0x267,-0x7872),D[da.Sa[-0x5f2a]or da:Ta(da.Ea"?&|F",da.Ea"g8",-0x5f2a)],v.Y end elseif x>0x2e then h=s[0b11][0b10][s[0b11][0b11]]H,B=da.Sa[-0x2d4a]or da:Ta(da.Ea"y?+?_n`IpQ",da.Ea"m~{&E",-0x2d4a),h[da.Sa[0x665]or da:Ta(da.Ea"HNUP%7qq)y1O",da.Ea"I?va3",0x665)]x,B,h=x+0x13e,B.FindFirstChildOfClass,B else x,v,O=0x248-x,s[0b101][0b10][s[0b101][0b11]],a end elseif x<0x27 then if x>0x25 then r=s[0b1000][0b10][s[0b1000][0b11]]x,V=0x20f4/x,r[da.Sa[-0x1ef5]or da:Ta(da.Ea"Jco~KF^z(D00",da.Ea"8Sdh8",-0x1ef5)]else U=s[0b111][0b10][s[0b111][0b11]]c=U[da.Sa[0x90a]or da:Ta(da.Ea"#>mCw<I(",da.Ea"w~mD",0x90a)]x,d,U=da.Sa[-0xd24]or da:Wa(0x1b3,-0xd24),s[0b111][0b10][s[0b111][0b11]],c[da.Sa[-0x385f]or da:Ta(da.Ea"+*?Rl_+3<9",da.Ea"FgrAi",-0x385f)]d,z=da._[da.Sa[0x2ada]or da:Ta(da.Ea"p(?g0",da.Ea"L)8",0x2ada)],d[da.Sa[-0x13e0]or da:Ta(da.Ea"=k@{7+hfD)H_y>&",da.Ea"46CMOpRo",-0x13e0)]end elseif x<0b101000 then v,fa,y=not _a,0x4e,0x5d x=v and x+0b1000001 or 0/x elseif x>0b101000 then Q,x,D=0x90,da.Sa[0x12aa]or da:Xa(0x20b1c3e2,0x594a3d5a,0x314,0x12aa),0b110 else C,K,G,x,p,ba=ca[da.Sa[-0x6e62]or da:Ta(da.Ea"C#epo",da.Ea"%x?",-0x6e62)],P[da.Sa[-0x385f]or da:Ta(da.Ea"<v;R0!8z_a",da.Ea"RDn>n",-0x385f)],ca[da.Sa[0x2d0e]or da:Ta(da.Ea"iGiz|",da.Ea">B;",0x2d0e)],0x1ee-x,ca[da.Sa[-0x4b2a]or da:Ta(da.Ea"enVR",da.Ea"HU",-0x4b2a)],s[0b111][0b10][s[0b111][0b11]]_a,ba=ba,ba.WorldToViewportPoint end elseif x>0x40 then if x<0x43 then if x>0b1000001 then u,x,t,O=P[da.Sa[-0x385f]or da:Ta(da.Ea"qo9#vho+5W",da.Ea"3gXZ6",-0x385f)],da.Sa[0x5bef]or da:Wa(0x315,0x5bef),c,c.PointToObjectSpace else x=B and 0x3ae8/x or 0x18a1/x end elseif x>0x43 then fa,y=0b11100011,0b10110110 x=r and 0x3bc4/x or 0b100110001-x else O=s[0b1101][0b10][s[0b1101][0b11]]O,v=false,O[w]x,v[da.Sa[0x553b]or da:Ta(da.Ea"Z^V&M&yHL",da.Ea";;lI",0x553b)]=0x6e-x,O end elseif x<0x37 then if x<=0b110011 then fa,O=0xa9,s[0b1101][0b10][s[0b1101][0b11]]v=O[w]O=not v x=O and(da.Sa[0x34be]or da:Va(0x80,0x74,0b11111110,0x34be))or 0xd26/x else C=s[0b1101][0b10][s[0b1101][0b11]]C,G=false,C[w]x,G[da.Sa[0x553b]or da:Ta(da.Ea"Xo6K&iAq}",da.Ea"ChI-",0x553b)]=0b100101110-x,C end elseif x<0b111001 then y,fa,j=0b11111101,0xe6,s[0b10][0b10][s[0b10][0b11]]ca=j[w]j=not ca x=j and(da.Sa[0x5714]or da:Ua(0x72,1,0x5714))or x+0b111000 elseif x<=0b111001 then m=T+aa M[da.Sa[-0x5360]or da:Ta(da.Ea"N1Zbvc$+^lU;",da.Ea"LR$3`",-0x5360)]=m T,M=0.85,a[da.Sa[-0x276c]or da:Ta(da.Ea"zb;lO1F0=X2on",da.Ea"c4jU?-2",-0x276c)]m=r*T M[da.Sa[0x6be1]or da:Ta(da.Ea"1oIKc$KWyZ701`<",da.Ea"khH0Aflv",0x6be1)]=m M,m=a[da.Sa[-0x276c]or da:Ta(da.Ea"esNRYFKBW?|33",da.Ea"T9GRr8~",-0x276c)],true M[da.Sa[0x553b]or da:Ta(da.Ea"=V0*IYwy$",da.Ea"g9)(",0x553b)]=m x=q>=T and(da.Sa[-0x1640]or da:Wa(0b11111101,-0x1640))or(da.Sa[0x3010]or da:Ua(0x17b,1,0x3010))else x,aa,T=0x7380/x,1,aa*S end elseif x<0xde then if x<=0b10110111 then if x>=0b10101000 then if x<=0xae then if x<0b10101100 then if x>=0xa9 then if x>0b10101001 then x,O,u=0x1f1-x,C[da.Sa[-0x385f]or da:Ta(da.Ea"g74^$rs?#E",da.Ea"=9_@h",-0x385f)],da._[da.Sa[-0x63ae]or da:Ta(da.Ea"Z`N2%+(`-",da.Ea"JF__",-0x63ae)]t,u,I=u[da.Sa[-0x2c60]or da:Ta(da.Ea"bboC",da.Ea"8U",-0x2c60)],0,0.8 D=u else m=m(T)M=m*u Q,D,m=a[da.Sa[0x78c2]or da:Ta(da.Ea"hf_^=nodMP",da.Ea"HY+^n",0x78c2)],Q-M,da._[da.Sa[-0x4b97]or da:Ta(da.Ea"Gjp;Ld81b",da.Ea"(H3O",-0x4b97)]S,x,M=da._[da.Sa[-0x68a3]or da:Ta(da.Ea"V-b27",da.Ea"a1H",-0x68a3)],da.Sa[-0x9be]or da:Xa(0x6b6d714f,2483061837,0xc7,-0x9be),m[da.Sa[-0x2c60]or da:Ta(da.Ea"mYt6",da.Ea"_y",-0x2c60)]end else fa,O,v=0b11,false,a[da.Sa[0x78c2]or da:Ta(da.Ea"^ydt;>G}nN",da.Ea"^=gQl",0x78c2)]v[da.Sa[0x553b]or da:Ta(da.Ea"*J#1$W8UN",da.Ea"vH^h",0x553b)]=O v=C x=v and 0b101010010-x or(da.Sa[-0x4ca7]or da:Ua(0xd1,1,-0x4ca7))end elseif x>=0xad then if x>0xad then T=aa*S x,m,S=da.Sa[-0x1045]or da:Xa(2283410559,0x23e52288,0b11101010,-0x1045),I+T,da._[da.Sa[-0x68a3]or da:Ta(da.Ea"Y~yw6",da.Ea"f&l",-0x68a3)]aa,S=S[da.Sa[0x4b6a]or da:Ta(da.Ea"R9Hj",da.Ea"Hv",0x4b6a)],2.3 S=t+S else x,M=0x1ea-x,C end else x,X=da.Sa[0x1177]or da:Ua(0x2ef,1,0x1177),da.h(X(_))end elseif x>0xb3 then P,i,x,j=w,ca,0x217-x,s[0b1011][0b10][s[0b1011][0b11]]elseif x<=0b10110001 then if x>0b10101111 then v=a[da.Sa[-0x47a9]or da:Ta(da.Ea"5*!d20s",da.Ea"ba4",-0x47a9)]v[da.Sa[0x5154]or da:Ta(da.Ea"yK+g0ctf8",da.Ea"CKmb",0x5154)]=G v=a[da.Sa[-0x47a9]or da:Ta(da.Ea"%&N|>+y",da.Ea"!mj",-0x47a9)]v[da.Sa[0x343c]or da:Ta(da.Ea"=JTm?<MpX=(f",da.Ea"9>toV",0x343c)]=V v=a[da.Sa[-0x47a9]or da:Ta(da.Ea"x%RvBsQ",da.Ea"p4t",-0x47a9)]v[da.Sa[0x1395]or da:Ta(da.Ea"NyDE^g!N<fgiM0z",da.Ea"o9!U$wgv",0x1395)]=V v,t=a[da.Sa[-0x47a9]or da:Ta(da.Ea"m_wRIhy",da.Ea"EBg",-0x47a9)],s[0b1000][0b10][s[0b1000][0b11]]O=t[da.Sa[-0x197a]or da:Ta(da.Ea"t^0AallNhp",da.Ea"@B)(i",-0x197a)]x=O and 0xb4-x or(da.Sa[0x7793]or da:Ua(0b11,0x34,0x7793))else x=B and x+-0x53 or(da.Sa[-0x24c]or da:Xa(4160049486,0x80aa27e,0b1101,-0x24c))end else x,h=0x287-x,z.Y end elseif x>=0b10100000 then if x<=0xa2 then if x<=0b10100001 then if x<=0xa0 then i=ca[da.Sa[-0x6079]or da:Ta(da.Ea"w{(hc",da.Ea"8|4",-0x6079)]P=i[da.Sa[0x414a]or da:Ta(da.Ea"@{K*mf;#",da.Ea"Pwb)",0x414a)]j=not P x=fa<=y and(da.Sa[-0x759c]or da:Ua(0b11001110,1,-0x759c))or(da.Sa[0x470b]or da:Xa(2556361094,0x22a10288,0b100001000,0x470b))else a[da.Sa[0x5f30]or da:Ta(da.Ea"U+BvFt5QJ9(dwR1",da.Ea"JN=Kji8B",0x5f30)]=d r=C x=r and(da.Sa[-0x2e4c]or da:Ua(1,0x9b,-0x2e4c))or 0b101011010-x end else B=0b10 x,e=da.Sa[0x1e6a]or da:Va(0,0b110,0x56,0x1e6a),z/B end elseif x<=0b10100100 then m=da._[da.Sa[-0x68a3]or da:Ta(da.Ea"JWnM?",da.Ea"E>Q",-0x68a3)]S,x,T,M=m,0x2cc-x,p[da.Sa[0xc05]or da:Ta(da.Ea"``eh`%8>",da.Ea"`M$F",0xc05)],m[da.Sa[-0x67d5]or da:Ta(da.Ea"-D%%w&H",da.Ea"1-<",-0x67d5)]X,aa,S=1,S[da.Sa[-0x5aeb]or da:Ta(da.Ea"x4WV",da.Ea"+5",-0x5aeb)],p[da.Sa[0x6f94]or da:Ta(da.Ea"Neg}FVGC*7Yy",da.Ea"uLWuZ",0x6f94)]else O,b=s[0b1000][0b10][s[0b1000][0b11]],0xf5 v=O[da.Sa[0x70c2]or da:Ta(da.Ea"rS6mNg#",da.Ea"kM{",0x70c2)]x=v and(da.Sa[0x5ae9]or da:Ua(1,0x33,0x5ae9))or(da.Sa[0x4388]or da:Va(0x14,0b10001100,0b11000100,0x4388))end elseif x>=0x9b then if x<=0b10011100 then if x<=0x9b then r=C[da.Sa[-0x385f]or da:Ta(da.Ea"SyZ&^eNw3G",da.Ea"g2y`v",-0x385f)]x=fa<y and 0x7003/x or 0x93bc/x else x=O and 0x4fd4/x or 0x2f88/x end else S=S(X,_)aa[da.Sa[0x4f04]or da:Ta(da.Ea"4j(4~",da.Ea"ZAb",0x4f04)]=S X,aa=da._[da.Sa[-0x4b97]or da:Ta(da.Ea"@;@WcH8Pd",da.Ea"Kw6{",-0x4b97)],a[da.Sa[-0x3d1f]or da:Ta(da.Ea"t?9BC;Irqx8O8",da.Ea"w0zx$!2",-0x3d1f)]_,S,X=m.Y,X[da.Sa[-0x2c60]or da:Ta(da.Ea"`SRc",da.Ea"mj",-0x2c60)],m.X x=fa<=y and 0b11111100-x or x+0x183 end elseif x>0x94 then t=da._[da.Sa[-0x4b97]or da:Ta(da.Ea"csDy*Jt`a",da.Ea"SW+$",-0x4b97)]t,O=0.5,t[da.Sa[-0x2c60]or da:Ta(da.Ea"hK-*",da.Ea"=l",-0x2c60)]x,u=da.Sa[-0x2e91]or da:Ua(0x2c,0b10111,-0x2e91),t else fa=0b10010 x=r and 0b100111011-x or x+0b111111 end elseif x<0xce then if x<=0xc3 then if x>0b10111110 then if x>0xc0 then P=ca[da.Sa[-0x6079]or da:Ta(da.Ea"a=uTc",da.Ea"(I5",-0x6079)]x,j=0x6db0/x,not P else P=s[0b1000][0b10][s[0b1000][0b11]]j=P[da.Sa[0x482f]or da:Ta(da.Ea"CV+1Nf@=o",da.Ea"4(?+",0x482f)]x=j and(da.Sa[-0x3e4c]or da:Va(0,0x95,0b110110,-0x3e4c))or(da.Sa[-0x4d10]or da:Xa(3409620274,0x34c410e8,0x22,-0x4d10))end elseif x<=0xbb then if x<=0b10111001 then x=r and(da.Sa[0x2fd2]or da:Va(0b10010,0b1100100,0b110,0x2fd2))or x+-0b10110010 else b,G=0x7f,not j x=G and x+0b1010 or(da.Sa[-0x7e68]or da:Xa(3875359660,0x1000b478,0b1000,-0x7e68))end else x,j=da.Sa[0x3176]or da:Xa(2855390203,0x41c43081,0x3b,0x3176),false end elseif x>0b11001010 then m,N,l,b=s[0b1000][0b10][s[0b1000][0b11]],0x41,0xbf,0b10101100 M=m[da.Sa[0x6c51]or da:Ta(da.Ea"iT8t{l>ULUsQ",da.Ea"*6g3!",0x6c51)]x=M and 0x291-x or(da.Sa[0x6434]or da:Wa(0x146,0x6434))elseif x<=0xc6 then if x>0b11000101 then T=D/aa x,M,m=0x334-x,m-T,t.Y else G,x,C=s[0b101][0b10][s[0b101][0b11]],da.Sa[0x72b3]or da:Wa(0x26d,0x72b3),a end else x,O=da.Sa[-0x1075]or da:Xa(3970406745,0x582461,0x78,-0x1075),false end elseif x>=0xd3 then if x>0xd7 then if x<=0xd8 then fa,y=0xb3,0x6c x=i and(da.Sa[0x66db]or da:Wa(0x2c,0x66db))or(da.Sa[0x626e]or da:Ua(0x5f,1,0x626e))else O=s[0b1101][0b10][s[0b1101][0b11]]v=O[w]x=v and(da.Sa[0x3512]or da:Ua(1,0b1000011,0x3512))or 0x107-x end elseif x<=0xd4 then if x<=0b11010011 then r=1 x=fa<=r and(da.Sa[0x38ae]or da:Va(0,0b101,0x1f,0x38ae))or(da.Sa[0x3515]or da:Xa(0x32ed3327,0xc12844d,0xa7,0x3515))else M,m=a[da.Sa[0x6eec]or da:Ta(da.Ea"Cn`M",da.Ea"MF",0x6eec)],false M[da.Sa[0x553b]or da:Ta(da.Ea"fAX9_`GZU",da.Ea"@0%$",0x553b)]=m x,M=x+0x29,a[da.Sa[-0x276c]or da:Ta(da.Ea"dp*$N_-#JH!{`",da.Ea"jjgCs82",-0x276c)]M[da.Sa[0x553b]or da:Ta(da.Ea"O-n#>Kwo|",da.Ea"Ga?%",0x553b)]=m end else y,I,fa,x,D=0x12,0b110,0b1000100,0x15f0e/x,0x90 end elseif x>=0xd1 then if x>0b11010001 then i=P x=i and(da.Sa[0x4db8]or da:Va(0,0b1001,0x10,0x4db8))or(da.Sa[-0x2cb4]or da:Xa(0x797766d7,2147485840,0b1011000,-0x2cb4))else x=v and(da.Sa[0x2f52]or da:Xa(0x49084697,2152741125,0b10000110,0x2f52))or 0x148-x end elseif x<=0xce then x=j and(da.Sa[-0x621f]or da:Va(0,0x92,0xf9,-0x621f))or(da.Sa[-0x725f]or da:Wa(0xc0,-0x725f))else S,x,aa=t,da.Sa[-0x376e]or da:Wa(0x1a7,-0x376e),S[da.Sa[0x58f7]or da:Ta(da.Ea"6b=a",da.Ea"X8",0x58f7)]end elseif x<0b11110111 then if x<0b11101001 then if x>0xe3 then if x<=0b11100111 then if x<=0xe5 then if x>0b11100100 then S,X=m.Z,0 aa=S>X x=n>X and 0x327c3/x or(da.Sa[-0x381e]or da:Xa(0x5e1af33,0x6a121025,0b1100010,-0x381e))else x=O and x+-0b1010101 or(da.Sa[-0x49c3]or da:Ua(0b1010001,1,-0x49c3))end else x,ea,_=0x2cb-x,X[1],s[0b111][0b10][s[0b111][0b11]]_,ea,F=_.WorldToViewportPoint,ea[da.Sa[-0x385f]or da:Ta(da.Ea"ZMBioNwbaB",da.Ea"yW-kC",-0x385f)],_ end else H,B=s[0b11][0b10][s[0b11][0b11]],s[0b111][0b10][s[0b111][0b11]]x,w,h=da.Sa[0x2bf7]or da:Va(0b10000000,0x100,0x103,0x2bf7),da.Sa[-0x2d4a]or da:Ta(da.Ea"mT9mcuyeE}",da.Ea"LERkQ",-0x2d4a),H[da.Sa[0x665]or da:Ta(da.Ea"3Ikm&C<sV8I{",da.Ea"Up#9`",0x665)]H,h=h,h.FindFirstChildOfClass end elseif x<=0b11100000 then if x>0xdf then J,o=0,ea.Z x,f=x+0b110110110,o>J elseif x<=0b11011110 then v=s[0b1000][0b10][s[0b1000][0b11]]r=v[da.Sa[-0x197a]or da:Ta(da.Ea"+z3sK;sjl!",da.Ea"&pu&_",-0x197a)]x=r and x+-0x84 or 0xcbca/x else x,B=da.Sa[0x6cbf]or da:Xa(2547971980,0x202002d6,0x3ae,0x6cbf),s[0b1010][0b10][s[0b1010][0b11]]h,B=B,B.GetMouseLocation end elseif x>0b11100001 then x,P=da.Sa[-0x2d40]or da:Xa(2392700663,0x220988,0xd2,-0x2d40),ca[da.Sa[-0x6079]or da:Ta(da.Ea"C7~F)",da.Ea"&UX",-0x6079)]else v=w[da.Sa[-0x76da]or da:Ta(da.Ea">mA+|",da.Ea"c)t",-0x76da)]r=v[da.Sa[-0x2f0f]or da:Ta(da.Ea"^=m-{;$ch%(*",da.Ea"X&?@v",-0x2f0f)]V=r[da.Sa[0x4601]or da:Ta(da.Ea")$#iA<N",da.Ea"o|X",0x4601)]x=fa>y and(da.Sa[-0x242d]or da:Xa(2791509163,0x840ed,0b1001101,-0x242d))or 0b110111000-x end elseif x>0b11110000 then if x<0b11110101 then if x>0xf2 then r=w[da.Sa[-0x76da]or da:Ta(da.Ea"N<@E5",da.Ea"Asz",-0x76da)]x=fa>y and(da.Sa[-0x2c1d]or da:Ua(0x44,1,-0x2c1d))or(da.Sa[-0x51ac]or da:Va(0,0,0b101111,-0x51ac))else x,M,m=0x39a-x,a[da.Sa[-0x7345]or da:Ta(da.Ea"@yUiF&C-WI",da.Ea"TIsui",-0x7345)],true M[da.Sa[0x553b]or da:Ta(da.Ea"0Cp%peK#`",da.Ea"TOU>",0x553b)]=m end elseif x<=0b11110101 then b=0b1110000 x=M and 0b110011001-x or(da.Sa[-0x6ac9]or da:Xa(0x3a2435d5,3292728235,0xc9,-0x6ac9))else n,v,y,q=0x4c,s[0b1000][0b10][s[0b1000][0b11]],0xf1,0x3c r=v[da.Sa[-0x8ce]or da:Ta(da.Ea"V~;%N_Blj@3G(wY",da.Ea"SC^Ad<|h",-0x8ce)]x=r and 0x8874/x or x+-0x62 end elseif x<=0b11101101 then if x<0xeb then if x>0b11101001 then aa=aa(S)x,S=da.Sa[0x3912]or da:Wa(0x1bd,0x3912),0b1011 T=aa*S T=D-T else x,r=0b101100110-x,not K end elseif x>0b11101011 then x=R and 0b100010011-x or(da.Sa[0x242a]or da:Xa(4242532787,0x3001494,0b1011110,0x242a))else x=r and(da.Sa[0x23c1]or da:Xa(0x577fc668,0x20003872,0b10001001,0x23c1))or 0b101101000-x end elseif x<=0xee then h=s[0b111][0b10][s[0b111][0b11]]H,B=s[0b1100][0b10][s[0b1100][0b11]],h[da.Sa[0x5707]or da:Ta(da.Ea"+gtge2x-et_O2gm>;",da.Ea"2ztbnI+y",0x5707)]h,w=H[da.Sa[0x665]or da:Ta(da.Ea"=|oK*%THJc*Z",da.Ea"Z7eLR",0x665)],da.Sa[-0x2d4a]or da:Ta(da.Ea"vzTXTm4ahz",da.Ea"2ny}{",-0x2d4a)h,x,H=h.FindFirstChildOfClass,0x43c-x,h else h=s[0b1100][0b10][s[0b1100][0b11]]H,x,B=da.Sa[-0x2d4a]or da:Ta(da.Ea"JDPr@9e{eK",da.Ea"!V~Xv",-0x2d4a),x+0b110110,h[da.Sa[0x665]or da:Ta(da.Ea"Ly|-8VVPF>as",da.Ea"oFe)F",0x665)]B,h=B.FindFirstChildOfClass,B end elseif x>0x125 then if x<=0b100101110 then if x>=0b100101011 then if x>0b100101100 then aa=aa(S,X)T[da.Sa[-0x385f]or da:Ta(da.Ea"!hExL=6bJi",da.Ea"9>5cl",-0x385f)]=aa x,S,T=da.Sa[-0x2b09]or da:Ua(0x2e7,1,-0x2b09),da._[da.Sa[-0x4d41]or da:Ta(da.Ea"2Fiab*B}",da.Ea"6QxA",-0x4d41)],a[da.Sa[0x1c8f]or da:Ta(da.Ea"$<mgj9m(;Yqy+",da.Ea"X~_4tp#",0x1c8f)]elseif x>0b100101011 then ea,F,X="]",T[da.Ya[-0x7072]or da:_b(da.Ea"1%@Vq",da.Ea"OXm",-0x7072)],da.Sa[0x6642]or da:Ta(da.Ea")`t",da.Ea"+y",0x6642)_=F..ea S=X.._ aa=m..S x=N>l and(da.Sa[0x1ac8]or da:Xa(3360031380,0x22a9b04d,0x7c,0x1ac8))or(da.Sa[0x3da0]or da:Wa(0x214,0x3da0))else x=m<T and 0x411-x or(da.Sa[-0xbe5]or da:Wa(0xf7,-0xbe5))end elseif x<=0x126 then B=B(h,H)x=fa>y and x+-0b100010111 or 0x40f56/x else X,_=Q.X,0b101 ea,S,_=1,X-_,Q.Y F=I-ea x,X=x+0b101,_+F X=X-m end elseif x<=0b100110101 then if x<0x133 then x=m<T and 0x36e3a/x or(da.Sa[-0b110011100]or da:Va(0b10,0x19a,0x82,-0x19c))elseif x>0b100110011 then M=M(m,T)_,m,aa=C[da.Sa[0x90a]or da:Ta(da.Ea"QZqep7%B",da.Ea"PjwL",0x90a)],s[0b111][0b10][s[0b111][0b11]],C[da.Sa[-0x385f]or da:Ta(da.Ea"#`?KP;{2sg",da.Ea"A<C7O",-0x385f)]X,_=_[da.Sa[0x1d54]or da:Ta(da.Ea"24wBnRxfDw+;R",da.Ea"0JDM%N&",0x1d54)],0b1000 S=X*_ x,T,aa,m=da.Sa[-0x320b]or da:Wa(0x2c4,-0x320b),m,aa+S,m.WorldToViewportPoint else x,O=da.Sa[-0x49c3]or da:Wa(0x51,-0x49c3),O(t,u)end else x=M and(da.Sa[0x475c]or da:Xa(2890672300,0x12a14259,0x284,0x475c))or 0x2fc05/x end elseif x<0xfe then if x>=0xfb then if x<=0xfc then if x>0b11111011 then T=T(aa,S)x=T and(da.cb[-0x23d1]or da:db(0xaf7c,-0x23d1))or 0x25290/x else x,j,P=da.Sa[-0x359e]or da:Wa(0x23d,-0x359e),s[0b100][0b10][s[0b100][0b11]],w end else m=s[0b1000][0b10][s[0b1000][0b11]]M=m[da.Sa[0xc05]or da:Ta(da.Ea"+QWDL(tZ",da.Ea"7N(K",0xc05)]x=M and(da.Sa[0x47cf]or da:Ua(0b1001,1,0x47cf))or(da.Sa[-0x1502]or da:Ua(0b11110101,1,-0x1502))end elseif x>0b11110111 then w,a=B(h,H)H=w x=H==nil and(da.Sa[0x6153]or da:Va(0,0x80,0b10000010,0x6153))or(da.Sa[0x5746]or da:Ua(1,0x37,0x5746))else X=a[da.Sa[-0x1c02]or da:Ta(da.Ea"SDRIrNB",da.Ea"@;d",-0x1c02)]X,S=M[m],X[m]_=X x=_ and(da.Sa[0x2400]or da:Ua(1,0x2b0,0x2400))or 0x3b6-x end elseif x<=0x11b then if x<0b100010111 then if x>0xfe then B,h,H=B(h)B,h,H=da.g(B,h,H)w,a=B(h,H)H=w x=H==nil and x+-0x7d or x+-0xc8 else x,t=da.Sa[-0b10101010]or da:Ua(0x272,1,-0b10101010),da._[da.Sa[0x59fb]or da:Ta(da.Ea";$J9Q%3nB3",da.Ea"E?Y6H",0x59fb)]t,O,u=da.Sa[-0x1f57]or da:Ta(da.Ea"`9Izu+5",da.Ea"O}_",-0x1f57),t[da.Sa[-0x2c60]or da:Ta(da.Ea"ytkz",da.Ea"(f",-0x2c60)],s[0b110][0b10][s[0b110][0b11]]end elseif x>0b100010111 then T=s[0b1000][0b10][s[0b1000][0b11]]m=T[da.Ya[0x3ccd]or da:_b(da.Ea"VPo<`I@v*g{8}B=",da.Ea"G7FtFey{",0x3ccd)]x=m and 0x2ed-x or x+0x298 else M,m,T=M(m)M,m,T=da.g(M,m,T)aa,S=M(m,T)T=aa x=T==nil and(da.Sa[-0x6935]or da:Xa(0x27d2aec2,2550727643,0b1100110,-0x6935))or(da.Sa[-0x7c1a]or da:Xa(4256208388,0x24d09f0,0b101000001,-0x7c1a))end elseif x<=0x11c then aa=s[0b1000][0b10][s[0b1000][0b11]]T=aa[da.Sa[0x4608]or da:Ta(da.Ea"VLt?pd_X7$hFS",da.Ea"Kk8*#DF",0x4608)]x=fa<=y and(da.Sa[0x5fbf]or da:Va(0,0x249,0x23d,0x5fbf))or(da.Sa[0x4388]or da:Wa(0xdc,0x4388))else m=s[0b1000][0b10][s[0b1000][0b11]]M=m[da.Ya[0x3ccd]or da:_b(da.Ea"wLY2{(9D%0lmYj^",da.Ea"=2rD@l%)",0x3ccd)]x=q>n and 0b111100101-x or(da.Ya[0x2bdb]or da:ab(3038966722,3038966330,0x2bdb))end until false end end,bit32.bxor,function(e,f)return function(c)local _,a a=e.Sa[0x242a]or e:Va(0,0x12,0b11001110,0x242a)while true do if a<0b11011110 then _()return else a,_=e.Sa[-0x5bf1]or e:Ua(0b11101,1,-0x5bf1),f[1][0b10][f[1][0b11]]_[e.Sa[-0x8ce]or e:Ta(e.Ea";T;T=cId_tIe~NI",e.Ea"h8N&}bfo",-0x8ce)]=c _=f[0b10][0b10][f[0b10][0b11]]end end end end,function(g)return function(c,k)local a,h,l,b,e,m,n,f,d n=g.Sa[-0x76f4]or g:Va(0b100100,0x34,0x7a,-0x76f4)while true do if n>0x7f then if n<=0xa7 then if n<=0x86 then return b else n=g.Sa[-0x1cc8]or g:Va(0b1000,0b1001,0x62,-0x1cc8)end else h,m=d(e,f)f=h n=f==nil and(g.Sa[0x2c26]or g:Xa(2748687862,0x5028400d,0b10000110,0x2c26))or n+-0x3d end elseif n<0x77 then if n>0x2b then d,e,f=d(e)d,e,f=g.g(d,e,f)h,m=d(e,f)f=h n=f==nil and(g.Sa[0x2c26]or g:Ua(0b10000110,1,0x2c26))or 0x3515/n else h={}e=h n=a>l and n+0b1111100 or 0x739/n end elseif n<0x7e then b=b(d)d=false b[g.Sa[0x553b]or g:Ta(g.Ea"DGn1B1q>P",g.Ea"U}t{",0x553b)]=d e,d=k,g._[g.Sa[-0x19b0]or g:Ta(g.Ea"D=acUC;",g.Ea"O<M",-0x19b0)]n=e and 0b100011110-n or 0b10100010-n elseif n>0b1111110 then n,b[h]=0x5d44/n,m else a,d,l=0b11010,g._[g.Sa[0x6667]or g:Ta(g.Ea"XGWD&U7AD",g.Ea"^fV&",0x6667)],0b111 n,d,b=g.Sa[0x70dd]or g:Xa(3042111065,0x42000197,0x77,0x70dd),c,d[g.Sa[-0x2c60]or g:Ta(g.Ea"f{B{",g.Ea">;",-0x2c60)]end end end end,bit32.bnot,function(e,f)return function(c)local _,a a=e.Ya[0x3c6]or e:hb(0x80,2508558642,2508558589,0x3c6)repeat if a>0xb5 then _()return else a,_=e.Ya[-0x60d0]or e:hb(0x90,3104546320,3104546256,-0x60d0),f[1][0b10][f[1][0b11]]_[e.kb[0x7da6]or e:lb(e.Ea"Hl*C+pIa@Y)aR2&",e.Ea"V%EKY`Y8",0x7da6)]=c _=f[0b10][0b10][f[0b10][0b11]]end until false end end,function(g,p)return function(c,k)local f,l,i,a,q,r,j,h,o,d,b,m,e r=0b10000110 while true do if r<=0b10000110 then if r<=0b1000011 then if r<=0b101001 then if r>=0b10101 then if r>0x15 then h,o,m,r,l,a=p[0b11][0b10][p[0b11][0b11]],p[1][0b10][p[1][0b11]],p[0b10][0b10][p[0b10][0b11]],r+0b10011101,1,c l=d+l else return b end elseif r>0b101 then r=f~=f and 0xbd/r or 0b101001 else r=d>e and 0x15 or 0b11110000 end elseif r<=0x34 then r=d<e and 0x444/r or 0b111101-r else r,h=0x3aa0/r,h(g.i(m))b=b..h end elseif r<=0x6f then if r<=0x66 then if r>0b1100000 then r=d<e and 0x7b-r or 0b101001 else r=r+0b1111 end else r,m=r+-0x2c,g.h(m(o,g.i(a)))end else b,m,d,h="",1,0,#c f,e=m,h-m r=e~=e and 0b10101 or 0b10100100 end elseif r>=0xc6 then if r<0xeb then if r>0b11000110 then d=d+f r=f>0 and 0b101 or r+0b10000 else o=o(a,l)a,j,r,l,i=p[1][0b10][p[1][0b11]],#k,0x88e6/r,k,#k q=d%i j=j-q end elseif r>0xeb then r=f<=0 and 0x30c0/r or 0x870/r else r=f<=0 and 0x5da2/r or 0x29 end elseif r<0xab then if r>0b10011000 then r=f>0 and 0b10011000 or r+0b111 else r=d>e and r+-0x83 or 0x143-r end elseif r<=0xab then r=f~=f and 0x4422/r or 0xeb else r,a=0b100010001-r,g.h(a(l,j))end end end end,function(a,b,c,d)a.cb[d]=a.a(a.a(0xffff,b),a.d(a.a(0xffff,b)))*a.a(a.d(a.a(0xffff,b)),a.a(0xffff,b))+a.a(a.a(b,0xffff),a.a(0xffff,b))*a.b(a.a(0xffff,b),a.a(b,0xffff))-a.a(0xffff,b)*a.a(b,0xffff)+(c+(a.a(a.a(c,4294967295),b)+(a.b(b,a.d(4294967295))+-a.b(c,a.c(b,c)))+-a.d(a.b(a.d(b),a.d(c)))))return a.cb[d]end,function(g)return function(c,_)local f,d,b,a,e a=g.kb[0x117b]or g:mb(0b10100111,0x117b)repeat if a<0b10001100 then if a<=0x63 then if a>0x21 then a=b and 0b11101010-a or(g.cb[0x4b91]or g:eb(2702394620,0xcca96c,0x4b91))elseif a>0b100 then a,b=0b10000100-a,c.B else a=b and(g.cb[-0x7722]or g:ib(0x2181,1,0,-0x7722))or(g.kb[-0x762c]or g:mb(0x63,-0x762c))end elseif a>0b1101100 then a,d=g.Ya[-0xf69]or g:hb(0xe4,0x2ab8c5be,0x2ab8c56a,-0xf69),g._[g.cb[0xd75]or g:fb(g.Ea"9*QM0mwE",g.Ea"UFAs",0xd75)]e,f,d,b=c.G,c.B,c.R,d[g.cb[-0x2db3]or g:fb(g.Ea"+L<HKxeNX",g.Ea"yz5K",-0x2db3)]else return _ end elseif a<0b10100111 then if a<0b10001111 then d=d(e)e=g.cb[-0x546b]or g:fb(g.Ea"$*bR{*Z",g.Ea"y~+",-0x546b)b=d==e a=b and 0x71c0/a or 0b100011011-a elseif a<=0x8f then a=b and(g.cb[0x3d1d]or g:eb(4249391583,0x144ebd,0x3d1d))or(g.Sa[0x6eac]or g:Va(0,0,0b100,0x6eac))else a,b=g.Sa[0x6eac]or g:Va(0,0,0b100,0x6eac),c.G end elseif a>0xd0 then b=g.h(b(d,e,f))return g.i(b)elseif a<=0xa7 then d,a,e=g._[g.Ya[-0x1d32]or g:_b(g.Ea"5VI7o",g.Ea"WXb",-0x1d32)],g.cb[0x5aff]or g:ib(0x2125,0b1101111,0x19,0x5aff),c else a,b=g.Ya[-0x853]or g:hb(0b10000010,2855953187,2855953174,-0x853),c.R end until false end end,function(e,f)return function(c)local _,a a=e.cb[0x430a]or e:db(0xad21,0x430a)repeat if a>=0xe7 then a,_=e.cb[0x720b]or e:eb(0x2cefbafb,0x11004de,0x720b),f[1][0b10][f[1][0b11]]_[e.cb[0x3b22]or e:fb(e.Ea"PA@HZa3eiX",e.Ea"7)D+@",0x3b22)]=c _=f[0b10][0b10][f[0b10][0b11]]else _()return end until false end end,function(a,b,c,d)a.kb[d]=a.Aa(b,c)return a.kb[d]end,function(g,p)return function()local q,o,e,m,b,i,k,f,h,l,n,a,c,d n=g.Sa[0x242a]or g:Ua(0xde,1,0x242a)while true do if n<0x81 then if n<=0b1001110 then if n<=0b100010 then if n<=0b10011 then if n<=0x12 then if n>0b10 then m=m(o)o=g.Sa[-0x29a0]or g:Ta(g.Ea"XR$_oYpYg$",g.Ea"5HsH*",-0x29a0)n=m==o and 0b1110000-n or n+1 else m=m(o)n,a,o=0b110110100/n,p[0b10][0b10][p[0b10][0b11]],g._[g.Sa[0x17b1]or g:Ta(g.Ea"MP)&G",g.Ea"95D",0x17b1)]a=a[f]end else i,q,m,n,o=0x9b,0b1111011,g._[g.Sa[0x17b1]or g:Ta(g.Ea"td*#V",g.Ea"?AQ",0x17b1)],n+-0x11,h end elseif n>0x1c then m=p[0b10][0b10][p[0b10][0b11]]m[f]=h n=q>=i and(g.Sa[-0x7436]or g:Ua(1,0x5e,-0x7436))or(g.Sa[-0x18ce]or g:Wa(0x98,-0x18ce))else a=g._[g.Sa[-0x17f6]or g:Ta(g.Ea"A2u&F",g.Ea"SXu",-0x17f6)]o=a[g.Sa[-0x39d1]or g:Ta(g.Ea"w3zg~lIfZ",g.Ea"js5=",-0x39d1)]m=o[h]n=q<i and 0b11111110-n or(g.Sa[-0x4d10]or g:Va(0,0,0b100010,-0x4d10))end elseif n<0b111011 then if n>0b101010 then c,n,k=g._[g.Sa[0x18bf]or g:Ta(g.Ea"B`!1}IR",g.Ea"O;r",0x18bf)],0x10b-n,g:ua{p[0b11]}else n,o=g.Sa[-0x5dec]or g:Va(0b110,0b10,0b1001010,-0x5dec),g.Sa[-0x1ea6]or g:Ta(g.Ea"Me_J)8F%*dWeN",g.Ea"Z3~@(76",-0x1ea6)m=f~=o end elseif n>0b111011 then n=m and 0x2184/n or n+0x4a else n,k=g.Sa[0x2b8c]or g:Wa(0xb0,0x2b8c),k(b)end elseif n>0x61 then if n<0x73 then o,m=p[0b10][0b10][p[0b10][0b11]],g._[g.Sa[0x2745]or g:Ta(g.Ea"DUOXen41",g.Ea"{r6n",0x2745)]n,o=g.Sa[-0x7c0]or g:Xa(0x7a9f5ef3,2216722496,0x88,-0x7c0),o[f]elseif n>0b1110011 then k,n,b=g._[g.Sa[0x5ef0]or g:Ta(g.Ea"oVF*NsU!",g.Ea"LB;g",0x5ef0)],0xb4-n,g.Sa[-0x5595]or g:Ta(g.Ea"0)DN^s`(XUhG1N4gXG|dJa~s_",g.Ea"2Ivb`rqi<A3^f",-0x5595)else n,d=0x42ef/n,d(e)e=g.Sa[0x5231]or g:Ta(g.Ea";iC7i@B",g.Ea"!<7",0x5231)b=d~=e end elseif n>0b1011010 then if n<=0b1011110 then o,n,a=g._[g.Sa[0x17b1]or g:Ta(g.Ea"${NlF",g.Ea"W4-",0x17b1)],0x479a/n,h else b,d,e=b(d)b,d,e=g.g(b,d,e)f,h=b(d,e)e=f n=e==nil and(g.Sa[-0xa7a]or g:Xa(2440961021,0x4481c464,0xd4,-0xa7a))or 0x30e1/n end elseif n>0x58 then b,n,d=g._[g.Sa[-0x19b0]or g:Ta(g.Ea"$Isr}!~",g.Ea"uD1",-0x19b0)],0xbb-n,k elseif n<=0b1010011 then k=g._[g.Sa[0x5ef0]or g:Ta(g.Ea"C1D{Yej)",g.Ea"M-of",0x5ef0)]n=q<=i and n+0b101 or n+0x83 else n=k and(g.Sa[-0x1075]or g:Va(0x60,0x40,0b111001,-0x1075))or(g.Sa[0x2b8c]or g:Xa(2584785258,0x64620aa1,0b10010000,0x2b8c))end elseif n<0b11001000 then if n<=0x98 then if n<0b10001010 then if n<=0x81 then i,a,q=0b10001110,p[0b10][0b10][p[0b10][0b11]],0b1011 a,o=nil,a[f]m=o~=a n=m and(g.Sa[-0x354f]or g:Xa(0x45c1dd31,2316313100,0b101010,-0x354f))or 0x274e/n else return end elseif n>=0x95 then if n>0x95 then f,h=b(d,e)e=f n=e==nil and 0x18c-n or(g.Sa[-0x4707]or g:Ua(0b10000001,1,-0x4707))else n=b and(g.Sa[0x6153]or g:Wa(0b10000010,0x6153))or n+-0x3b end else o,n,m=p[0b10][0b10][p[0b10][0b11]],0x9b4/n,g._[g.Sa[0x2745]or g:Ta(g.Ea"X_QoWf<g",g.Ea"B<&p",0x2745)]o=o[f]end elseif n<=0xb0 then if n<=0b10100011 then if n>0b10011001 then n,l,m=g.Sa[-0x18ce]or g:Ua(0b10011000,1,-0x18ce),g._[g.Sa[-0x17f6]or g:Ta(g.Ea"KR^#d",g.Ea"E_w",-0x17f6)],p[0b10][0b10][p[0b10][0b11]]a=l[g.Sa[-0x39d1]or g:Ta(g.Ea"AX&mFQ{N5",g.Ea"yF6<",-0x39d1)]o=a[h]m[f]=o else m,n,o,a=p[0b10][0b10][p[0b10][0b11]],g.Sa[-0x472c]or g:Xa(2722254300,0x11b5808b,0b1011101,-0x472c),p[1][0b10][p[1][0b11]],h l=m l=l[f]end else c=not k n=c and(g.Sa[0x88b]or g:Wa(0xe8,0x88b))or 0b11101000-n end else o=o(a)a=g.Sa[-0x7307]or g:Ta(g.Ea"_0&7>&Mp",g.Ea"NuY)",-0x7307)m=o==a n=m and(g.Sa[0x1b1e]or g:Ua(0b11100,1,0x1b1e))or 0b110100101-n end elseif n>0b11011101 then if n>0b11101000 then return elseif n>0xe2 then return elseif n>0b11011110 then n=m and n+-0x3f or 0b101111010-n else k,i,q=g._[g.Sa[0x332c]or g:Ta(g.Ea"ZlQkodaZN$",g.Ea"oFBv-",0x332c)],0xe4,0x77 n=k and(g.Sa[-0x5432]or g:Xa(0xca973d6,4048945243,0x51,-0x5432))or(g.Sa[-0x22dc]or g:Ua(0x2c,0b10,-0x22dc))end elseif n<0xd6 then if n>0b11001000 then c,k=c(k)b=not c n=b and(g.Sa[-0x6197]or g:Va(0b10100,0b10010000,0x95,-0x6197))or n+0b11 else m=m(o)o=g.Sa[-0x4d41]or g:Ta(g.Ea"J&U#xmgx",g.Ea"+T?x",-0x4d41)n=m==o and n+-0x2f or 0x6bd0/n end elseif n>0b11011010 then o=o(a,l)n,m[f]=n+-0x45,o elseif n>0b11010110 then o=o(a)n=m==o and(g.Sa[-0x4d10]or g:Xa(0x6bb0347a,0x4b0287,0x22,-0x4d10))or(g.Sa[-0x18ce]or g:Ua(0x98,1,-0x18ce))else n,d,e=g.Sa[0x343e]or g:Wa(0x73,0x343e),g._[g.Sa[0x17b1]or g:Ta(g.Ea"Pl-#F",g.Ea"@H+",0x17b1)],k end end end end,function(a,b,c,d)a.Ya[d]=a.Aa(b,c)return a.Ya[d]end,function(g)return function(c)local b,_,j,f,e,d j=g.Sa[-0x4e4e]or g:Wa(0x34,-0x4e4e)repeat if j<0b1101011 then if j>0x16 then j,e,b=g.Sa[0x6b78]or g:Xa(0xa3771de,3767012395,0b10000110,0x6b78),g._[g.Sa[-0x68a3]or g:Ta(g.Ea"=-Tnq",g.Ea"yM+",-0x68a3)],{}d,f,e=e[g.Sa[0x1055]or g:Ta(g.Ea"LBmGER{",g.Ea"tTO",0x1055)],0b11111111,c.R e=e*f else j,e=0x932/j,e*f end elseif j<=0x8e then if j>0x6b then d=d(e)b.R=d e=g._[g.Sa[-0x68a3]or g:Ta(g.Ea"Ub{!K",g.Ea"+A{",-0x68a3)]e,j,f,d=c.G,0b10100100-j,0b11111111,e[g.Sa[0x1055]or g:Ta(g.Ea"=o{}E{r",g.Ea"bea",0x1055)]else d=d(e)j,b.G=j+0b1001010,d e=g._[g.Sa[-0x68a3]or g:Ta(g.Ea"kB63y",g.Ea"=Hd",-0x68a3)]e,f,d=c.B,0xff,e[g.Sa[0x1055]or g:Ta(g.Ea"O>9bSTL",g.Ea"13v",0x1055)]e=e*f end else d=d(e)b.B=d _=b return _ end until false end end,function(g)return function(c)local _,d,b,a a=g.Sa[0x6839]or g:Wa(0b10101100,0x6839)while true do if a>=0x5f then if a>=0b11100001 then if a<0b11101100 then a,b=0xcf6c/a,g._[g.Sa[0x4431]or g:Ta(g.Ea"DI+u",g.Ea"S^",0x4431)]_=b[g.Sa[-0x6404]or g:Ta(g.Ea"BH?p8xg$?G`f4q+9bPd",g.Ea"EPUKg8k1E",-0x6404)]elseif a>0b11101100 then _=g._[g.Sa[0x4431]or g:Ta(g.Ea"pOu0",g.Ea">;",0x4431)]a=_ and(g.Sa[-0x7f0e]or g:Va(0x20,0,0xc1,-0x7f0e))or(g.Sa[-0x1661]or g:Wa(0xec,-0x1661))else a=_ and 0b101001011-a or(g.Sa[-0x6411]or g:Xa(0x18fb752b,2147747847,0b111011,-0x6411))end elseif a>=0b10101100 then if a<=0b10101100 then _=g._[g.Sa[-0x5765]or g:Ta(g.Ea"^P-ufR%P&|f}u!g",g.Ea"3_8H=$AA",-0x5765)]a=_ and(g.Sa[0x249c]or g:Ua(0b1001100,1,0x249c))or(g.Sa[-0x7436]or g:Va(0b10000,0x52,0x1c,-0x7436))else _=g.h(_(b,d))return g.i(_)end else _,a,d=g._[g.Sa[0x18bf]or g:Ta(g.Ea"^j_sr=l",g.Ea"J%j",0x18bf)],g.Sa[-0x7bd]or g:Xa(0x150cb1db,3935390752,0x10,-0x7bd),g._[g.Sa[0x4431]or g:Ta(g.Ea"#n0F",g.Ea"wg",0x4431)]d,b=c,d[g.Sa[-0x6404]or g:Ta(g.Ea"L~pT_UNYiebf|(<4D(k",g.Ea"fo(hB*c~$",-0x6404)]end elseif a>=0b1001001 then if a>0x4c then _=g._[g.Sa[-0x6960]or g:Ta(g.Ea"LxAu{9Y>A)N(NH",g.Ea"bSsnZHv",-0x6960)]a=_ and 0b10100111-a or(g.Sa[0x42f7]or g:Xa(2345079021,0x24184e53,0b10110010,0x42f7))elseif a<=0b1001001 then _,d,a,b=g._[g.Sa[0x18bf]or g:Ta(g.Ea"#iP`$*#",g.Ea"z_k",0x18bf)],c,g.Sa[-0x3f51]or g:Ua(0b110,0b100,-0x3f51),g._[g.Sa[-0x6960]or g:Ta(g.Ea"We@xh_F)3>0_}A",g.Ea"pJSh35d",-0x6960)]else _,b,a,d=g._[g.Sa[0x18bf]or g:Ta(g.Ea"*-ywo#Q",g.Ea"EU5",0x18bf)],g._[g.Sa[-0x5765]or g:Ta(g.Ea"7m2#A{`C}&p{(He",g.Ea"oRZDX>|_",-0x5765)],g.Sa[0x5f6f]or g:Wa(0xc5,0x5f6f),c end elseif a<=0b11000 then if a<=0b10000 then _=g.h(_(b,d))return g.i(_)else _=g.h(_(b,d))return g.i(_)end else _=false return _ end end end end,function(e,f)return function(c)local a,_ a=e.Sa[-0x3f51]or e:Wa(0x18,-0x3f51)repeat if a>0b11000 then _()return else _=f[1][0b10][f[1][0b11]]a,_[e.Sa[-0x2b9a]or e:Ta(e.Ea"KaNz~90`p@{R{",e.Ea"X_GABeE",-0x2b9a)]=e.Sa[0x1e6a]or e:Ua(0x56,1,0x1e6a),c _=f[0b10][0b10][f[0b10][0b11]]end until false end end,function(g,f)return function()local a,b,_,c a=g.cb[0x5b96]or g:eb(0x44575dfe,0x38082ea,0x5b96)repeat if a>0xea then c(_)_=f[1][0b10][f[1][0b11]]c,b,_=_[g.cb[-0x4843]or g:fb(g.Ea"e%Ibv-qQ",g.Ea"Fu1A",-0x4843)],g.cb[0x75a6]or g:fb(g.Ea"QSn#|J>F_A",g.Ea"5T7h%",0x75a6),{}_[g.Sa[0x3b4c]or g:Ta(g.Ea"3X>|9I{",g.Ea"`d$",0x3b4c)]=b b=g.cb[-0x2c80]or g:fb(g.Ea"{M7**9%ehS1VCl0o7mU^99&6Vn@2=`vWk-",g.Ea"y}NaFGbereBrq4m?*",-0x2c80)_[g.cb[0x6959]or g:fb(g.Ea"Av6so",g.Ea"bx{",0x6959)]=b a,b=g.Sa[0x6073]or g:Xa(0x65a5a1f9,0x10185c0f,0b10111001,0x6073),g.cb[-0x4bc6]or g:fb(g.Ea"@-6|wJ`vI",g.Ea"p<7}",-0x4bc6)elseif a>=0xb9 then if a<=0b10111001 then a,_[g.Sa[0x6b46]or g:Ta(g.Ea"BgzNX",g.Ea"vv&",0x6b46)]=g.Sa[-0x4b16]or g:Xa(3690568306,0x20040502,0xa0,-0x4b16),b b=0b11 _[g.Ya[-0x1a83]or g:_b(g.Ea"Qc#>fVoZTB",g.Ea"7A5Xp",-0x1a83)]=b else _=f[1][0b10][f[1][0b11]]a,_,c=g.cb[0x684a]or g:ib(0x21e1,0x2c,0b1111111,0x684a),false,_[g.Sa[-0x15ca]or g:Ta(g.Ea"PwZ<6<=RW^egeq(K>",g.Ea"zlm!Kf(i",-0x15ca)]end else c(_)return end until false end end,function(e,f)return function(c)local _,a a=e.kb[0x6aaa]or e:pb(0b110,0b10000,0b10,0x6aaa)repeat if a>0b101100 then _()return else _=f[1][0b10][f[1][0b11]]_[e.cb[-0x20c3]or e:fb(e.Ea"R%Cv1b$0",e.Ea"9swT",-0x20c3)]=c a,_=e.Ya[-0x33c3]or e:jb(0x65,1,-0x33c3),f[0b10][0b10][f[0b10][0b11]]end until false end end,function(a,...)a.Aa,a.Ea,a.Ca=a:Aa(),a:Ea(),a:Ca()return a:k()(...)end,function(a,b,c,d)a.Sa[d]=a.a(b,a.d(c))*a.a(a.a(c,a.d(b)),a.d(b))+(a.a(a.a(c,b),a.d(a.d(4294967295)))*a.b(c,b)+(a.d(a.d(c))+(-(a.b(c,b)*a.a(b,c))+(a.a(a.a(b,c),a.a(a.b(c,c),a.b(b,b)))*a.b(b,c)+-c))))return a.Sa[d]end,function(a,b,c,d,e)a.kb[e]=a.a(a.d(a.a(a.d(c),a.b(b,d))),a.a(c,a.a(d,b)))*a.b(d,b)+(a.a(d,a.d(b))*a.a(b,a.d(d))+(-(a.b(b,d)*a.a(d,b))+(a.a(c,a.a(b,d))*a.b(d,b)+a.b(b,d)*a.a(a.b(a.b(c,b),a.c(4294967295,c)),a.a(a.a(d,b),a.d(c))))+-(a.a(a.a(a.a(b,d),a.d(c)),d)*a.b(d,b))+a.b(d,c)*a.a(d,c)+a.b(d,b)*a.a(a.a(d,b),a.d(c))*0b10))+a.a(a.d(d),c)*a.a(d,a.d(c))return a.kb[e]end,function(g,i)return function(c)local h,_,d,e,b,f,j j=g.Sa[-0x51ac]or g:Xa(3808081015,0x1c01490e,0b101111,-0x51ac)repeat if j<=0b1011101 then if j<=0x2f then if j>0x2c then h,f=0b1011000,0x76 c={[0b11]=1,[1]=c}c[0b10]=c _=i[0b11][0b10][i[0b11][0b11]]j=c[0b10][c[0b11]]~=_ and(g.Sa[-0x472c]or g:Va(0,0b1001001,0b10010101,-0x472c))or(g.Sa[0x3f05]or g:Va(0x10,0,0x92,0x3f05))elseif j<=0b1101 then j=g.Sa[0x3f05]or g:Wa(0b10010010,0x3f05)else j=0b10011101-j end elseif j>0b110101 then _=_(b,d)d=g._[g.Sa[0x5231]or g:Ta(g.Ea">45)@_y",g.Ea";hg",0x5231)]b,e,d=d[g.Sa[-0x106c]or g:Ta(g.Ea"stQe}7D@",g.Ea"K4il",-0x106c)],_,i[1][0b10][i[1][0b11]]j=f<=h and j+-0b101110 or(g.Sa[0x66db]or g:Va(0b100000,0x28,0b100,0x66db))else j=g.Sa[0x1c72]or g:Va(0,0x40,0x1d,0x1c72)_(b)d,_=g:va{i[0b100],c},c[0b10][c[0b11]][g.Sa[0x2e32]or g:Ta(g.Ea"2KkK9F4!3$<E+Ok-U$",g.Ea"ZM#pS?U6+",0x2e32)]_,b=_.Connect,_ end elseif j>0x92 then j,_,b=g.Sa[0x2292]or g:Xa(0x3d1aa215,0x40c505f7,0b100100,0x2292),i[0b10][0b10][i[0b10][0b11]],c[0b10][c[0b11]]elseif j>0b1110001 then return else j=j+-0b1100100 b(d,e)b=_ end until false end end,function(g,i)return function()local b,c,j,d,e,a,h,k j=g.Sa[-0x7cc3]or g:Wa(0x96,-0x7cc3)while true do if j>=0b10010110 then if j<0xbc then if j<=0b10010110 then a,k,h=0b10101000,i[1][0b10][i[1][0b11]],0b100 c=k[g.Ya[0x5c9b]or g:_b(g.Ea"dGJnp>qS5",g.Ea"FrFv",0x5c9b)]j=c and(g.cb[0x778c]or g:db(0xadc4,0x778c))or(g.cb[-0x2262]or g:gb(0xbc,1,-0x2262))else c=c(k,b)j=c and(g.cb[0x47f0]or g:gb(0b1111,1,0x47f0))or 0x9105/j end elseif j>0b10111100 then return else a,h=0b101001,0b10100011 j=c and(g.Ya[0x39ba]or g:bb(0x6a4a,0x39ba))or 0b110011101-j end elseif j>=0b1111 then if j>0b1111 then k=i[0b10][0b10][i[0b10][0b11]]j,b,c=g.Ya[-0x1c1a]or g:hb(0b101,0x412f806f,0x412f7fcb,-0x1c1a),g.cb[-0x1d5c]or g:fb(g.Ea"i^T@;t=|Im",g.Ea"!?0_S",-0x1d5c),k[g.cb[-0x6280]or g:fb(g.Ea"6ZVcTG5wo3A^",g.Ea"P@eBy",-0x6280)]c,k=c.FindFirstChildOfClass,c else e=g._[g.Ya[-0x5464]or g:_b(g.Ea"o>i_^",g.Ea"+dB",-0x5464)]d=e[g.cb[-0x26d7]or g:fb(g.Ea"UFJJ0slt;sM&~y^qWOa&Z~",g.Ea"6_Zv<$F2HO",-0x26d7)]b,k,j,d=c,c.ChangeState,g.Sa[0x5255]or g:Wa(0b1010,0x5255),d[g.cb[0x310d]or g:fb(g.Ea"0aFY+PY)~",g.Ea"OD16",0x310d)]end elseif j>0b10 then k(b,d)j=h>=a and 0b11101011-j or(g.cb[0x47f0]or g:ib(0x21a1,0b1001,0b110,0x47f0))else k=i[0b10][0b10][i[0b10][0b11]]c=k[g.Ya[-0x34c0]or g:_b(g.Ea"S7iy2b#5GnW&",g.Ea"6b)$O",-0x34c0)]j=h<a and 0xbe-j or(g.Sa[-0x7ae3]or g:Va(0,0b1010,0b1101,-0x7ae3))end end end end,function(a,b,c,d)a.Ya[d]=a.a(b,c)*a.b(b,c)+-(a.a(a.d(a.a(a.b(c,4294967295),a.d(c))),a.a(c,b))*a.b(b,c))+a.a(a.d(b),c)*a.a(a.d(c),b)+a.a(a.a(c,b),c)*a.b(b,c)return a.Ya[d]end,function(e,f)return function(c)local a,_ a=e.Sa[-0x3c98]or e:Xa(0x186175d7,0x47860288,0xcc,-0x3c98)repeat if a>=0b11001100 then _=f[1][0b10][f[1][0b11]]a,_[e.Sa[-0x1ef5]or e:Ta(e.Ea"dO$A$cS<50Mg",e.Ea"b512R",-0x1ef5)]=e.Sa[-0x18ce]or e:Ua(0x26,0b100,-0x18ce),c _=f[0b10][0b10][f[0b10][0b11]]else _()return end until false end end,function(a,b,c)a.kb[c]=b return a.kb[c]end,function(e,f)return function(c)local a,_ a=e.Sa[-0x4d10]or e:Ua(0b100010,1,-0x4d10)while true do if a<=0x22 then _=f[1][0b10][f[1][0b11]]a,_[e.Sa[0x70c2]or e:Ta(e.Ea"YinI=O8",e.Ea"3ON",0x70c2)]=e.Sa[0x2f96]or e:Xa(0x9e13c69,2518041474,0xcd,0x2f96),c _=f[0b10][0b10][f[0b10][0b11]]else _()return end end end end,function(a,b,c,d)a.cb[d]=-(a.a(a.d(b),a.a(a.d(b),c))*a.a(a.d(c),b))+(a.a(a.a(4294967295,c),a.a(4294967295,b))+(a.a(a.b(a.c(b,b),a.b(b,c)),a.a(b,a.d(c)))*a.a(a.a(a.d(b),a.a(a.d(b),c)),c)+(-b+(a.b(c,a.b(b,b))+(a.b(c,b)*a.a(b,c)+a.a(c,a.a(a.d(b),a.a(a.d(b),c)))*a.a(a.d(c),b))))))+-c return a.cb[d]end,function(g,i)return function()local d,k,e,c,h,f,b,l,j,_ j=g.kb[-0x2253]or g:mb(0xf2,-0x2253)while true do if j<0x7e then if j<=0x3b then if j>0b101000 then if j<=0b110011 then j=g.Ya[-0x37c8]or g:jb(0b11001111,1,-0x37c8)else k[g.Sa[-0x6b5a]or g:Ta(g.Ea"joP8h",g.Ea"zu5",-0x6b5a)]=b b=g.cb[-0x4bc6]or g:fb(g.Ea"ER~WRg@Oz",g.Ea"f8g-",-0x4bc6)k[g.Ya[-0x2c11]or g:_b(g.Ea"lsB*|",g.Ea"z)k",-0x2c11)]=b b=2.5 j,k[g.Ya[-0x1a83]or g:_b(g.Ea"WBScZQ|8b^",g.Ea"Cy&1^",-0x1a83)]=g.Ya[-0x1223]or g:bb(0x6a66,-0x1223),b end elseif j>=0x23 then if j<=0b100011 then k=i[0b11][0b10][i[0b11][0b11]]b,c=g.cb[-0x763b]or g:fb(g.Ea"t5iT!s?16_u}(rpl)_Oc",g.Ea";~_0F#G@lz",-0x763b),k[g.Ya[-0x34c0]or g:_b(g.Ea"w0t$AmUkeug#",g.Ea"_Y_po",-0x34c0)]j,c,k=g.Ya[0x3005]or g:hb(0b1001000,0x27c2ed0a,0x27c2ecea,0x3005),c.FindFirstChild,c else k=i[1][0b10][i[1][0b11]]c,b,k=k[g.Ya[0x2e96]or g:_b(g.Ea"49fp2!}0",g.Ea"LZyo",0x2e96)],g.cb[0x2d24]or g:fb(g.Ea"^y?lX(BS|x",g.Ea"ppJ4!",0x2d24),{}k[g.Sa[0x3b4c]or g:Ta(g.Ea"_xIQG#s",g.Ea"o}&",0x3b4c)]=b b=g.Ya[-0x130f]or g:_b(g.Ea"U`2J5Xhd!uB;iL*x>{Ijn_~@rTsiatRQ&",g.Ea"DJui@1T6|ZOOt0H(*",-0x130f)k[g.kb[0x72fa]or g:lb(g.Ea"y4RM*",g.Ea"?y>",0x72fa)]=b b=g.kb[-0x438d]or g:lb(g.Ea"4djY6?3O(",g.Ea"T7~!",-0x438d)j,k[g.Sa[0x6b46]or g:Ta(g.Ea"z<1<p",g.Ea"4wL",0x6b46)]=0b10100010-j,b b=2.5 k[g.kb[-0x6a94]or g:lb(g.Ea"L$VdkbFK)&",g.Ea"2ghfu",-0x6a94)]=b end else l,_=0x18,0b1101 j=c and 0x932/j or(g.Ya[0x6efc]or g:hb(0x4e,3416154662,3416154598,0x6efc))end elseif j>0x6b then c(k)j=l>b and 0x4cba/j or(g.cb[-0x46df]or g:ib(0x21a9,0b100,0b1000010,-0x46df))elseif j>0x68 then k=i[0b10][0b10][i[0b10][0b11]]c=k[g.Ya[-0x34c0]or g:_b(g.Ea"Ob~luZX0fQeE",g.Ea"4|p09",-0x34c0)]j=l<_ and 0x18a9/j or(g.Ya[0x6efc]or g:ab(3934527524,3934527446,0x6efc))elseif j<=0b1001110 then l=0b1100110 j=c and(g.kb[0x4be6]or g:ob(0x7d137363,0x2cc5008,0x4be6))or(g.Ya[0x7073]or g:ab(4242131210,4242131041,0x7073))else j,c=j+-0x52,c(k,b)end elseif j<0xb4 then if j<0xa1 then if j>0x7e then j,c=j+0b100000,c(k,b)else j=g.kb[-0x46b6]or g:pb(0x84,0b11101,1,-0x46b6)c(k)end elseif j<0b10101001 then return elseif j>0xa9 then j=c and(g.cb[-0x731f]or g:ib(0x2180,0b1101,0x15,-0x731f))or j+-0b10011001 else j=c and(g.cb[-0x718f]or g:ib(0x2121,0x2a,0x8a,-0x718f))or 0x1a68/j end elseif j>=0xc7 then if j>=0b11001111 then if j>0xcf then c=i[0b11][0b10][i[0b11][0b11]]j=c and(g.cb[0x723a]or g:gb(1,0xc7,0x723a))or(g.Sa[0xe0c]or g:Wa(0xaf,0xe0c))else d=d(e,f,h)k=b*d c[g.kb[-0x22f8]or g:lb(g.Ea"YXj;@DE$",g.Ea"C`Fh",-0x22f8)]=k k=i[1][0b10][i[1][0b11]]c,k,b=k[g.Ya[0x2e96]or g:_b(g.Ea"KqtXxF3b",g.Ea"4oI~",0x2e96)],{},g.kb[-0x5206]or g:lb(g.Ea";q7A}#piu7",g.Ea"wTKTz",-0x5206)k[g.Sa[0x3b4c]or g:Ta(g.Ea"OHgZ7dH",g.Ea"IUf",0x3b4c)]=b f,d=i[0b11][0b10][i[0b11][0b11]],g.Sa[-0x6067]or g:Ta(g.Ea"WmX>dW2~Y@Ru-~ntnd",g.Ea"(8Cjwax*a",-0x6067)e=f[g.kb[0x1987]or g:lb(g.Ea"zG$6n",g.Ea"@Cg",0x1987)]b=d..e j=l>_ and(g.kb[-0x46b6]or g:ob(2375882617,0x40001066,-0x46b6))or 0x10a-j end else j,k=g.kb[0x23a]or g:nb(0x118aa981,1,0x118aed59,0x23a),i[0b11][0b10][i[0b11][0b11]]c=k[g.cb[-0x6280]or g:fb(g.Ea"WI|-JMoDp{RR",g.Ea"Cn^QN",-0x6280)]end elseif j<=0b10110100 then l,j,b,_=0x21,0x23dc/j,i[0b10][0b10][i[0b10][0b11]],0b11110011 k=b[g.Ya[-0x34c0]or g:_b(g.Ea"E|=Nu44lmR9{",g.Ea"ZU4BR",-0x34c0)]f,c=i[0b11][0b10][i[0b11][0b11]],k[g.Sa[-0x4b31]or g:Ta(g.Ea"dy}jwynoL6VTrChf^pUA",g.Ea"o~IDfNWtba",-0x4b31)]e=f[g.cb[-0x6280]or g:fb(g.Ea"#g02`=Y=kO^Z",g.Ea"hUQus",-0x6280)]d=e[g.Ya[0xfbb]or g:_b(g.Ea"Q5n$ul6xW$O9RsBtaUj6",g.Ea"8En0s{1i)c",0xfbb)]e,b=g._[g.cb[0x2439]or g:fb(g.Ea"EyXSm?l}",g.Ea"Zi8F",0x2439)],d[g.kb[-0x22f8]or g:lb(g.Ea"zB%HY67>",g.Ea"{eO@",-0x22f8)]d,e=e[g.Sa[-0x2c60]or g:Ta(g.Ea"PDNJ",g.Ea"AO",-0x2c60)],0 h,f=0b11,e else j,k=g.Sa[0x63a]or g:Ua(0x89,1,0x63a),i[0b10][0b10][i[0b10][0b11]]b,c=g.cb[-0x763b]or g:fb(g.Ea"BrYP`i8;D5J~SZCw>P08",g.Ea"Y+Fyd=T_5J",-0x763b),k[g.cb[-0x6280]or g:fb(g.Ea"^88Dh(Dz=A!v",g.Ea"v6L$4",-0x6280)]c,k=c.FindFirstChild,c end end end end,function(g,h)return function(c)local d,a,_,b,e a=g.Ya[-0x4b49]or g:bb(0x6ad8,-0x4b49)repeat if a>0b1111110 then if a<=0b11101001 then if a<=0b11010010 then if a<=0b11000000 then _,e=h[0b11][0b10][h[0b11][0b11]],0x7f _[g.Sa[0x65cf]or g:Ta(g.Ea"sm11grf-zg;diG_",g.Ea"D#9CswfX",0x65cf)]=c _=not c a=_ and(g.Ya[0x39ba]or g:ab(0x2430de6b,0x2430de19,0x39ba))or(g.Ya[0x3f72]or g:ab(2362641483,2362641411,0x3f72))else a,b=0x1c2-a,h[0b10][0b10][h[0b10][0b11]]_,d=b[g.cb[-0x6280]or g:fb(g.Ea"k|&UWuq=g_qW",g.Ea"(NFR6",-0x6280)],g.Sa[-0x2d4a]or g:Ta(g.Ea")U??+@~+)I",g.Ea"S+v2N",-0x2d4a)b,_=_,_.FindFirstChildOfClass end else _()return end else a,_=g.cb[-0x5ec9]or g:db(0xade3,-0x5ec9),_(b,d)end elseif a>0x48 then if a<=0b1010010 then b=h[0b10][0b10][h[0b10][0b11]]a,_=0x1710/a,b[g.cb[-0x6280]or g:fb(g.Ea"R@Sb6bltmXX8",g.Ea"6~506",-0x6280)]else a,_=g.Sa[0x23c1]or g:Ua(0b11101001,1,0x23c1),h[1][0b10][h[1][0b11]]end elseif a<0x2a then if a<=0x10 then b=h[0b10][0b10][h[0b10][0b11]]d,_=g.Sa[-0x2d4a]or g:Ta(g.Ea"yhMInnqGQY",g.Ea"JrgnX",-0x2d4a),b[g.cb[-0x6280]or g:fb(g.Ea"VhIt+Kmr8bQv",g.Ea"Az^U4",-0x6280)]a,b,_=a+0x1a,_,_.FindFirstChildOfClass else a=_ and(g.cb[0x4f]or g:eb(0x1438d6d7,0x23c10918,0b1001111))or 0b10100011-a end elseif a<=0b101010 then _=_(b,d)b=0x10 _[g.Ya[0x1a98]or g:_b(g.Ea"ZUjM#Y86O@T>",g.Ea"Ib|*2",0x1a98)]=b a=e<b and a+0b10010110 or(g.cb[-0xcbc]or g:gb(0b1001,0b1110,-0xcbc))else a=_ and 0b100011010-a or 0xa68/a end until false end end,function(g,s)return function(c)local r,i,h,j,_,b,a,n,f,w,k,q,m,y,e,u,p,x,l,z,t,d x=g.Ya[-0x6886]or g:hb(0b1010,0x702767,0x70270d,-0x6886)repeat if x>=0b1110110 then if x<0b10101100 then if x<=0b10010000 then if x<=0x8e then if x>0b10001011 then _=_(u,p)u=i x=u and 0xa6-x or 0x3806/x elseif x<=0b1110110 then x,z=g.Sa[0x5200]or g:Wa(0b10111000,0x5200),z(d,e)e,t,d=k,g.Sa[-0x4b31]or g:Ta(g.Ea"p%bpL>Zk%Ay9unM)TS8^",g.Ea"duzvp(8Ffw",-0x4b31),k.FindFirstChild else z,d=s[0b11][0b10][s[0b11][0b11]],nil z[c]=d return end else u(p,f)x=y>=r and x+-0b111000 or 0xf5-x end elseif x<=0x9a then h=s[1][0b10][s[1][0b11]]x=y>r and(g.Ya[-0x6106]or g:ab(0x43365bd7,0x43365b3d,-0x6106))or(g.cb[-0x3d31]or g:gb(0b11011,0b11,-0x3d31))else _,u,i,x,r,y=k,q[1],k.FindFirstChild,0b110011001-x,0x11,0b10110000 end elseif x>=0xd7 then if x>0b11100100 then x,i=g.Ya[-0x54eb]or g:ab(3376960970,3376960828,-0x54eb),i(_,u)_,u,p=k.FindFirstChild,k,q[0b10]elseif x<=0b11010111 then w,l=s[0b11][0b10][s[0b11][0b11]],{}l[g.cb[-0x1f3c]or g:fb(g.Ea"yBL`Q",g.Ea"_;3",-0x1f3c)]=k l[g.Ya[-0x1a3c]or g:_b(g.Ea"?l;pc",g.Ea"yjT",-0x1a3c)]=d l[g.Ya[0x6c5]or g:_b(g.Ea"HEA4Z",g.Ea"eGC",0x6c5)]=e l[g.cb[-0x7ba9]or g:fb(g.Ea"ldiS",g.Ea"+W",-0x7ba9)]=z l[g.cb[-0x295e]or g:fb(g.Ea"ohGp?tN",g.Ea"-$?",-0x295e)]=m a=l w[c]=a return else y,r=0x62,0xfd x=h and(g.Sa[-0x49c3]or g:Xa(3816624974,0x1880acd0,0x51,-0x49c3))or(g.Ya[-0x6106]or g:jb(1,0x9a,-0x6106))end elseif x>=0b10101111 then if x>0xaf then d=d(e,t)x=d and 0x7ba0/x or x+-0b10100101 else x,e,d,z=g.Ya[0x2d33]or g:bb(0x6a6e,0x2d33),g.cb[-0x1d5c]or g:fb(g.Ea"Vq4hJL_yrt",g.Ea"DlWCK",-0x1d5c),k,k.FindFirstChildOfClass end else x,h,e,t=g.cb[0x3d50]or g:ib(0x21b0,0b101,0b101011,0x3d50),g.Sa[-0x6e62]or g:Ta(g.Ea"TNiQ`",g.Ea"auW",-0x6e62),k.FindFirstChild,k end elseif x<=0x51 then if x<0b101010 then if x>0b10011 then x,u=g.cb[-0x4f3c]or g:gb(1,0x65,-0x4f3c),_ elseif x<=0b101 then h=s[0b10][0b10][s[0b10][0b11]]x=y>=r and 0b11101001-x or 0x195/x else d=k[g.Sa[-0x3825]or g:Ta(g.Ea"qCk<*jetw2+@6L",g.Ea"?7jFh@&",-0x3825)]x=y>=r and 0x6ae/x or x+0x99 end elseif x>0x31 then x,w=0xb4-x,{}a,w,m=h,g._[g.cb[0x580e]or g:fb(g.Ea"P7;hx5S{",g.Ea"Ct~d",0x580e)],w elseif x>=0b101110 then if x<=0x2e then h,y,r=t,0xb3,0x2e x=h and x+-0x29 or(g.Ya[-0x4386]or g:bb(0x6afc,-0x4386))else e=e(t,h)t=z x=t and x+0x3c or(g.Ya[-0x169a]or g:hb(0x2e,0x218c0aca,0x218c0a9e,-0x169a))end else p=g._[g.cb[-0x546b]or g:fb(g.Ea"K%Q2UQ2",g.Ea"H2(",-0x546b)]u,b,f,n,p=p[g.Ya[0x5760]or g:_b(g.Ea"%}_VNOfU",g.Ea"q&`F",0x5760)],_,{},i,m f[1],x,f[0b10]=n,g.cb[-0x3ecc]or g:eb(2400970738,0x40e40899,-0x3ecc),b end elseif x>0b1100011 then if x<=0b1100101 then x=u and(g.cb[-0x329]or g:gb(0b110,0b111,-0x329))or 0xbd-x else h,a=z[g.Ya[-0x7eee]or g:_b(g.Ea"+Px9ntp@D",g.Ea"h}3o",-0x7eee)],g._[g.Ya[-0x5464]or g:_b(g.Ea"C`=en",g.Ea"Z6W",-0x5464)]w=a[g.Sa[-0x6053]or g:Ta(g.Ea"Efp|RR2T&TGBj0g4jcd",g.Ea"Y<D^`U0`J",-0x6053)]m=w[g.Ya[-0x5f64]or g:_b(g.Ea"#HXV",g.Ea"mH",-0x5f64)]x,t=g.Sa[-0x4b63]or g:Ua(1,0x2e,-0x4b63),h==m end elseif x>=0x5a then if x<=0b1011010 then y,r,k=0xcc,0xd0,c[g.cb[-0x6280]or g:fb(g.Ea")h2hp_bp<m<N",g.Ea"mQEJU",-0x6280)]z=not k x=z and(g.Ya[-0x7c33]or g:hb(0b1010,2868762830,2868762699,-0x7c33))or(g.Sa[0xe0c]or g:Wa(0b10101111,0xe0c))else w,a,l=w(a)w,a,l=g.g(w,a,l)j,q=w(a,l)l=j x=l==nil and(g.cb[-0x6d7f]or g:eb(3122681855,0x404400d7,-0x6d7f))or(g.cb[0x79de]or g:db(0xad5d,0x79de))end else j,q=w(a,l)l=j x=l==nil and 0x12f-x or 0x3548/x end until false end end,function(g,i)return function()local h,j,d,c,b,f,l,e,k,_ j=g.Sa[0x1ac8]or g:Ua(0b10,0x3e,0x1ac8)while true do if j>=0b1101100 then if j<=0b10011101 then if j>=0x7e then if j<0b10000100 then c,k,b=c(g.i(k))c,k,b=g.g(c,k,b)d,e=c(k,b)b=d j=b==nil and 0xd4a/j or j+-0b11101 elseif j<=0b10000100 then j,k=j+-0b110,g.h(k(b))else c=i[0b101][0b10][i[0b101][0b11]]j=c and(g.Sa[0x43a]or g:Xa(2170088191,0x22305c1,0b1001,0x43a))or 0x1cd3/j end elseif j>0x75 then _,l,c,b=0b1111111,0xd4,i[0b11][0b10][i[0b11][0b11]],g.Sa[-0x7874]or g:Ta(g.Ea"Dvjo3u{%q(bddQ&g$zrm",g.Ea"#v*OV9GCwc",-0x7874)j,c,k=g.Sa[-0x67a2]or g:Wa(0b10101000,-0x67a2),c.UnbindFromRenderStep,c elseif j<=0x6c then _,j,l,c,k=0x29,j+0b11000,0xfd,g._[g.Sa[0x7288]or g:Ta(g.Ea"DQ9abWqA",g.Ea"3Ku{",0x7288)],i[0b100][0b10][i[0b100][0b11]]k,b=k.GetPlayers,k else d,e=c(k,b)b=d j=b==nil and 0x315c/j or j+-0b10000 end elseif j>0xc4 then c=i[0b101][0b10][i[0b101][0b11]]c,j,k=c.Destroy,0x99e4/j,c elseif j>=0b10101011 then if j>0b10101011 then j=g.Sa[-0x51ac]or g:Va(1,0b1110,0b101110,-0x51ac)c(k)else f(h)j=l>_ and 0x4e27/j or(g.Sa[-0x51ac]or g:Va(0b1000,0b10,0b101101,-0x51ac))end else j=g.Sa[0x5359]or g:Ua(0x69,1,0x5359)c(k,b)k,c=i[0b10][0b10][i[0b10][0b11]],g._[g.Sa[0x7288]or g:Ta(g.Ea"ZX@|_A?p",g.Ea"m{SJ",0x7288)]end elseif j>0x51 then if j>=0b1101000 then if j>0b1101000 then c,k,b=c(k)c,k,b=g.g(c,k,b)d,e=c(k,b)b=d j=b==nil and j+0b11 or 0x296d/j else f(h)j=l>=_ and(g.Sa[-0x24c]or g:Ua(0x4f,1,-0x24c))or j+-0b1001101 end elseif j>0x61 then j,e=0b100010000-j,{[0b11]=1,[1]=e}e[0b10]=e f,h=g._[g.Sa[0x18bf]or g:Ta(g.Ea"b_Zt&Y5",g.Ea"WCj",0x18bf)],g:xa{e}else h,j,f=e,0xc9-j,i[0b110][0b10][i[0b110][0b11]]end elseif j<=0x2f then if j<=0x1b then if j<=0b10011 then j,c=g.Sa[-0x49c3]or g:Xa(2548609407,0x60174a41,0x50,-0x49c3),i[1][0b10][i[1][0b11]]c,k=c.Destroy,c else c=i[1][0b10][i[1][0b11]]j=c and 0x2e-j or(g.Sa[0x265d]or g:Ua(1,0x9d,0x265d))end else return end elseif j<=0x4f then d,e=c(k,b)b=d j=b==nil and j+-0b110100 or(g.Sa[0x3996]or g:Ua(1,0b1100001,0x3996))else j=g.Sa[0x265d]or g:Wa(0b10011101,0x265d)c(k)end end end end,function(g)return function(c)local k,e,d,j,f,h,b j=g.Sa[-0x5813]or g:Wa(0xc3,-0x5813)while true do if j<=0b10001111 then if j>0b1111010 then e,f=k(b,d)d=e j=d==nil and j+-0x15 or 0x4308/j elseif j>0b1111000 then k,b=c[g.Sa[-0x276c]or g:Ta(g.Ea"JIx*VZ!OLY*?#",g.Ea"8n<PlSp",-0x276c)],false k[g.Sa[0x553b]or g:Ta(g.Ea"ZdWo<TrFJ",g.Ea"K|VM",0x553b)]=b k=c[g.Sa[0x6eec]or g:Ta(g.Ea"6&Mc",g.Ea"cK",0x6eec)]k[g.Sa[0x553b]or g:Ta(g.Ea"Tq0UyDMfD",g.Ea"DN70",0x553b)]=b k=c[g.Sa[-0x4fb8]or g:Ta(g.Ea"{7X>lTtf",g.Ea"F*%3",-0x4fb8)]k[g.Sa[0x553b]or g:Ta(g.Ea"@OsYAanZv",g.Ea"y%VM",0x553b)]=b k=c[g.Sa[-0x3d1f]or g:Ta(g.Ea"(8SNwGS14w+7t",g.Ea"X1}1TyZ",-0x3d1f)]k[g.Sa[0x553b]or g:Ta(g.Ea"LR!y#QP6P",g.Ea"yfYL",0x553b)]=b j,k=j+0x55,c[g.Sa[-0x7345]or g:Ta(g.Ea"(LF|T?IuTW",g.Ea"3Mo&a",-0x7345)]k[g.Sa[0x553b]or g:Ta(g.Ea"S+8Ygq<U%",g.Ea"7RC<",0x553b)]=b k=c[g.Sa[0x4660]or g:Ta(g.Ea"=vvR;E$L0o*9!",g.Ea"Zo95OfB",0x4660)]elseif j>0x4f then j,h=g.Sa[0x63bd]or g:Ua(0b10001111,1,0x63bd),false f[g.Sa[0x553b]or g:Ta(g.Ea"4)XXh`R6?",g.Ea"i<?*",0x553b)]=h else k,b,d=k(b)k,b,d=g.g(k,b,d)e,f=k(b,d)d=e j=d==nil and(g.Sa[-0x3b66]or g:Xa(0x718c667c,2153974211,0b1111010,-0x3b66))or(g.Sa[-0x292b]or g:Ua(0b110,0b10100,-0x292b))end elseif j>0b11000011 then k[g.Sa[0x553b]or g:Ta(g.Ea"%qNiZERX*",g.Ea"<4&3",0x553b)]=b k=c[g.Sa[0x6154]or g:Ta(g.Ea">(x9-(a|Yb",g.Ea"EK#(D",0x6154)]k[g.Sa[0x553b]or g:Ta(g.Ea"rI#L>oB@^",g.Ea"ZT|B",0x553b)]=b k=c[g.Sa[-0x5be2]or g:Ta(g.Ea"vwR4AuW>7P",g.Ea"5NR3P",-0x5be2)]k[g.Sa[0x553b]or g:Ta(g.Ea"@u^qNqDaC",g.Ea"B*3Q",0x553b)]=b k=c[g.Sa[0x1c8f]or g:Ta(g.Ea"6N^K+L=&h>xm*",g.Ea"Fx4XNdj",0x1c8f)]k[g.Sa[0x553b]or g:Ta(g.Ea"K^q-@5CU=",g.Ea"ZgLj",0x553b)]=b k=c[g.Sa[0x78c2]or g:Ta(g.Ea"dAjXiWT)h5",g.Ea"9*fl$",0x78c2)]k[g.Sa[0x553b]or g:Ta(g.Ea"evU3dg)vP",g.Ea"UFRq",0x553b)]=b k=c[g.Sa[-0x47a9]or g:Ta(g.Ea"M$kmnRs",g.Ea"xFr",-0x47a9)]k[g.Sa[0x482f]or g:Ta(g.Ea"*Ax2i5&rf",g.Ea"n|+c",0x482f)]=b return else k,j,b=g._[g.Sa[0x7288]or g:Ta(g.Ea"ikkw8nGg",g.Ea"W9#D",0x7288)],g.Sa[-0x24c]or g:Va(0b1000,0b1000110,0b1001,-0x24c),c[g.Sa[-0x1c02]or g:Ta(g.Ea"gJ*$joB",g.Ea"4(|",-0x1c02)]end end end end,function(e,f)return function(c)local a,_ a=e.Sa[0x5f6f]or e:Xa(0x269b95fe,2439260868,1,0x5f6f)while true do if a>=0xc5 then a,_=e.Sa[-0x2779]or e:Ua(1,0x80,-0x2779),f[1][0b10][f[1][0b11]]_[e.Sa[0x53f7]or e:Ta(e.Ea"Y_0}Ibp=$O41RwWN&",e.Ea"WDpW#-8l",0x53f7)]=c _=f[0b10][0b10][f[0b10][0b11]]else _()return end end end end,function(g,f)return function()local c,b,d,_,a a=g.Ya[0x2ed7]or g:ab(0x541b37d1,0x541b376d,0x2ed7)repeat if a<=0xb4 then if a>0b1100100 then c=g.h(c(_,g.i(b)))return g.i(c)else c,a,b,d=f[1][0b10][f[1][0b11]],g.Sa[0x88b]or g:Ua(1,0b11101000,0x88b),g._[g.Sa[0x332c]or g:Ta(g.Ea"nRh#?je9n$",g.Ea"&RP=d",0x332c)],g.kb[-0x1c7e]or g:lb(g.Ea"ROOEO=v3?J@{bDepx2@$!u9iq",g.Ea"W0(JdkqfAXoaq",-0x1c7e)end else b=g.h(b(d))_,a,c=c,g.kb[-0x7607]or g:nb(1,0x58edf216,0x58edb6d5,-0x7607),c.JSONDecode end until false end end,function(g,p)return function(c)local k,h,d,l,o,e,m,j,a,f,b,_,n n=0b10000010 while true do if n<0b10010100 then if n<=0b1111011 then d,b,e,f=p[0b10][0b10][p[0b10][0b11]],p[0b11][0b10][p[0b11][0b11]],k,0b11000 d=d(e,f)e,h,f,m=p[1][0b10][p[1][0b11]],k,p[0b10][0b10][p[0b10][0b11]],0b10000 f=f(h,m)h=0xff e=e(f,h)m,f,h,o=k,p[1][0b10][p[1][0b11]],p[0b10][0b10][p[0b10][0b11]],0b1000 h=h(m,o)m=0xff f=f(h,m)m,o,h=k,0xff,p[1][0b10][p[1][0b11]]h=g.h(h(m,o))b=g.h(b(d,e,f,g.i(h)))return g.i(b)else k,b,d=0,1,0b101 e=b n=(d~=d or(e>0 and b>d or(e<=0 or e~=e)and b<d))and 0x7b or 0x94 end elseif n>0b10010100 then b=b+e n=(e>0 and b>d or e<=0 and b<d or e~=e)and 0x166-n or 0b10010100 else m=0x55 l,_,j,h,m,a=c,b,b,k*m,"0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!#$%&()*+-;<=>?@^_`{|}~",c.sub a=a(l,j,_)o,m,j,l=m,m.find,true,1 m=m(o,a,l,j)f,h=h+m,1 n,k=0b101111111-n,f-h end end end end,function(a,b,c,d,e)a.Sa[e]=a.b(a.a(0xffff,b),a.a(b,0xffff))*a.a(a.a(b,0xffff),a.a(0xffff,b))+a.a(a.a(0xffff,b),a.d(a.a(0xffff,b)))*a.a(a.d(a.a(0xffff,b)),a.a(0xffff,b))-a.a(b,0xffff)*a.a(b,0xffff)+a.d(a.a(a.d(d),a.d(a.b(c,b))))return a.Sa[e]end,function(e,f)return function(c)local a,_ a=e.Sa[0x6153]or e:Va(0,0,0x82,0x6153)repeat if a>0x82 then _()return else a,_=e.Sa[0xf34]or e:Xa(2489742335,0x23898083,0x22,0xf34),f[1][0b10][f[1][0b11]]_[e.Sa[-0x1803]or e:Ta(e.Ea"5doUzC<KPo",e.Ea"rs-%$",-0x1803)]=c _=f[0b10][0b10][f[0b10][0b11]]end until false end end,function(e,f)return function(c)local a,_ a=e.Sa[-0x4b16]or e:Xa(0x135e20e5,0x400154a0,0b10,-0x4b16)repeat if a>0b10100010 then _()return else a,_=e.Sa[-0x3c98]or e:Xa(3871065244,0x194419e8,0b11001100,-0x3c98),f[1][0b10][f[1][0b11]]_[e.Sa[0x7f9e]or e:Ta(e.Ea"m>)|2nGsd>r~",e.Ea"nmK;j",0x7f9e)]=c _=f[0b10][0b10][f[0b10][0b11]]end until false end end,function(e,f)return function(c)local a,_ a=e.Sa[-0x52e3]or e:Va(0,0,0b110,-0x52e3)while true do if a<=0b110 then a,_=e.Sa[0xd66]or e:Wa(0b10001101,0xd66),f[1][0b10][f[1][0b11]]_[e.Sa[-0x643f]or e:Ta(e.Ea"8wyi~v?T;zh>|1",e.Ea";O#tRR{",-0x643f)]=c _=f[0b10][0b10][f[0b10][0b11]]else _()return end end end end,i=(function()local function m(i,j,k)if j>k then return end return i[j],m(i,j+1,k)end return function(o)return m(o[1],1,o[0b10])end end)(),function(g,i)return function()local n,b,h,c,_,l,e,a,f,k,m,d n=g.cb[0x953]or g:gb(1,0xcb,0x953)repeat if n>=0b11001011 then if n>0b11110010 then l,h,a=0b11011000,i[0b10][0b10][i[0b10][0b11]],0xd6 n=f~=h and(g.cb[0xd6b]or g:db(0xadc5,0xd6b))or(g.cb[0x3de5]or g:gb(1,0xd3,0x3de5))elseif n>0b11010011 then k,b,d=k(g.i(b))k,b,d=g.g(k,b,d)e,f=k(b,d)d=e n=d==nil and 0x707e/n or(g.Sa[0x1c90]or g:Xa(0x5b5dead5,0x24821486,0x7c,0x1c90))elseif n>0b11001011 then e,f=k(b,d)d=e n=d==nil and(g.Ya[0x77e3]or g:jb(1,0b1110111,0x77e3))or(g.Sa[0x1c90]or g:Xa(0x1163b61e,2391558605,0b11111100,0x1c90))else b,k=g.cb[-0x1a03]or g:fb(g.Ea"^wiYe",g.Ea"y1M",-0x1a03),{}k[1]=b k,b,n,c=g._[g.Ya[-0x230e]or g:_b(g.Ea"A?S=D>Ye",g.Ea"NSN&",-0x230e)],i[1][0b10][i[1][0b11]],g.Sa[-0xe28]or g:Ua(1,0x7b,-0xe28),k d,b=b,b.GetPlayers end elseif n>=0b1110111 then if n>0x77 then n,b=0x7446/n,g.h(b(d))else return c end elseif n>0b11 then h(m,_)n=a<=l and(g.cb[0x3de5]or g:eb(0x19ceb8ff,2686517971,0x3de5))or(g.cb[0x953]or g:eb(0x26bdf9fb,0x510200cb,0x953))else n,m=0x6e-n,g._[g.Ya[0xd21]or g:_b(g.Ea"wuzvGrv",g.Ea"!sq",0xd21)]h,_,m=m[g.Ya[0x5760]or g:_b(g.Ea"d`6vcTAB",g.Ea"6)5f",0x5760)],f[g.Sa[0x1b5f]or g:Ta(g.Ea"ZC6fH",g.Ea"HX{",0x1b5f)],c end until false end end,function(g)return function(...)local d,x,i,c,m,l,b,e,w,t,a,j,o,q,_,p,f,u,h,v,k x=g.Sa[0x41f5]or g:Ua(1,0xa6,0x41f5)repeat if x<0b1100010 then if x<0x41 then if x<0x28 then if x>0x21 then x,i=0x10d-x,i(_,u)q[g.Sa[-0x405a]or g:Ta(g.Ea"Hdh~8",g.Ea"K4k",-0x405a)]=i elseif x>1 then x=g.Sa[0x6c81]or g:Wa(0x49,0x6c81)_(u,p)else d,e,x,t=d.GetService,d,g.Sa[0x249c]or g:Ua(0x26,0b10,0x249c),g.Sa[0x6cd7]or g:Ta(g.Ea"obkiD*~GR",g.Ea"v7X-",0x6cd7)end elseif x>0x37 then x,_,i=g.Sa[0x5f6f]or g:Ua(0xc5,1,0x5f6f),q,q.TextInput elseif x<0b110110 then t=t(h,m)t={[0b11]=1,[1]=t}t[0b10]=t h=k[0b10][k[0b11]][g.Sa[0x3b4b]or g:Ta(g.Ea"Y4ESS5Owpdq#0K",g.Ea"eBI2SB>",0x3b4b)]h={[0b11]=1,[1]=h}h[0b10]=h w=g._[g.Sa[0x6116]or g:Ta(g.Ea"-dZ9E+C?z{%m",g.Ea"V^B4z",0x6116)]m=w[g.Sa[-0x6018]or g:Ta(g.Ea"c2p4!LA^m@0un)?Q~",g.Ea"(<FamAvF",-0x6018)]m={[0b11]=1,[1]=m}m[0b10]=m x,w=g.Sa[0x69e5]or g:Ua(0b110111,0b11,0x69e5),{[0b11]=1,[1]=w}w[0b10]=w w[0b10][w[0b11]]=g:n()a={[0b11]=1,[1]=a}a[0b10]=a a[0b10][a[0b11]]=g:m{v,k,m,d,e,h,t,c}elseif x>0b110110 then k=k()c=k[g.Sa[0x2e53]or g:Ta(g.Ea"8!jz4",g.Ea"KvV",0x2e53)]x=c and(g.Sa[0x6aba]or g:Ua(0b1001,0b110,0x6aba))or 0xdf7/x else c={[0b11]=1,[1]=c}c[0b10]=c d,k=g.Sa[0x6958]or g:Ta(g.Ea"W_hVkaJoe",g.Ea"$Q3p",0x6958),g._[g.Sa[0x670e]or g:Ta(g.Ea"GW<CB",g.Ea"omB",0x670e)]v,x,k=k,0b10100001-x,k.GetService end elseif x>0x5b then if x>0x5f then x=0b10111011-x _(u,p)elseif x>0x5c then x,p=g.Sa[-0xc26]or g:Wa(0b10110011,-0xc26),g.Sa[0xef0]or g:Ta(g.Ea"_bp9w)u)(vNvS&jKbwXJ`12gtEg3$=riLm(t}y9qk(CPO`bG",g.Ea"Xw#Kw^!*=(U&3h$?Z~WBIY_V",0xef0)u[g.Sa[-0x6b5a]or g:Ta(g.Ea"B0df;",g.Ea"TXp",-0x6b5a)]=p f=c[0b10][c[0b11]][g.Sa[-0x1556]or g:Ta(g.Ea"wb6vsga",g.Ea"x#0",-0x1556)]p=f[g.Sa[-0x5c16]or g:Ta(g.Ea"1IbdQIyUWHuOk",g.Ea"RKPK+LI",-0x5c16)]u[g.Sa[0x4601]or g:Ta(g.Ea"3rZwPIs",g.Ea"B}f",0x4601)]=p _,i=q,q.Banner else i,j,q=g.Sa[-0x615e]or g:Ta(g.Ea"6flgdD*%EVCYiS<0hj",g.Ea")=qBY*kx4",-0x615e),c[0b10][c[0b11]][g.Sa[-0x6563]or g:Ta(g.Ea"KQ*5WGll",g.Ea"@my#",-0x6563)],{}q[g.Sa[0x3b4c]or g:Ta(g.Ea"#W3YH^Z",g.Ea"S&;",0x3b4c)]=i x,i=0x80-x,g.Sa[-0x3e9a]or g:Ta(g.Ea"g&CydGC^sY8L;CfS#FB",g.Ea"Iv8QY{anr",-0x3e9a)q[g.Sa[-0x8cd]or g:Ta(g.Ea"|8qYI#d0wl",g.Ea"eq9Ev",-0x8cd)]=i _=g._[g.Sa[0x238d]or g:Ta(g.Ea"P787(DF",g.Ea"Pa6",0x238d)]u,_,i=0b100110110,0x17c,_[g.Sa[-0x4610]or g:Ta(g.Ea"{y|3d*#1>o{o?",g.Ea"mzXItm;",-0x4610)]end elseif x<0b1001100 then if x>0b1000001 then f,p=g.Sa[-0x3766]or g:Ta(g.Ea"ua=M$dqJsy-~kdurv",g.Ea"3R_LU+3W",-0x3766),{}p[g.Sa[-0x6b5a]or g:Ta(g.Ea"&yM4t",g.Ea">ze",-0x6b5a)]=f f=g:p{w,c}x,p[g.Sa[-0x4789]or g:Ta(g.Ea"1zCG0URxm",g.Ea"I5$c",-0x4789)]=g.Sa[0x4a47]or g:Va(0,0,0b1100000,0x4a47),f u,_=q,q.Button else k,c,d=g._[g.Sa[0x670e]or g:Ta(g.Ea"Vv1;v",g.Ea">je",0x670e)],g._[g.Sa[0x2a60]or g:Ta(g.Ea"rbmPN>b_cw@cs",g.Ea"nV#Y($^",0x2a60)],g.Sa[0x31cd]or g:Ta(g.Ea"&lyH5PlM6aH=S*+!Y}#LyIqjoDXfFKONP&949pJ5038Wg%7&dInP{()H2lN25Qxtuu+O?ni_#|)mka",g.Ea"ZQ^(ds`4e(;NDEG<v-55jYg$_8vI53{<%C`GHs^",0x31cd)k,x,v=k.HttpGet,0b10100011-x,k end elseif x<0x50 then d=d(e,t)d={[0b11]=1,[1]=d}d[0b10]=d e,h=g._[g.Sa[0x670e]or g:Ta(g.Ea"+Y`|j",g.Ea"a=Z",0x670e)],g.Sa[0x1b72]or g:Ta(g.Ea"CtskDD+A^N27jQC6a@7W",g.Ea"cb08p;>9d-",0x1b72)e,x,t=e.GetService,g.Sa[0b1001010]or g:Ua(1,0x8b,0b1001010),e elseif x<=0b1010000 then j(q)j=g.Sa[-0x4e4a]or g:Ta(g.Ea"<xlBP",g.Ea"cij",-0x4e4a)x=l[0b10][l[0b11]]==j and x+0x17 or 0b10101100-x else return end elseif x>=0x9b then if x<0xc5 then if x<=0xa6 then if x>0xa5 then k,o,x,b=g._[g.Sa[0x4351]or g:Ta(g.Ea">mmN@A>{f",g.Ea"ibRY",0x4351)],0b10101101,g.Sa[0x5746]or g:Ua(1,0b110111,0x5746),0b1100010 elseif x>0x9b then l=""x,l=0x3390/x,{[0b11]=1,[1]=l}l[0b10]=l j,q=g._[g.Sa[0x18bf]or g:Ta(g.Ea"QSLzDO#",g.Ea"jUf",0x18bf)],g:l{l}else q=q(i,_)x,u=g.Sa[0x626e]or g:Va(0b1110,1,0b1010001,0x626e),{}end else x=0x2941/x i(_,u)p,u=g.Sa[-0x3a44]or g:Ta(g.Ea"QFt$kikx+@qH$#?&y(40{qH&",g.Ea"!P6AH`0ra56a",-0x3a44),{}u[g.Sa[0x1518]or g:Ta(g.Ea"6h~DuLM%jBH9|H",g.Ea"Cs8yjL;",0x1518)]=p p=""u[g.Sa[0x2d40]or g:Ta(g.Ea"`X8O&50}a",g.Ea"`+B|",0x2d40)]=p end elseif x<=0b11101001 then if x<=0b11011100 then if x>0b11000101 then x=g.Sa[-0x7e68]or g:Ua(0x28,1,-0x7e68)else i=i(_,u)i={[0b11]=1,[1]=i}x,i[0b10]=x+-0xa4,i p,f={},g.Sa[-0x528e]or g:Ta(g.Ea"Hg75*>oFQ5DEj",g.Ea"qHSn8Wd",-0x528e)p[g.Sa[-0x6b5a]or g:Ta(g.Ea"CQAxh",g.Ea"E^+",-0x6b5a)]=f f=true p[g.Sa[-0x4efd]or g:Ta(g.Ea"0^brQ(gg",g.Ea"alAt",-0x4efd)]=f f=g:o{a,c,i,j}p[g.Sa[-0x4789]or g:Ta(g.Ea"WeCAW58*)",g.Ea"f@Uf",-0x4789)]=f u,_=q,q.Button end else u=g._[g.Sa[-0x17f6]or g:Ta(g.Ea"eLzh^",g.Ea"E;s",-0x17f6)]_=u[g.Sa[-0x39d1]or g:Ta(g.Ea"i&3M4TfU_",g.Ea"+BCo",-0x39d1)]i=_[g.Sa[-0x2535]or g:Ta(g.Ea"o=F<SAD>7R${z",g.Ea"Ypi`B%m",-0x2535)]x,q[g.Sa[0x24b5]or g:Ta(g.Ea"oZN4Cq}D@vu>",g.Ea"9|*I^",0x24b5)]=g.Sa[0x1ac8]or g:Ua(1,0x7c,0x1ac8),i end else v=v(d,e)v={[0b11]=1,[1]=v}v[0b10]=v x,d=g.Sa[0x179c]or g:Ua(1,1,0x179c),g._[g.Sa[0x670e]or g:Ta(g.Ea"mGPhT",g.Ea"kn#",0x670e)]end elseif x>0x7c then if x<0b1111111 then c=c()x=b<o and 0x1a5e/x or x+0x6c elseif x<=0x7f then x,c=0x3e03/x,c(g.i(k))else e=e(t,h)e={[0b11]=1,[1]=e}e[0b10]=e m,x,t=g.Sa[-0x5c85]or g:Ta(g.Ea"Ic?yX4HRqQfISo",g.Ea"Ug?w>aR",-0x5c85),0b101100111-x,g._[g.Sa[0x670e]or g:Ta(g.Ea"bpL+)",g.Ea"o)Z",0x670e)]t,h=t.GetService,t end elseif x>0x67 then if x<=0x6b then k=k(v,d)k={[0b11]=1,[1]=k}x,k[0b10]=g.Sa[0x5055]or g:Ua(1,0xff,0x5055),k e,v=g.Sa[-0x26ee]or g:Ta(g.Ea"mVMCkj<$Z+!;S",g.Ea">!7{}!~",-0x26ee),g._[g.Sa[0x670e]or g:Ta(g.Ea"E>a{`",g.Ea"Gf4",0x670e)]v,d=v.GetService,v else x,j=x+0x1f,j(q)j={[0b11]=1,[1]=j}j[0b10]=j u,_=g.Sa[-0x4983]or g:Ta(g.Ea"(uLeL^$(<>%|G@9_W",g.Ea"c9UGL;Di",-0x4983),{}_[g.Sa[0x3b4c]or g:Ta(g.Ea"0r?^PFa",g.Ea"kW~",0x3b4c)]=u q,i=j[0b10][j[0b11]].Card,j[0b10][j[0b11]]end elseif x<=0b1100011 then if x<=0b1100010 then x,k=g.Sa[-0xe88]or g:Va(0,0x58,0x7f,-0xe88),g.h(k(v,d))else x=0b10111110-x j()end else x,j=g.Sa[-0x381e]or g:Ua(1,0x63,-0x381e),a[0b10][a[0b11]]end until false end end,function(g,i)return function(c,_)local b,d,e,f,j j=g.Ya[0x2b17]or g:hb(0b10000000,0x3c0cc9dc,0x3c0cc917,0x2b17)repeat if j<0b10100110 then if j<=0b1010100 then if j>=0x2c then if j<=0x3e then if j>0b101100 then j=b and(g.Sa[-0x1661]or g:Ua(0b100,0x3b,-0x1661))or(g.Ya[0x127d]or g:jb(1,0b11100110,0x127d))else j,d=0x11b-j,_[g.Ya[0xeac]or g:_b(g.Ea"OLlG",g.Ea"0{",0xeac)]b=not d end else b=false return b end elseif j>0b1101 then d,e=c[g.kb[-0x6a1e]or g:lb(g.Ea">XF}>",g.Ea"zVr",-0x6a1e)],nil j,b=j+0x95,d~=e else j=b and(g.Ya[0x5164]or g:ab(2777711455,2777711259,0x5164))or(g.Ya[-0x1223]or g:bb(0x6a66,-0x1223))end elseif j>=0x80 then if j>0x80 then d=_[g.kb[0x1aaf]or g:lb(g.Ea"M|xr",g.Ea"4*",0x1aaf)]b,d=d[g.cb[-0x20c3]or g:fb(g.Ea"e&o(t^~V",g.Ea"Hi54",-0x20c3)],0 j=b<=d and(g.kb[-0x7607]or g:nb(1,2766262995,2766247440,-0x7607))or(g.cb[0x6d13]or g:ib(0x2171,0b110010,0x6f,0x6d13))else j,d,f=g.Ya[-0x21f]or g:ab(0x4123fb4,0x4123fa7,-0x21f),c[g.cb[-0x10e9]or g:fb(g.Ea"*@o<n",g.Ea"jpG",-0x10e9)],i[0b10][0b10][i[0b10][0b11]]e=f[g.kb[-0x6a1e]or g:lb(g.Ea"K3EG-",g.Ea"YCQ",-0x6a1e)]b=d==e end else b=true return b end elseif j<=0xc5 then if j<0xb6 then if j<=0xa6 then j=b and(g.kb[-0x2f46]or g:mb(0x80,-0x2f46))or(g.kb[-0x6de6]or g:ob(4293380899,0x1861d2,-0x6de6))else b=false return b end elseif j<=0b11000100 then if j>0xb6 then b=false return b else d=_[g.Sa[0x2d0e]or g:Ta(g.Ea"nT)%Z",g.Ea"<k|",0x2d0e)]j,b=g.cb[-0x4c17]or g:ib(0x2193,0b100010,0b1100,-0x4c17),not d end else b=not _ j=b and(g.Sa[0x4165]or g:Xa(2705266685,0x40c0082a,0b10110,0x4165))or(g.cb[0x6ba2]or g:ib(0x2123,0b10010,0x24,0x6ba2))end elseif j<0xef then if j<=0xe6 then d=_[g.kb[0x7147]or g:lb(g.Ea"6YwtU",g.Ea"L7x",0x7147)]j,b=0x1d2-j,not d else j=b and(g.Ya[-0x1ef6]or g:ab(0x1ec945a4,0x1ec944b5,-0x1ef6))or 0b100011000-j end elseif j>0xef then d=i[1][0b10][i[1][0b11]]b=d[g.kb[0x5b07]or g:lb(g.Ea"!d~73)l=FH{Q",g.Ea"mOH<0",0x5b07)]j=b and(g.kb[0x7227]or g:ob(0x67bd7119,0x100055b6,0x7227))or(g.kb[0x4a77]or g:ob(0x60025270,2432202089,0x4a77))else j=b and(g.Sa[-0x1459]or g:Va(0,0x14,0b1000000,-0x1459))or 0x194-j end until false end end,function(e,f)return function()local _,a,c a=e.kb[0x61a6]or e:ob(0x4082dc70,0x3495b37,0x61a6)repeat if a<=0xcd then if a>0b101000 then c(_)c,a,_=f[1][0b10][f[1][0b11]],e.kb[0x551b]or e:nb(0x2e5563,1,0x2e113c,0x551b),f[0b10][0b10][f[0b10][0b11]]else c(_)return end else _=e._[e.Ya[-0x206]or e:_b(e.Ea"Eo~}i",e.Ea"Squ",-0x206)]a,c,_=e.Sa[0x2f96]or e:Va(0b1001100,0b10001101,0b11001101,0x2f96),_[e.kb[-0x659a]or e:lb(e.Ea"i=dUY",e.Ea"{J{",-0x659a)],0.1 end until false end end,function(e,f)return function(c)local a,_ a=e.cb[-0x40c0]or e:eb(3754249951,0x202211de,-0x40c0)while true do if a>=0xde then a,_=e.cb[0x65b]or e:eb(0x1335877e,3359770714,0x65b),f[1][0b10][f[1][0b11]]_[e.kb[0x5b07]or e:lb(e.Ea"<1(5L^go^f+y",e.Ea"w^#dO",0x5b07)]=c _=f[0b10][0b10][f[0b10][0b11]]else _()return end end end end,function(a,b,c,d,e)a.cb[e]=a.a(c+d,4294967295)+(a.a(a.d(a.a(a.c(b,0x21a1),0xffff)),a.a(d,0xffff))*a.a(a.d(a.a(0xffff,d)),a.a(0xffff,a.c(b,0x21a1)))+a.b(a.a(d,0xffff),a.a(0xffff,a.c(b,0x21a1)))*a.a(a.a(d,0xffff),a.a(a.c(b,0x21a1),0xffff))-a.a(a.c(b,0x21a1),0xffff)*a.a(0xffff,d))+-a.d(a.d(a.a(d+c,4294967295)))+a.d(a.a(a.d(a.a(4294967295,d+c)),a.d(a.c(b,0x21a1))))return a.cb[e]end,function(a,b,c,d)a.Ya[d]=b*0b11+(0b10*a.a(a.c(c,b),a.b(b,4294967295))+(a.a(a.d(a.a(c,0xffff)),a.a(0xffff,b))*a.a(a.a(c,0xffff),a.d(a.a(0xffff,b)))+a.a(a.a(b,0xffff),a.a(c,0xffff))*a.b(a.a(0xffff,c),a.a(b,0xffff))-a.a(b,0xffff)*a.a(0xffff,c)+a.b(a.b(c,b),b)*-0b100)+c)return a.Ya[d]end,function(g)local c,_,b,d d=string c,_,d=d.char,d.byte,bit32 b=d.bxor c={[0b11]=1,[1]=c}c[0b10]=c _={[0b11]=1,[1]=_}_[0b10]=_ b={[0b11]=1,[1]=b}b[0b10]=b d=g:Da{_,b,c}return d end,function(a,b,c,d)a.kb[d]=-0b10*a.d(a.a(a.c(b,0x898e),a.c(b,0x898e)))+(0b10*a.d(a.c(c,0x51cf))+-a.b(a.c(4294967295,4294967295),a.a(4294967295,a.c(b,0x898e))))+a.b(a.c(c,0x51cf),a.c(c,0x51cf))*0b10+-a.c(b,0x898e)+(a.a(a.a(a.c(c,0x51cf),0xffff),a.d(a.a(a.c(b,0x898e),0xffff)))*a.a(a.a(0xffff,a.c(b,0x898e)),a.d(a.a(a.c(c,0x51cf),0xffff)))+a.a(a.a(a.c(b,0x898e),0xffff),a.a(0xffff,a.c(c,0x51cf)))*a.b(a.a(a.c(c,0x51cf),0xffff),a.a(a.c(b,0x898e),0xffff))-a.a(a.c(b,0x898e),0xffff)*a.a(a.c(c,0x51cf),0xffff))+a.d(a.b(a.d(a.c(c,0x51cf)),a.d(a.c(b,0x898e))))return a.kb[d]end,function(g,i)return function(c)local d,b,k,f,j,e,l,h,_ j=g.Sa[-0x43da]or g:Xa(3730132644,0x21208188,0b1000,-0x43da)repeat if j<=0b1100011 then if j>0x42 then if j<0b1001011 then _,j,l,h=g.Sa[0x5150]or g:Ta(g.Ea"5UOl<0;+9h",g.Ea"5+BP_",0x5150),0x56-j,f,f.IsA elseif j>0b1001011 then k,d=c[g.Sa[-0x7070]or g:Ta(g.Ea"p0E|)&)31byAu7*-N3#",g.Ea"rMarSX4Tp",-0x7070)],g:wa{i[1]}j,b,k=0b100000001-j,k,k.Connect else return end elseif j>0x2a then if j<=0x3f then j,b=g.Sa[-0x1661]or g:Xa(2336720499,0x643018e0,0b10101100,-0x1661),g.h(b(d))else e,f=k(b,d)d=e j=d==nil and(g.Sa[-0x381e]or g:Xa(0x5f27e9f1,2689603143,0x22,-0x381e))or(g.Sa[-0x19bf]or g:Wa(0x45,-0x19bf))end elseif j<=0x15 then if j>0x11 then j=0xd5-j b(d,e)b=k else h=h(l,_)j=h and(g.Sa[-0x7f0e]or g:Wa(0xe1,-0x7f0e))or j+0b110001 end else j=0b1101100-j h(l,_)end elseif j<=0xc0 then if j>=0b10011110 then if j>0b10011110 then return else k=k(b,d)d=g._[g.Sa[0x5231]or g:Ta(g.Ea"q6V}Jvj",g.Ea"XVw",0x5231)]j,b,e,d=0b10110011-j,d[g.Sa[-0x106c]or g:Ta(g.Ea"RqHfa_cH",g.Ea"M}<5",-0x106c)],k,i[0b10][0b10][i[0b10][0b11]]end elseif j>0x80 then b={}k=b i[1][0b10][i[1][0b11]],k=k,not c j=k and(g.Sa[0x602e]or g:Xa(0x191df02f,3336701129,0x4a,0x602e))or(g.Sa[-0x2779]or g:Va(0,0,0x80,-0x2779))else j,b,k,d=0x1f80/j,c.GetDescendants,g._[g.Sa[0x7288]or g:Ta(g.Ea"3||TiT^I",g.Ea"YcFL",0x7288)],c end elseif j>0xe1 then k,b,d=k(g.i(b))k,b,d=g.g(k,b,d)e,f=k(b,d)d=e j=d==nil and(g.Sa[-0x381e]or g:Va(0b10,0b100010,0b1000001,-0x381e))or(g.Sa[-0x19bf]or g:Va(0,0b100,0b1000001,-0x19bf))else j,l=g.Sa[-0x354f]or g:Xa(0x3941a736,3292397730,0x28,-0x354f),g._[g.Sa[0x5231]or g:Ta(g.Ea")JMWf#Q",g.Ea"CZG",0x5231)]h,l,_=l[g.Sa[-0x106c]or g:Ta(g.Ea"0_jc;^+^",g.Ea"J%?)",-0x106c)],i[1][0b10][i[1][0b11]],f end until false end end,function(e,f)return function()local _,c,a a=e.Sa[-0x172d]or e:Xa(3870056691,0x10538431,0x51,-0x172d)repeat if a<=0b1111111 then if a<=0x71 then _=e._[e.Sa[0x6202]or e:Ta(e.Ea"1k(fA",e.Ea"vTy",0x6202)]a,_,c=e.Sa[0x6153]or e:Xa(4162630407,0x741489a,0x82,0x6153),0.1,_[e.Sa[0x4432]or e:Ta(e.Ea"C4W0=",e.Ea"9#Q",0x4432)]else c(_)return end else a=a+-0b11 c(_)_,c=f[0b10][0b10][f[0b10][0b11]],f[1][0b10][f[1][0b11]]end until false end end,function(g,f)return function()local a,_,b,c a=g.Sa[0x4267]or g:Va(0,0x40,0x12,0x4267)while true do if a>0b1100111 then if a>=0x8c then if a>0xc8 then c=c(_)_=g.Sa[-0x4e4a]or g:Ta(g.Ea"$BfI2",g.Ea"wEq",-0x4e4a)a=c==_ and 0x13e-a or 0x3930/a elseif a<=0x8c then return else a=a+-0x3c c(_)end elseif a>0x77 then c(_)_=f[0b10][0b10][f[0b10][0b11]]c,b,_=_[g.Sa[-0x14d5]or g:Ta(g.Ea"UZl`@t=#",g.Ea"q{|Q",-0x14d5)],g.Sa[-0x64c1]or g:Ta(g.Ea"kn(p0i;|`8U<{g>wE",g.Ea"{O)Z7htU",-0x64c1),{}_[g.Sa[0x3b4c]or g:Ta(g.Ea"cy3s0Nd",g.Ea"2P^",0x3b4c)]=b b=g.Sa[0x4cba]or g:Ta(g.Ea"_}472dW=NJ0#Vdr5mj^C(=p~^juzb!QN?2(TM+",g.Ea"KXot$u{dO|Ht7tHRkE`",0x4cba)_[g.Sa[-0x6b5a]or g:Ta(g.Ea"#)0aP",g.Ea"<dO",-0x6b5a)]=b b=g.Sa[-0x2a4d]or g:Ta(g.Ea"`DS3rc5vA",g.Ea"0~4w",-0x2a4d)a,_[g.Sa[0x6b46]or g:Ta(g.Ea"u}hU#",g.Ea"GUW",0x6b46)]=g.Sa[0x1d48]or g:Xa(3275028450,0x20810053,0x47,0x1d48),b else a=g.Sa[-0x4a91]or g:Xa(0x1c7942dd,3246828706,0b1100,-0x4a91)c()end elseif a<0b1001110 then if a>=0x3d then if a<=0b111101 then a,_=0x105-a,f[0b10][0b10][f[0b10][0b11]]c,b,_=_[g.Sa[-0x14d5]or g:Ta(g.Ea"qc66ECc6",g.Ea"!a(f",-0x14d5)],g.Sa[-0x5bbd]or g:Ta(g.Ea"APy=AL)$?qEDTxA1p",g.Ea"s4!wlZD9",-0x5bbd),{}_[g.Sa[0x3b4c]or g:Ta(g.Ea"B*6s46#",g.Ea"sBi",0x3b4c)]=b b=g.Sa[-0x61b5]or g:Ta(g.Ea";r19ePKNyey7bYw3piGa>qWJ{",g.Ea"k<lQT?;=)in5X",-0x61b5)_[g.Sa[-0x6b5a]or g:Ta(g.Ea"d*N5`",g.Ea"gf9",-0x6b5a)]=b b=g.Sa[0x10c1]or g:Ta(g.Ea"y}J{hzYh",g.Ea"ecJf",0x10c1)_[g.Sa[0x6b46]or g:Ta(g.Ea"iSMoR",g.Ea"mfZ",0x6b46)]=b b=0b11 _[g.Sa[0x58a8]or g:Ta(g.Ea"?>auZ-zFoq",g.Ea"+e}ZZ",0x58a8)]=b else b=2.5 a,_[g.Sa[0x58a8]or g:Ta(g.Ea"ted24oQJt%",g.Ea"4c6}H",0x58a8)]=0b1110100-a,b end else c(_)a,c=0x94-a,f[0b100][0b10][f[0b100][0b11]]_,c=c,c.Destroy end elseif a>0x52 then c(_)a,c=0b11011110-a,f[1][0b10][f[1][0b11]]elseif a>0x4e then a,c=g.Sa[-0x322f]or g:Xa(0x938e4b7,0x74461118,0xf0,-0x322f),f[0b11][0b10][f[0b11][0b11]]c,_=c.GetValue,c else _,a,c=g:ya(),a+0x3b,g._[g.Sa[0x18bf]or g:Ta(g.Ea"xooIor2",g.Ea"56J",0x18bf)]end end end end,function(e,f)return function(c)local _,a a=e.cb[-0x718f]or e:db(0xad72,-0x718f)while true do if a<0xb4 then _()return else _=f[1][0b10][f[1][0b11]]_[e.Ya[-0x53c1]or e:_b(e.Ea"=5uyB+fH8$+5",e.Ea"sXQ=y",-0x53c1)]=c a,_=e.cb[0x7864]or e:gb(0b10010,1,0x7864),f[0b10][0b10][f[0b10][0b11]]end end end end,function(e,f)return function(c)local a,_ a=e.cb[0x5cdd]or e:ib(0x2121,0x1c,0b101,0x5cdd)repeat if a>0xa1 then _()return else a,_=e.kb[0x34e2]or e:pb(1,0,0b10111110,0x34e2),f[1][0b10][f[1][0b11]]_[e.Sa[-0x2d65]or e:Ta(e.Ea"1nRkr{}UnLyob&RI{",e.Ea"d#mZ!gGc",-0x2d65)]=c _=f[0b10][0b10][f[0b10][0b11]]end until false end end,function(e,f)return function(c)local a,_ a=e.Sa[-0x4bfb]or e:Ua(0xbc,1,-0x4bfb)while true do if a>=0b10111100 then a,_=e.Sa[0x374a]or e:Xa(0x4be18d0d,2483430063,0b1000,0x374a),f[1][0b10][f[1][0b11]]_[e.Sa[0x4608]or e:Ta(e.Ea"xy~l@yO`M|`<(",e.Ea"_?Jhk@c",0x4608)]=c _=f[0b10][0b10][f[0b10][0b11]]else _()return end end end end,function(a,b,c)a.Sa[c]=b return a.Sa[c]end,function(e,f)return function(c)local _,a a=e.cb[-0x1a96]or e:gb(1,0b1010011,-0x1a96)repeat if a<=0x53 then a,_=e.kb[0x5f88]or e:pb(0b10,0b10,0x2b,0x5f88),f[1][0b10][f[1][0b11]]_[e.kb[0x4df0]or e:lb(e.Ea"11BUai+(yGG9Qb5HU",e.Ea"Q&me-;u8",0x4df0)]=c _=f[0b10][0b10][f[0b10][0b11]]else _()return end until false end end,function(g)local e,_,c,d,b b=string c,_=b.char,b.gsub c={[0b11]=1,[1]=c}c[0b10]=c _={[0b11]=1,[1]=_}_[0b10]=_ e=bit32 b,d=e.rshift,e.band b={[0b11]=1,[1]=b}b[0b10]=b d={[0b11]=1,[1]=d}d[0b10]=d e=g:Fa{c,d,_,b}return e end,function(g,f)return function()local a,d,b,c,_ a=g.Sa[-0x1640]or g:Va(0b10100000,0x34,0xfd,-0x1640)repeat if a<=0b10111000 then if a>=0x1b then if a<=0b1111100 then if a>0b11011 then a=c and 0b100111011-a or(g.Sa[0x2ff]or g:Wa(0x1b,0x2ff))else return end else a,c=g.Sa[-0xf2f]or g:Va(0b10000,0b10000,0b10001,-0xf2f),g._[g.Sa[0x5ef0]or g:Ta(g.Ea"F_u{|iCO",g.Ea"Kjl~",0x5ef0)]end elseif a>0x11 then c=c(_)a=b<=d and 0x132/a or 0b10001110-a else d,b=0x7a,0x83 a=c and(g.Sa[0x43a]or g:Ua(1,0xc9,0x43a))or(g.Sa[0x1ac8]or g:Ua(0b111110,0b10,0x1ac8))end elseif a<=0xcb then if a>0b11001001 then c=c(_)a,f[1][0b10][f[1][0b11]]=0b11100110-a,c elseif a<=0xbf then _,a,c=g.Sa[0x69f1]or g:Ta(g.Ea"7$OH<fX!qz4-1XzTL",g.Ea"lKCZeP%i",0x69f1),0x9775/a,g._[g.Sa[0x332c]or g:Ta(g.Ea"ZJ+IDd6VE~",g.Ea"1C06~",0x332c)]else a,c,_=g.Sa[-0x1669]or g:Wa(0b10010,-0x1669),g._[g.Sa[0x5ef0]or g:Ta(g.Ea"F6ccj_dW",g.Ea"TboA",0x5ef0)],g.Sa[0x69f1]or g:Ta(g.Ea"3#<=59cOpD2WSvLNB",g.Ea"IAlhC-aG",0x69f1)end else c=g._[g.Sa[0x332c]or g:Ta(g.Ea"UuBT>OKF|-",g.Ea"k?{a6",0x332c)]a=c and(g.Sa[0x5200]or g:Va(0,0b100000,0b10011000,0x5200))or(g.Sa[-0xf2f]or g:Wa(0b10001,-0xf2f))end until false end end,za=function(g,k,b,...)local j,e,h,a,l,o,c,q,n,d,m,f n=0b11000100 repeat if n<=0x84 then if n<=0x63 then if n>=0b111011 then if n<0b1001000 then n=e<f and 0b11011001 or 0xcc elseif n>0x48 then n=h~=h and 0b111011 or 0xce else n=e>f and 0b11011001 or 0xb3-n end elseif n<=0 then n=h~=h and 0xd9-n or 0b11001100 else e=g.h(e(f,g.i(h)))return g.i(e)end elseif n>=0x6b then if n<=0b1101011 then n=h<=0 and 0x5116/n or 0 else n=e>f and 0b11011001 or 0b1100011 end else e=e+h n=h>0 and 0b10110000-n or 0x2b78/n end elseif n>=0b11000101 then if n<0b11001110 then if n>0xc5 then q=0x1875d q,j=0x7a4d,q*e n,l=n+-0b111,j+q a,l=l%d,1 o=a+l else n,m,a=0x5008/n,k[o],e+l o=c[a]c[m]=o end elseif n>0b11001110 then e,n,h,f=c[b],0x196e/n,g.h(...),c else n=h<=0 and 0x2f7a/n or 0b11001100 end elseif n<0xc2 then n=h>0 and 0x5490/n or 0x3f6c/n elseif n<=0xc2 then n=e<f and 0xa472/n or 0 else e,d,m,c=0,#k,1,g h,f=m,d-m n=f~=f and 0b11011001 or 0xa4 end until false end,function(g,f)return function(c)local a,_,d,b a=g.Sa[0x1957]or g:Wa(0b10110001,0x1957)while true do if a>=0xb1 then if a<=0b10110001 then _=f[0b11][0b10][f[0b11][0b11]]_[g.Sa[0x482f]or g:Ta(g.Ea"BvUm5Q85J",g.Ea"R6St",0x482f)]=c _,d=f[0b10][0b10][f[0b10][0b11]],c _,a,b=_.SetActiveLED,g.Sa[-0x32f8]or g:Xa(0x406cb5d8,0x381142ec,0b10010001,-0x32f8),_ else a=a+-0b1100110 _(b,d)_=f[1][0b10][f[1][0b11]]end else _()return end end end end,function(a,b,c,d)a.Sa[d]=a.Ca(b,c)return a.Sa[d]end,bit32.band,function(e,d)return function()local a,_,c a=e.Sa[0x1b76]or e:Wa(0x85,0x1b76)while true do if a>0b10000101 then c(_)return else a,c=e.Sa[0x3f05]or e:Va(0,0,0b10010010,0x3f05),d[1][0b10][d[1][0b11]]c,_=c.Disconnect,c end end end end,(function()local q,i,s=type,getmetatable,pairs return function(u,v,w)if q(u)~="function"then local p=i(u)if p~=nil and p.__iter~=nil then return p.__iter(u)elseif(p and p.__call)==nil and q(u)=="table"then return s(u)end end return u,v,w end end)(),function(e,f)return function(c)local _,a a=e.Ya[-0x3ffd]or e:bb(0x6ab9,-0x3ffd)repeat if a<0b10100001 then _()return else _=f[1][0b10][f[1][0b11]]a,_[e.Ya[0x59a9]or e:_b(e.Ea"aXc!LY&9r=Q2",e.Ea"B2-1?",0x59a9)]=e.Ya[-0x9e5]or e:jb(1,0b10010010,-0x9e5),c _=f[0b10][0b10][f[0b10][0b11]]end until false end end,function(a,b,c,d,e)a.Ya[e]=c+(a.a(a.a(d,0xffff),a.a(0xffff,d))*a.b(a.a(0xffff,d),a.a(d,0xffff))+a.a(a.d(a.a(0xffff,d)),a.a(0xffff,d))*a.a(a.d(a.a(0xffff,d)),a.a(0xffff,d))-a.a(d,0xffff)*a.a(d,0xffff)+(-a.d(a.a(c-d,4294967295))+a.b(a.c(c,c),a.c(c,4294967295))+-a.a(a.b(a.a(4294967295,c-d),a.a(4294967295,c-d)),4294967295))+a.d(a.a(a.d(b),a.d(a.a(4294967295,c-d)))))return a.Ya[e]end,function(a,b,c)a.Ya[c]=a.c(b,0x6a18)return a.Ya[c]end,function(e,f)return function()local a,_,c a=e.kb[0x7b42]or e:ob(0xf399271,0x700291bc,0x7b42)while true do if a<0b11101000 then if a>=0xd3 then if a>0b11010011 then a,_=e.kb[-0x7766]or e:mb(0xf0,-0x7766),f[0b10][0b10][f[0b10][0b11]]else a,_=0xbf38/a,e._[e.kb[0xf9e]or e:lb(e.Ea"!5dG`3sL",e.Ea"rhYp",0xf9e)]end else _,c=e._[e.Ya[0x3790]or e:_b(e.Ea"<HO(V)4~",e.Ea"gr=(",0x3790)],f[1][0b10][f[1][0b11]]a=_ and(e.cb[0x3de5]or e:eb(0xa7843db,3045133523,0x3de5))or(e.kb[-0x2e8f]or e:pb(0xa3,0b1011100,1,-0x2e8f))end elseif a<0b11110000 then a,_=e.kb[-0x2e8f]or e:mb(0b11111111,-0x2e8f),_()elseif a>0b11110000 then a=_ and(e.Sa[-0x322f]or e:Wa(0b11110000,-0x322f))or 0xd629/a else c[e.kb[0x382]or e:lb(e.Ea"SU8DoH;(",e.Ea"2wD3",0x382)]=_ return end end end end,function(e,f)return function(c)local _,a a=e.Ya[-0x749c]or e:ab(3200237588,3200237361,-0x749c)while true do if a<0xe3 then _()return else a,_=e.cb[0x462]or e:db(0xad1f,0x462),f[1][0b10][f[1][0b11]]_[e.Sa[0x6b25]or e:Ta(e.Ea"Fs^M9sD1",e.Ea"4#9o",0x6b25)]=c _=f[0b10][0b10][f[0b10][0b11]]end end end end}):za({"qa","Ea","ab","Ga","x","E","t","nb","Y","m","g","ga","k","X","Ua","_a","R","p","Fa","Xa","l","Ca","Va","mb","n","F","s","cb","ta","ja","ra","da","O","pb","ea","ka","ba","ca","J","z","ob","r","q","G","d","A","oa","C","hb","I","va","u","H","lb","Sa","kb","fb","V","Ta","L","N","gb","W","ha","pa","S","B","bb","Wa","aa","K","Q","w","P","b","wa","Ya","a","y","M","ma","ia","Da","v","ya","D","na","fa","ib","ua","jb","_b","c","sa","la","Ba","xa","o","T","U","qb","eb","Aa","_","db"},"qb",...)
+local ONYX_URL = "https://raw.githubusercontent.com/Resxffer/7rqxy/main/onyx.lua"
+local ONYX_CACHE = "7rqxy_OnyxCache_v32.lua"
+local ConfigFileName = "7rqxy_Config_V35.json"
+
+local ValidKey = "8848"
+local KeyFileName = "7rqxy_Key.txt"
+local KeyLink = "https://links.lootlabs.gg/s?zEdGMBQ2"
+local KEY_API_URL = ""
+
+local function HttpGet(url)
+	local res = request({ Url = url, Method = "GET" })
+	if res and res.StatusCode == 200 and type(res.Body) == "string" then
+		return res.Body
+	end
+	return nil
+end
+
+local function CopyToClipboard(text)
+	if setclipboard then
+		return pcall(setclipboard, text)
+	elseif toclipboard then
+		return pcall(toclipboard, text)
+	elseif syn and syn.write_clipboard then
+		return pcall(syn.write_clipboard, text)
+	end
+	return false
+end
+
+local function VerifyKey(inputKey)
+	inputKey = tostring(inputKey or ""):gsub("^%s*(.-)%s*$", "%1")
+	if inputKey == "" then return false, "Key cannot be empty." end
+
+	if KEY_API_URL ~= "" then
+		local hwid = "Unknown"
+		pcall(function() hwid = game:GetService("RbxAnalyticsService"):GetClientId() end)
+		local url = string.format(KEY_API_URL, HttpService:UrlEncode(inputKey), HttpService:UrlEncode(hwid))
+		local ok, res = pcall(request, { Url = url, Method = "GET" })
+		if ok and res and res.StatusCode == 200 then
+			local jOk, body = pcall(HttpService.JSONDecode, HttpService, res.Body)
+			if jOk and type(body) == "table" and body.valid == true then
+				return true, "Verified"
+			end
+			return false, (jOk and type(body) == "table" and body.message) or "Invalid or expired key."
+		end
+		return false, "Key server unreachable."
+	end
+
+	if inputKey == ValidKey then
+		return true, "Verified"
+	end
+	return false, "Invalid key entered."
+end
+
+local function CreateAlienLogo(parent, size, bgColor, pulse)
+	size = size or 28
+	bgColor = bgColor or Color3.fromRGB(25, 28, 36)
+	if pulse == nil then pulse = true end
+
+	local white = Color3.fromRGB(255, 255, 255)
+	local baseZ = (parent and parent:IsA("GuiObject") and parent.ZIndex) or 1
+	local wrap = Instance.new("Frame")
+	wrap.Name = "AlienLogo"
+	wrap.Size = UDim2.fromOffset(size, size)
+	wrap.BackgroundTransparency = 1
+	wrap.ZIndex = baseZ + 1
+	wrap.Parent = parent
+
+	local glowLayers = {}
+
+	local function addLayer(parentObj, sz, pos, rot, col, trans, z)
+		local f = Instance.new("Frame", parentObj)
+		f.AnchorPoint = Vector2.new(0.5, 0.5)
+		f.Position = pos or UDim2.fromScale(0.5, 0.5)
+		f.Size = sz
+		f.Rotation = rot or 0
+		f.BackgroundColor3 = col
+		f.BackgroundTransparency = trans
+		f.BorderSizePixel = 0
+		f.ZIndex = z
+		Instance.new("UICorner", f).CornerRadius = UDim.new(0.5, 0)
+		return f
+	end
+
+	for _, g in ipairs({
+		{ pad = 12, trans = 0.94 },
+		{ pad = 8,  trans = 0.88 },
+		{ pad = 5,  trans = 0.80 },
+		{ pad = 2,  trans = 0.68 }
+	}) do
+		local f = addLayer(wrap, UDim2.new(0.78, g.pad, 0.92, g.pad), nil, 0, white, g.trans, baseZ + 1)
+		table.insert(glowLayers, { obj = f, base = g.trans })
+	end
+
+	local strokePx = math.max(1.8, size * 0.085)
+	local headOuter = addLayer(wrap, UDim2.fromScale(0.78, 0.92), nil, 0, white, 0, baseZ + 2)
+	addLayer(headOuter, UDim2.new(1, -strokePx * 2, 1, -strokePx * 2), nil, 0, bgColor, 0, baseZ + 3)
+
+	local eyeStroke = math.max(1.4, size * 0.065)
+	local function makeEye(posX, rot)
+		local pos = UDim2.fromScale(posX, 0.46)
+		for _, g in ipairs({ { pad = 5, trans = 0.84 }, { pad = 2, trans = 0.68 } }) do
+			local gf = addLayer(wrap, UDim2.new(0.30, g.pad, 0.19, g.pad), pos, rot, white, g.trans, baseZ + 4)
+			table.insert(glowLayers, { obj = gf, base = g.trans })
+		end
+		local eyeOuter = addLayer(wrap, UDim2.fromScale(0.30, 0.19), pos, rot, white, 0, baseZ + 5)
+		addLayer(eyeOuter, UDim2.new(1, -eyeStroke * 2, 1, -eyeStroke * 2), nil, 0, bgColor, 0, baseZ + 6)
+	end
+	makeEye(0.33, 28)
+	makeEye(0.67, -28)
+
+	local dotSize = math.max(2, math.round(size * 0.09))
+	for _, posX in ipairs({ 0.43, 0.57 }) do
+		local pos = UDim2.fromScale(posX, 0.71)
+		local ng = addLayer(wrap, UDim2.fromOffset(dotSize + 5, dotSize + 5), pos, 0, white, 0.76, baseZ + 4)
+		table.insert(glowLayers, { obj = ng, base = 0.76 })
+		addLayer(wrap, UDim2.fromOffset(dotSize, dotSize), pos, 0, white, 0, baseZ + 5)
+	end
+
+	if pulse then
+		task.spawn(function()
+			local ti = TweenInfo.new(1.2, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut)
+			while wrap and wrap.Parent do
+				for _, t in ipairs(glowLayers) do
+					TweenService:Create(t.obj, ti, { BackgroundTransparency = math.max(0.35, t.base - 0.12) }):Play()
+				end
+				task.wait(1.2)
+				if not (wrap and wrap.Parent) then break end
+				for _, t in ipairs(glowLayers) do
+					TweenService:Create(t.obj, ti, { BackgroundTransparency = math.min(0.97, t.base + 0.06) }):Play()
+				end
+				task.wait(1.2)
+			end
+		end)
+	end
+
+	return wrap
+end
+
+local function InjectTitleLogo(winObj)
+	for _, child in ipairs(winObj.Instance:GetChildren()) do
+		if child:IsA("Frame") and child.ZIndex == 1 then
+			for _, sub in ipairs(child:GetChildren()) do
+				if sub:IsA("Frame") and sub.Size == UDim2.new(1, 0, 0, 52) then
+					for _, item in ipairs(sub:GetChildren()) do
+						if item:IsA("TextLabel") and item.Position.X.Offset == 42 then
+							item.Position = UDim2.fromOffset(50, item.Position.Y.Offset)
+						elseif item:IsA("Frame") and item.Size == UDim2.fromOffset(18, 18) then
+							item.AnchorPoint = Vector2.new(1, 0.5)
+							item.Position = UDim2.new(1, -88, 0.5, 0)
+						end
+					end
+					local icon = CreateAlienLogo(sub, 26, Color3.fromRGB(30, 33, 42), true)
+					icon.AnchorPoint = Vector2.new(0, 0.5)
+					icon.Position = UDim2.new(0, 14, 0.5, 0)
+					break
+				end
+			end
+			break
+		end
+	end
+end
+
+local function CreateLoader()
+	local host = (gethui and gethui()) or CoreGui
+	local ok = pcall(function()
+		local old = host:FindFirstChild("7rqxy_Loader")
+		if old then old:Destroy() end
+	end)
+	if not ok then host = LocalPlayer:WaitForChild("PlayerGui") end
+
+	local gui = Instance.new("ScreenGui")
+	gui.Name = "7rqxy_Loader"
+	gui.ResetOnSpawn = false
+	gui.IgnoreGuiInset = true
+	gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+	gui.DisplayOrder = 10000
+	gui.Parent = host
+
+	local fontBold = Font.new("rbxasset://fonts/families/GothamSSm.json", Enum.FontWeight.Bold)
+	local fontMed = Font.new("rbxasset://fonts/families/GothamSSm.json", Enum.FontWeight.Medium)
+
+	local card = Instance.new("Frame", gui)
+	card.Size = UDim2.fromOffset(340, 126)
+	card.Position = UDim2.new(0.5, -170, 0.5, -63)
+	card.BackgroundColor3 = Color3.new(1, 1, 1)
+	card.BorderSizePixel = 0
+	Instance.new("UICorner", card).CornerRadius = UDim.new(0, 14)
+
+	local bgGrad = Instance.new("UIGradient", card)
+	bgGrad.Rotation = 135
+	bgGrad.Color = ColorSequence.new(Color3.fromRGB(32, 35, 44), Color3.fromRGB(20, 22, 28))
+
+	local stroke = Instance.new("UIStroke", card)
+	stroke.Color = Color3.new(1, 1, 1)
+	stroke.Thickness = 1.3
+	local strokeGrad = Instance.new("UIGradient", stroke)
+	strokeGrad.Rotation = 135
+	strokeGrad.Color = ColorSequence.new({
+		ColorSequenceKeypoint.new(0, Color3.fromRGB(52, 57, 72)),
+		ColorSequenceKeypoint.new(0.5, Color3.fromRGB(24, 26, 33)),
+		ColorSequenceKeypoint.new(1, Color3.fromRGB(10, 11, 15))
+	})
+
+	local loaderAlien = CreateAlienLogo(card, 30, Color3.fromRGB(29, 32, 40), true)
+	loaderAlien.Position = UDim2.fromOffset(18, 18)
+
+	local title = Instance.new("TextLabel", card)
+	title.Position = UDim2.fromOffset(58, 16)
+	title.Size = UDim2.new(1, -118, 0, 18)
+	title.BackgroundTransparency = 1
+	title.FontFace = fontBold
+	title.TextSize = 14
+	title.TextColor3 = Color3.fromRGB(240, 244, 255)
+	title.TextXAlignment = Enum.TextXAlignment.Left
+	title.Text = "7RQXY UNIVERSAL"
+
+	local statusLbl = Instance.new("TextLabel", card)
+	statusLbl.Position = UDim2.fromOffset(58, 35)
+	statusLbl.Size = UDim2.new(1, -74, 0, 16)
+	statusLbl.BackgroundTransparency = 1
+	statusLbl.FontFace = fontMed
+	statusLbl.TextSize = 11
+	statusLbl.TextColor3 = Color3.fromRGB(148, 156, 178)
+	statusLbl.TextXAlignment = Enum.TextXAlignment.Left
+	statusLbl.Text = "Initializing..."
+
+	local pctLbl = Instance.new("TextLabel", card)
+	pctLbl.Position = UDim2.new(1, -64, 0, 16)
+	pctLbl.Size = UDim2.fromOffset(48, 18)
+	pctLbl.BackgroundTransparency = 1
+	pctLbl.FontFace = fontBold
+	pctLbl.TextSize = 12
+	pctLbl.TextColor3 = Color3.fromRGB(240, 244, 255)
+	pctLbl.TextXAlignment = Enum.TextXAlignment.Right
+	pctLbl.Text = "0%"
+
+	local track = Instance.new("Frame", card)
+	track.Position = UDim2.fromOffset(16, 78)
+	track.Size = UDim2.new(1, -32, 0, 8)
+	track.BackgroundColor3 = Color3.fromRGB(13, 14, 18)
+	track.BorderSizePixel = 0
+	Instance.new("UICorner", track).CornerRadius = UDim.new(1, 0)
+
+	local fill = Instance.new("Frame", track)
+	fill.Size = UDim2.fromScale(0, 1)
+	fill.BackgroundColor3 = Color3.new(1, 1, 1)
+	fill.BorderSizePixel = 0
+	Instance.new("UICorner", fill).CornerRadius = UDim.new(1, 0)
+	local fillGrad = Instance.new("UIGradient", fill)
+	fillGrad.Color = ColorSequence.new(Color3.fromRGB(96, 165, 250), Color3.fromRGB(29, 78, 216))
+
+	local baseText = "Initializing"
+	local alive = true
+	task.spawn(function()
+		local dots = 0
+		while alive and gui.Parent do
+			dots = (dots % 3) + 1
+			statusLbl.Text = baseText .. string.rep(".", dots)
+			task.wait(0.25)
+		end
+	end)
+
+	local loader = {}
+	function loader:Set(progress, text, isError)
+		baseText = text
+		statusLbl.Text = text
+		pctLbl.Text = math.round(progress * 100) .. "%"
+		if isError then
+			alive = false
+			statusLbl.TextColor3 = Color3.fromRGB(239, 68, 68)
+		elseif progress >= 1 then
+			alive = false
+		end
+		TweenService:Create(fill, TweenInfo.new(0.2, Enum.EasingStyle.Quart, Enum.EasingDirection.Out), {
+			Size = UDim2.fromScale(math.clamp(progress, 0, 1), 1)
+		}):Play()
+	end
+
+	function loader:Close()
+		alive = false
+		TweenService:Create(card, TweenInfo.new(0.18, Enum.EasingStyle.Quart, Enum.EasingDirection.In), {
+			Position = UDim2.new(0.5, -170, 0.5, -48),
+			BackgroundTransparency = 1
+		}):Play()
+		task.wait(0.2)
+		if gui.Parent then gui:Destroy() end
+	end
+
+	return loader
+end
+
+local Loader = CreateLoader()
+Loader:Set(0.15, "Checking cached UI library")
+
+local Onyx
+if getgenv and getgenv().Onyx then
+	Onyx = getgenv().Onyx
+	Loader:Set(0.75, "Loaded Onyx from memory")
+else
+	local source
+	local usedCache = false
+
+	if isfile and readfile and isfile(ONYX_CACHE) then
+		Loader:Set(0.35, "Loading cached Onyx UI")
+		local ok, cached = pcall(readfile, ONYX_CACHE)
+		if ok and type(cached) == "string" and #cached > 500 then
+			source = cached
+			usedCache = true
+		end
+	end
+
+	if not source then
+		Loader:Set(0.30, "Downloading Onyx UI library")
+		local ok, fetched = pcall(HttpGet, ONYX_URL)
+		if not ok or type(fetched) ~= "string" or #fetched < 500 then
+			Loader:Set(0.30, "Download failed - check ONYX_URL", true)
+			task.wait(3)
+			Loader:Close()
+			return
+		end
+		source = fetched
+		if writefile then
+			pcall(writefile, ONYX_CACHE, source)
+		end
+	end
+
+	Loader:Set(0.70, "Compiling UI modules")
+	local fn, err = loadstring(source)
+	if not fn then
+		if delfile and isfile and isfile(ONYX_CACHE) then pcall(delfile, ONYX_CACHE) end
+		Loader:Set(0.70, "Compile error: " .. tostring(err), true)
+		task.wait(3)
+		Loader:Close()
+		return
+	end
+	Onyx = fn()
+
+	if usedCache and writefile then
+		task.spawn(function()
+			local ok, latest = pcall(HttpGet, ONYX_URL)
+			if ok and type(latest) == "string" and #latest > 500 and latest ~= source then
+				pcall(writefile, ONYX_CACHE, latest)
+			end
+		end)
+	end
+end
+
+local function LoadESP()
+	local function DefaultConfig()
+		return {
+			Enabled = true,
+			TeamCheck = true,
+			UseTeamColors = false,
+			BoxESP = true,
+			BoxStyle = "Corner",
+			BoxOutline = true,
+			Chams = true,
+			Skeleton = false,
+			HeadCircle = true,
+			Health = true,
+			InfoTags = { "Names", "Health", "Distance", "Tool" },
+			VisCheck = false,
+			Tracers = false,
+			TracerOrigin = "Bottom",
+			LookTracers = false,
+			ProximityLine = false,
+			DistanceFade = true,
+			NearDistance = 50,
+			LineThickness = 1.5,
+			NameSize = 13,
+			MaxDistance = 250,
+			BaseColor = Color3.fromRGB(59, 130, 246),
+			TeamColor = Color3.fromRGB(34, 211, 238),
+			VisColor = Color3.fromRGB(16, 185, 129),
+			NearColor = Color3.fromRGB(245, 158, 11),
+			Spectating = false,
+			Noclip = false,
+			NoclipKey = Enum.KeyCode.N,
+			FlyEnabled = false,
+			FlySpeed = 60,
+			FlyKey = Enum.KeyCode.F,
+			Freecam = false,
+			FreecamSpeed = 55,
+			FreecamKey = Enum.KeyCode.G,
+			SpeedEnabled = false,
+			WalkSpeed = 16,
+			InfJump = false,
+			CameraFOV = 70,
+			Fullbright = false,
+			ShowFloatBtn = true,
+			Whitelist = {},
+			MenuKey = Enum.KeyCode.RightShift
+		}
+	end
+
+	local CONFIG = DefaultConfig()
+
+	local BONE_LINKS_R15 = {
+		{"Head", "UpperTorso"}, {"UpperTorso", "LowerTorso"},
+		{"UpperTorso", "LeftUpperArm"}, {"LeftUpperArm", "LeftLowerArm"}, {"LeftLowerArm", "LeftHand"},
+		{"UpperTorso", "RightUpperArm"}, {"RightUpperArm", "RightLowerArm"}, {"RightLowerArm", "RightHand"},
+		{"LowerTorso", "LeftUpperLeg"}, {"LeftUpperLeg", "LeftLowerLeg"}, {"LeftLowerLeg", "LeftFoot"},
+		{"LowerTorso", "RightUpperLeg"}, {"RightUpperLeg", "RightLowerLeg"}, {"RightLowerLeg", "RightFoot"}
+	}
+
+	local BONE_LINKS_R6 = {
+		{"Head", "Torso"},
+		{"Torso", "Left Arm"}, {"Torso", "Right Arm"},
+		{"Torso", "Left Leg"}, {"Torso", "Right Leg"}
+	}
+
+	local BOX3D_EDGES = {
+		{1,2}, {2,3}, {3,4}, {4,1},
+		{5,6}, {6,7}, {7,8}, {8,5},
+		{1,5}, {2,6}, {3,7}, {4,8}
+	}
+
+	local NON_SAVED = { Spectating = true, FlyEnabled = true, Freecam = true }
+
+	local function SerializeColor(c)
+		return { R = math.round(c.R * 255), G = math.round(c.G * 255), B = math.round(c.B * 255) }
+	end
+
+	local function DeserializeColor(t, fallback)
+		if type(t) == "table" and t.R and t.G and t.B then
+			return Color3.fromRGB(t.R, t.G, t.B)
+		end
+		return fallback
+	end
+
+	local function SaveConfig()
+		if not writefile then return end
+		local out = {}
+		for k, v in pairs(CONFIG) do
+			if not NON_SAVED[k] then
+				if typeof(v) == "Color3" then
+					out[k] = SerializeColor(v)
+				elseif typeof(v) == "EnumItem" then
+					out[k] = v.Name
+				else
+					out[k] = v
+				end
+			end
+		end
+		pcall(writefile, ConfigFileName, HttpService:JSONEncode(out))
+	end
+
+	local function LoadConfig()
+		if not (readfile and isfile and isfile(ConfigFileName)) then return end
+		local ok, data = pcall(function() return HttpService:JSONDecode(readfile(ConfigFileName)) end)
+		if not ok or type(data) ~= "table" then return end
+		for k, v in pairs(data) do
+			if CONFIG[k] ~= nil and not NON_SAVED[k] then
+				if typeof(CONFIG[k]) == "Color3" then
+					CONFIG[k] = DeserializeColor(v, CONFIG[k])
+				elseif typeof(CONFIG[k]) == "EnumItem" then
+					if type(v) == "string" and Enum.KeyCode[v] then
+						CONFIG[k] = Enum.KeyCode[v]
+					end
+				elseif type(v) == type(CONFIG[k]) then
+					CONFIG[k] = v
+				end
+			end
+		end
+		CONFIG.MaxDistance = math.clamp(CONFIG.MaxDistance, 100, 3000)
+	end
+	LoadConfig()
+
+	local ActiveTags = {}
+	local function rebuildTagMap()
+		ActiveTags = {}
+		for _, tag in ipairs(CONFIG.InfoTags) do ActiveTags[tag] = true end
+	end
+	rebuildTagMap()
+
+	local Unloaded = false
+	local Connections = {}
+	local function TrackConn(c)
+		table.insert(Connections, c)
+		return c
+	end
+
+	local OriginalLighting = {
+		Brightness = Lighting.Brightness,
+		ClockTime = Lighting.ClockTime,
+		GlobalShadows = Lighting.GlobalShadows,
+		FogEnd = Lighting.FogEnd
+	}
+	local OriginalFOV = Camera and Camera.FieldOfView or 70
+
+	local function applyFullbright(state)
+		if state then
+			Lighting.Brightness = 2
+			Lighting.ClockTime = 14
+			Lighting.GlobalShadows = false
+			Lighting.FogEnd = 100000
+		else
+			Lighting.Brightness = OriginalLighting.Brightness
+			Lighting.ClockTime = OriginalLighting.ClockTime
+			Lighting.GlobalShadows = OriginalLighting.GlobalShadows
+			Lighting.FogEnd = OriginalLighting.FogEnd
+		end
+	end
+	if CONFIG.Fullbright then applyFullbright(true) end
+	if Camera then Camera.FieldOfView = CONFIG.CameraFOV end
+
+	local RootGui = Onyx.GetRoot()
+	local HighlightFolder = Instance.new("Folder")
+	HighlightFolder.Name = "7rqxyHighlights"
+	pcall(function() HighlightFolder.Parent = (gethui and gethui()) or CoreGui end)
+	if not HighlightFolder.Parent then HighlightFolder.Parent = RootGui end
+
+	local espStore, charCache = {}, {}
+	local SpectateTarget = nil
+	local Console, TargetDropdown, Win, FloatPill, FloatDot, FloatSub
+	local GlobalRaycastParams = RaycastParams.new()
+	GlobalRaycastParams.FilterType = Enum.RaycastFilterType.Exclude
+	GlobalRaycastParams.IgnoreWater = true
+
+	local function IsTeammate(player, cache)
+		if player == LocalPlayer then return true end
+
+		local char = (cache and cache.Char) or player.Character
+		local root = (cache and cache.Root) or (char and char:FindFirstChild("HumanoidRootPart"))
+		local head = (cache and cache.Head) or (char and char:FindFirstChild("Head"))
+
+		if root and root:FindFirstChild("TeammateLabel") then return true end
+		if head and head:FindFirstChild("TeammateLabel") then return true end
+		if char and char:FindFirstChild("TeammateLabel") then return true end
+
+		local lpTeamId = LocalPlayer:GetAttribute("TeamID")
+		if lpTeamId ~= nil and player:GetAttribute("TeamID") == lpTeamId then
+			return true
+		end
+
+		local lpTeamAttr = LocalPlayer:GetAttribute("Team")
+		if lpTeamAttr ~= nil and player:GetAttribute("Team") == lpTeamAttr then
+			return true
+		end
+
+		local lpChar = LocalPlayer.Character
+		if lpChar and char then
+			local lpCharTeamId = lpChar:GetAttribute("TeamID")
+			if lpCharTeamId ~= nil and char:GetAttribute("TeamID") == lpCharTeamId then
+				return true
+			end
+			local lpCharTeam = lpChar:GetAttribute("Team")
+			if lpCharTeam ~= nil and char:GetAttribute("Team") == lpCharTeam then
+				return true
+			end
+		end
+
+		if player.Team ~= nil and LocalPlayer.Team ~= nil and player.Team == LocalPlayer.Team then
+			return true
+		end
+
+		return false
+	end
+
+	local function getDrawing(esp, key, class, props)
+		local d = esp[key]
+		if not d then
+			d = Drawing.new(class)
+			d.Visible = false
+			if props then
+				for k, v in pairs(props) do d[k] = v end
+			end
+			esp[key] = d
+		end
+		return d
+	end
+
+	local function getPoolLine(pool, index)
+		local l = pool[index]
+		if not l then
+			l = Drawing.new("Line")
+			l.Visible = false
+			l.Thickness = CONFIG.LineThickness
+			pool[index] = l
+		end
+		return l
+	end
+
+	local function hidePool(pool)
+		for _, l in pairs(pool) do l.Visible = false end
+	end
+
+	local function createESP(player)
+		if espStore[player] then return end
+		espStore[player] = {
+			lines = {},
+			corners = {},
+			box3d = {},
+			lastVisCheck = 0,
+			lastBoundCheck = 0,
+			boundSize = Vector3.new(3.6, 5.5, 2.4),
+			boundYOffset = 0,
+			isVisible = false,
+			smoothHp = 1
+		}
+	end
+
+	local function hideAll(esp)
+		hidePool(esp.lines)
+		hidePool(esp.corners)
+		hidePool(esp.box3d)
+		if esp.boxOutline then esp.boxOutline.Visible = false end
+		if esp.box then esp.box.Visible = false end
+		if esp.tracer then esp.tracer.Visible = false end
+		if esp.lookTracer then esp.lookTracer.Visible = false end
+		if esp.proxLine then esp.proxLine.Visible = false end
+		if esp.headCircle then esp.headCircle.Visible = false end
+		if esp.nameText then esp.nameText.Visible = false end
+		if esp.healthBg then esp.healthBg.Visible = false end
+		if esp.healthFill then esp.healthFill.Visible = false end
+		if esp.chams then esp.chams.Enabled = false end
+	end
+
+	local function removeESP(player)
+		local esp = espStore[player]
+		if esp then
+			for _, l in pairs(esp.lines) do l:Remove() end
+			for _, l in pairs(esp.corners) do l:Remove() end
+			for _, l in pairs(esp.box3d) do l:Remove() end
+			for _, key in ipairs({ "boxOutline", "box", "tracer", "lookTracer", "proxLine", "headCircle", "nameText", "healthBg", "healthFill" }) do
+				if esp[key] then esp[key]:Remove() end
+			end
+			if esp.chams then esp.chams:Destroy() end
+			espStore[player] = nil
+		end
+		charCache[player] = nil
+	end
+
+	local function updateCache(player)
+		local char = player.Character
+		if not char then
+			charCache[player] = nil
+			return
+		end
+		local hum = char:FindFirstChildOfClass("Humanoid")
+		local root = char:FindFirstChild("HumanoidRootPart") or char.PrimaryPart
+		local head = char:FindFirstChild("Head")
+		local isR15 = hum and hum.RigType == Enum.HumanoidRigType.R15
+		local links = isR15 and BONE_LINKS_R15 or BONE_LINKS_R6
+		local bones = {}
+		for _, pair in ipairs(links) do
+			local p1 = char:FindFirstChild(pair[1])
+			local p2 = char:FindFirstChild(pair[2])
+			if p1 and p2 then
+				table.insert(bones, { p1, p2 })
+			end
+		end
+		charCache[player] = {
+			Char = char,
+			Root = root,
+			Head = head,
+			Hum = hum,
+			Bones = bones
+		}
+	end
+
+	local function IsValidTarget(player, cache)
+		if CONFIG.Whitelist[player.Name] then return false end
+		if not cache or not cache.Char or not cache.Root or not cache.Hum then return false end
+		if cache.Hum.Health <= 0 then return false end
+		if CONFIG.TeamCheck and IsTeammate(player, cache) then return false end
+		return true
+	end
+
+	local lpOriginalCollide = {}
+	local function refreshLPParts(char)
+		lpOriginalCollide = {}
+		if not char then return end
+		for _, p in ipairs(char:GetDescendants()) do
+			if p:IsA("BasePart") then lpOriginalCollide[p] = p.CanCollide end
+		end
+		TrackConn(char.DescendantAdded:Connect(function(p)
+			if p:IsA("BasePart") then lpOriginalCollide[p] = p.CanCollide end
+		end))
+	end
+	local function restoreLPCollision()
+		for p, orig in pairs(lpOriginalCollide) do
+			if p and p.Parent then
+				p.CanCollide = orig
+			end
+		end
+	end
+	if LocalPlayer.Character then refreshLPParts(LocalPlayer.Character) end
+	TrackConn(LocalPlayer.CharacterAdded:Connect(refreshLPParts))
+
+	local function setFlightState(enabled)
+		CONFIG.FlyEnabled = enabled
+		local char = LocalPlayer.Character
+		local hum = char and char:FindFirstChildOfClass("Humanoid")
+		local root = char and char:FindFirstChild("HumanoidRootPart")
+		if hum then hum.PlatformStand = enabled end
+		if root and not enabled then
+			root.AssemblyLinearVelocity = Vector3.zero
+			root.AssemblyAngularVelocity = Vector3.zero
+		end
+	end
+
+	local freecamCF = CFrame.new()
+	local freecamYaw, freecamPitch = 0, 0
+	local savedRootAnchored = false
+
+	local function setFreecamState(enabled)
+		CONFIG.Freecam = enabled
+		Camera = workspace.CurrentCamera
+		local char = LocalPlayer.Character
+		local root = char and char:FindFirstChild("HumanoidRootPart")
+		if enabled then
+			if Camera then
+				freecamCF = Camera.CFrame
+				local rx, ry = freecamCF:ToEulerAnglesYXZ()
+				freecamPitch, freecamYaw = rx, ry
+				Camera.CameraType = Enum.CameraType.Scriptable
+			end
+			if root then
+				savedRootAnchored = root.Anchored
+				root.Anchored = true
+			end
+		else
+			if Camera then
+				Camera.CameraType = Enum.CameraType.Custom
+				if char and char:FindFirstChildOfClass("Humanoid") then
+					Camera.CameraSubject = char:FindFirstChildOfClass("Humanoid")
+				end
+			end
+			if root then
+				root.Anchored = savedRootAnchored
+			end
+		end
+	end
+
+	TrackConn(RunService.Stepped:Connect(function()
+		if CONFIG.Noclip then
+			for p in pairs(lpOriginalCollide) do
+				if p and p.Parent and p.CanCollide then
+					p.CanCollide = false
+				end
+			end
+		end
+		if CONFIG.SpeedEnabled and not CONFIG.Freecam and LocalPlayer.Character then
+			local hum = LocalPlayer.Character:FindFirstChildOfClass("Humanoid")
+			if hum then hum.WalkSpeed = CONFIG.WalkSpeed end
+		end
+	end))
+
+	TrackConn(RunService.Heartbeat:Connect(function(dt)
+		if CONFIG.FlyEnabled and not CONFIG.Freecam then
+			local char = LocalPlayer.Character
+			local root = char and char:FindFirstChild("HumanoidRootPart")
+			local hum = char and char:FindFirstChildOfClass("Humanoid")
+			if not root or not hum or not Camera then return end
+			if not hum.PlatformStand then hum.PlatformStand = true end
+
+			local moveDir = Vector3.zero
+			local camCF = Camera.CFrame
+			if UserInputService:IsKeyDown(Enum.KeyCode.W) then moveDir += camCF.LookVector end
+			if UserInputService:IsKeyDown(Enum.KeyCode.S) then moveDir -= camCF.LookVector end
+			if UserInputService:IsKeyDown(Enum.KeyCode.D) then moveDir += camCF.RightVector end
+			if UserInputService:IsKeyDown(Enum.KeyCode.A) then moveDir -= camCF.RightVector end
+			if UserInputService:IsKeyDown(Enum.KeyCode.Space) then moveDir += Vector3.new(0, 1, 0) end
+			if UserInputService:IsKeyDown(Enum.KeyCode.LeftControl) then moveDir -= Vector3.new(0, 1, 0) end
+
+			local mult = UserInputService:IsKeyDown(Enum.KeyCode.LeftShift) and 2 or 1
+			root.AssemblyLinearVelocity = Vector3.zero
+			root.AssemblyAngularVelocity = Vector3.zero
+			if moveDir.Magnitude > 0 then
+				local nextPos = root.Position + (moveDir.Unit * CONFIG.FlySpeed * mult * dt)
+				root.CFrame = CFrame.new(nextPos, nextPos + camCF.LookVector)
+			else
+				root.CFrame = CFrame.new(root.Position, root.Position + camCF.LookVector)
+			end
+		end
+	end))
+
+	TrackConn(UserInputService.JumpRequest:Connect(function()
+		if CONFIG.InfJump and not CONFIG.Freecam and LocalPlayer.Character then
+			local hum = LocalPlayer.Character:FindFirstChildOfClass("Humanoid")
+			if hum then hum:ChangeState(Enum.HumanoidStateType.Jumping) end
+		end
+	end))
+
+	RunService:BindToRenderStep("7rqxyVision_Main", Enum.RenderPriority.Camera.Value + 1, function(dt)
+		Camera = workspace.CurrentCamera
+		if not Camera then return end
+
+		if CONFIG.Freecam then
+			Camera.CameraType = Enum.CameraType.Scriptable
+			if UserInputService:IsMouseButtonPressed(Enum.UserInputType.MouseButton2) then
+				local delta = UserInputService:GetMouseDelta()
+				freecamYaw -= delta.X * 0.004
+				freecamPitch = math.clamp(freecamPitch - delta.Y * 0.004, -1.52, 1.52)
+			end
+			local rot = CFrame.fromEulerAnglesYXZ(freecamPitch, freecamYaw, 0)
+			local move = Vector3.zero
+			if UserInputService:IsKeyDown(Enum.KeyCode.W) then move += rot.LookVector end
+			if UserInputService:IsKeyDown(Enum.KeyCode.S) then move -= rot.LookVector end
+			if UserInputService:IsKeyDown(Enum.KeyCode.D) then move += rot.RightVector end
+			if UserInputService:IsKeyDown(Enum.KeyCode.A) then move -= rot.RightVector end
+			if UserInputService:IsKeyDown(Enum.KeyCode.E) or UserInputService:IsKeyDown(Enum.KeyCode.Space) then move += Vector3.new(0, 1, 0) end
+			if UserInputService:IsKeyDown(Enum.KeyCode.Q) or UserInputService:IsKeyDown(Enum.KeyCode.LeftControl) then move -= Vector3.new(0, 1, 0) end
+			local boost = UserInputService:IsKeyDown(Enum.KeyCode.LeftShift) and 2.5 or 1
+			if move.Magnitude > 0 then
+				freecamCF = CFrame.new(freecamCF.Position + move.Unit * CONFIG.FreecamSpeed * boost * dt) * rot
+			else
+				freecamCF = CFrame.new(freecamCF.Position) * rot
+			end
+			Camera.CFrame = freecamCF
+		else
+			if CONFIG.Spectating and SpectateTarget and SpectateTarget.Character and SpectateTarget.Character:FindFirstChildOfClass("Humanoid") then
+				Camera.CameraSubject = SpectateTarget.Character:FindFirstChildOfClass("Humanoid")
+			elseif LocalPlayer.Character and LocalPlayer.Character:FindFirstChildOfClass("Humanoid") then
+				local lpHum = LocalPlayer.Character:FindFirstChildOfClass("Humanoid")
+				if Camera.CameraSubject ~= lpHum then
+					Camera.CameraSubject = lpHum
+				end
+			end
+		end
+
+		local camCFrame = Camera.CFrame
+		local camPos = camCFrame.Position
+		local viewportSize = Camera.ViewportSize
+		local tickNow = tick()
+
+		local tracerOrigin = Vector2.new(viewportSize.X / 2, viewportSize.Y)
+		if CONFIG.TracerOrigin == "Center" then
+			tracerOrigin = viewportSize / 2
+		elseif CONFIG.TracerOrigin == "Mouse" then
+			tracerOrigin = UserInputService:GetMouseLocation()
+		end
+
+		GlobalRaycastParams.FilterDescendantsInstances = { LocalPlayer.Character, Camera }
+
+		for player, esp in pairs(espStore) do
+			local cache = charCache[player]
+			if not cache or cache.Char ~= player.Character or not cache.Root or not cache.Root.Parent then
+				updateCache(player)
+				cache = charCache[player]
+			end
+
+			local valid = CONFIG.Enabled and IsValidTarget(player, cache)
+			local root = cache and cache.Root
+			local dist = root and (camPos - root.Position).Magnitude or math.huge
+			if dist > CONFIG.MaxDistance then valid = false end
+
+			if not valid then
+				hideAll(esp)
+				continue
+			end
+
+			local char, head, hum = cache.Char, cache.Head, cache.Hum
+			local rootPos, onScreen = Camera:WorldToViewportPoint(root.Position)
+			local isBehind = rootPos.Z < 0
+			local isNear = dist <= CONFIG.NearDistance
+
+			local color = CONFIG.BaseColor
+			if CONFIG.UseTeamColors then
+				if player.Team then
+					color = player.Team.TeamColor.Color
+				elseif IsTeammate(player, cache) then
+					color = CONFIG.TeamColor
+				end
+			end
+			if isNear then
+				color = CONFIG.NearColor
+			end
+
+			if CONFIG.VisCheck and onScreen and not isBehind then
+				if tickNow - esp.lastVisCheck > 0.15 then
+					esp.lastVisCheck = tickNow
+					local targetPos = (head and head.Position) or root.Position
+					local ray = workspace:Raycast(camPos, targetPos - camPos, GlobalRaycastParams)
+					esp.isVisible = (ray and ray.Instance and ray.Instance:IsDescendantOf(char)) and true or false
+				end
+				if esp.isVisible then
+					color = CONFIG.VisColor
+				end
+			end
+
+			local alpha = CONFIG.DistanceFade and math.clamp(1 - (dist / CONFIG.MaxDistance), 0.25, 1) or 1
+
+			if CONFIG.Chams then
+				if not esp.chams then
+					local h = Instance.new("Highlight")
+					h.FillTransparency = 0.55
+					h.OutlineTransparency = 0.15
+					h.Parent = HighlightFolder
+					esp.chams = h
+				end
+				esp.chams.Adornee = char
+				esp.chams.FillColor = color
+				esp.chams.OutlineColor = color
+				esp.chams.DepthMode = CONFIG.VisCheck and Enum.HighlightDepthMode.Occluded or Enum.HighlightDepthMode.AlwaysOnTop
+				esp.chams.Enabled = true
+			elseif esp.chams then
+				esp.chams.Enabled = false
+			end
+
+			if not onScreen or isBehind then
+				hideAll(esp)
+				if CONFIG.Chams and esp.chams then esp.chams.Enabled = true end
+				continue
+			end
+
+			if tickNow - esp.lastBoundCheck > 0.15 then
+				esp.lastBoundCheck = tickNow
+				local okB, bCF, bSize = pcall(char.GetBoundingBox, char)
+				if okB and bCF and bSize then
+					esp.boundSize = Vector3.new(
+						math.clamp(bSize.X, 2.0, 6.2),
+						math.clamp(bSize.Y, 2.4, 7.2),
+						math.clamp(bSize.Z, 1.5, 5.5)
+					)
+					esp.boundYOffset = math.clamp(bCF.Position.Y - root.Position.Y, -2.5, 2.5)
+				end
+			end
+
+			local halfSize = esp.boundSize * 0.5
+			local centerWorld = root.Position + Vector3.new(0, esp.boundYOffset, 0)
+			local topScreen = Camera:WorldToViewportPoint(centerWorld + Vector3.new(0, halfSize.Y, 0))
+			local botScreen = Camera:WorldToViewportPoint(centerWorld - Vector3.new(0, halfSize.Y, 0))
+
+			local boxHeight = math.max(math.abs(botScreen.Y - topScreen.Y), 12)
+			local aspect = math.clamp(esp.boundSize.X / math.max(esp.boundSize.Y, 1), 0.42, 0.85)
+			local boxWidth = math.max(boxHeight * aspect, 8)
+			local boxPos = Vector2.new(rootPos.X - boxWidth / 2, topScreen.Y)
+
+			if CONFIG.BoxESP then
+				if CONFIG.BoxStyle == "2D Full" then
+					hidePool(esp.corners)
+					hidePool(esp.box3d)
+					local box = getDrawing(esp, "box", "Square", { Filled = false })
+					box.Size = Vector2.new(boxWidth, boxHeight)
+					box.Position = boxPos
+					box.Color = color
+					box.Thickness = CONFIG.LineThickness
+					box.Transparency = alpha
+					box.Visible = true
+
+					if CONFIG.BoxOutline then
+						local out = getDrawing(esp, "boxOutline", "Square", { Filled = false, Color = Color3.new(0, 0, 0) })
+						out.Size = box.Size
+						out.Position = box.Position
+						out.Thickness = CONFIG.LineThickness + 2
+						out.Transparency = alpha * 0.85
+						out.Visible = true
+					elseif esp.boxOutline then
+						esp.boxOutline.Visible = false
+					end
+				elseif CONFIG.BoxStyle == "Corner" then
+					if esp.box then esp.box.Visible = false end
+					if esp.boxOutline then esp.boxOutline.Visible = false end
+					hidePool(esp.box3d)
+
+					local x, y, w, h = boxPos.X, boxPos.Y, boxWidth, boxHeight
+					local lw, lh = w * 0.28, h * 0.22
+					local segs = {
+						{ Vector2.new(x, y), Vector2.new(x + lw, y) },
+						{ Vector2.new(x, y), Vector2.new(x, y + lh) },
+						{ Vector2.new(x + w, y), Vector2.new(x + w - lw, y) },
+						{ Vector2.new(x + w, y), Vector2.new(x + w, y + lh) },
+						{ Vector2.new(x, y + h), Vector2.new(x + lw, y + h) },
+						{ Vector2.new(x, y + h), Vector2.new(x, y + h - lh) },
+						{ Vector2.new(x + w, y + h), Vector2.new(x + w - lw, y + h) },
+						{ Vector2.new(x + w, y + h), Vector2.new(x + w, y + h - lh) }
+					}
+					for i = 1, 8 do
+						local l = getPoolLine(esp.corners, i)
+						l.From = segs[i][1]
+						l.To = segs[i][2]
+						l.Color = color
+						l.Thickness = CONFIG.LineThickness
+						l.Transparency = alpha
+						l.Visible = true
+					end
+				elseif CONFIG.BoxStyle == "3D Box" then
+					if esp.box then esp.box.Visible = false end
+					if esp.boxOutline then esp.boxOutline.Visible = false end
+					hidePool(esp.corners)
+
+					local cf = root.CFrame * CFrame.new(0, esp.boundYOffset, 0)
+					local hx, hy, hz = halfSize.X, halfSize.Y, halfSize.Z
+					local corners = {
+						Vector3.new(-hx,  hy, -hz), Vector3.new( hx,  hy, -hz),
+						Vector3.new( hx,  hy,  hz), Vector3.new(-hx,  hy,  hz),
+						Vector3.new(-hx, -hy, -hz), Vector3.new( hx, -hy, -hz),
+						Vector3.new( hx, -hy,  hz), Vector3.new(-hx, -hy,  hz)
+					}
+					local pts = {}
+					for i = 1, 8 do
+						pts[i] = Camera:WorldToViewportPoint((cf * CFrame.new(corners[i])).Position)
+					end
+					for i = 1, 12 do
+						local e = BOX3D_EDGES[i]
+						local a, b = pts[e[1]], pts[e[2]]
+						local l = getPoolLine(esp.box3d, i)
+						if a.Z > 0 and b.Z > 0 then
+							l.From = Vector2.new(a.X, a.Y)
+							l.To = Vector2.new(b.X, b.Y)
+							l.Color = color
+							l.Thickness = CONFIG.LineThickness
+							l.Transparency = alpha
+							l.Visible = true
+						else
+							l.Visible = false
+						end
+					end
+				end
+			else
+				if esp.box then esp.box.Visible = false end
+				if esp.boxOutline then esp.boxOutline.Visible = false end
+				hidePool(esp.corners)
+				hidePool(esp.box3d)
+			end
+
+			if CONFIG.Health and hum then
+				local targetHp = math.clamp(hum.Health / math.max(hum.MaxHealth, 1), 0, 1)
+				esp.smoothHp = esp.smoothHp + (targetHp - esp.smoothHp) * 0.25
+				local fillH = math.max((boxHeight - 2) * esp.smoothHp, 1)
+
+				local hpBg = getDrawing(esp, "healthBg", "Square", { Filled = true, Color = Color3.new(0, 0, 0) })
+				hpBg.Size = Vector2.new(4, boxHeight)
+				hpBg.Position = Vector2.new(boxPos.X - 6, boxPos.Y)
+				hpBg.Transparency = alpha * 0.85
+				hpBg.Visible = true
+
+				local hpFill = getDrawing(esp, "healthFill", "Square", { Filled = true })
+				hpFill.Size = Vector2.new(2, fillH)
+				hpFill.Position = Vector2.new(boxPos.X - 5, boxPos.Y + (boxHeight - 1) - fillH)
+				hpFill.Color = Color3.fromHSV(esp.smoothHp * 0.33, 0.9, 1)
+				hpFill.Transparency = alpha
+				hpFill.Visible = true
+			else
+				if esp.healthBg then esp.healthBg.Visible = false end
+				if esp.healthFill then esp.healthFill.Visible = false end
+			end
+
+			if CONFIG.Tracers then
+				local tr = getDrawing(esp, "tracer", "Line")
+				tr.From = tracerOrigin
+				tr.To = Vector2.new(rootPos.X, botScreen.Y)
+				tr.Color = color
+				tr.Thickness = CONFIG.LineThickness
+				tr.Transparency = alpha
+				tr.Visible = true
+			elseif esp.tracer then
+				esp.tracer.Visible = false
+			end
+
+			if CONFIG.LookTracers and head then
+				local headCenter = Camera:WorldToViewportPoint(head.Position)
+				local lookEnd, lookOn = Camera:WorldToViewportPoint(head.Position + head.CFrame.LookVector * 8)
+				if lookOn and lookEnd.Z > 0 then
+					local lt = getDrawing(esp, "lookTracer", "Line", { Thickness = 1.5 })
+					lt.From = Vector2.new(headCenter.X, headCenter.Y)
+					lt.To = Vector2.new(lookEnd.X, lookEnd.Y)
+					lt.Color = color
+					lt.Transparency = alpha * 0.75
+					lt.Visible = true
+				elseif esp.lookTracer then
+					esp.lookTracer.Visible = false
+				end
+			elseif esp.lookTracer then
+				esp.lookTracer.Visible = false
+			end
+
+			if CONFIG.ProximityLine and isNear then
+				local pl = getDrawing(esp, "proxLine", "Line", { Thickness = 2 })
+				pl.From = Vector2.new(viewportSize.X / 2, viewportSize.Y / 2)
+				pl.To = Vector2.new(rootPos.X, rootPos.Y)
+				pl.Color = CONFIG.NearColor
+				pl.Transparency = 0.85
+				pl.Visible = true
+			elseif esp.proxLine then
+				esp.proxLine.Visible = false
+			end
+
+			if CONFIG.Skeleton then
+				local bones = cache.Bones
+				for i = 1, #bones do
+					local pair = bones[i]
+					local line = getPoolLine(esp.lines, i)
+					if pair[1].Parent and pair[2].Parent then
+						local pA, onA = Camera:WorldToViewportPoint(pair[1].Position)
+						local pB, onB = Camera:WorldToViewportPoint(pair[2].Position)
+						if onA and onB and pA.Z > 0 and pB.Z > 0 then
+							line.From = Vector2.new(pA.X, pA.Y)
+							line.To = Vector2.new(pB.X, pB.Y)
+							line.Color = color
+							line.Thickness = CONFIG.LineThickness
+							line.Transparency = alpha
+							line.Visible = true
+						else
+							line.Visible = false
+						end
+					else
+						line.Visible = false
+					end
+				end
+				for i = #bones + 1, #esp.lines do
+					esp.lines[i].Visible = false
+				end
+			elseif next(esp.lines) then
+				hidePool(esp.lines)
+			end
+
+			if CONFIG.HeadCircle and head then
+				local sh, vH = Camera:WorldToViewportPoint(head.Position)
+				if vH and sh.Z > 0 then
+					local hc = getDrawing(esp, "headCircle", "Circle", { Thickness = 1.5, Filled = false })
+					hc.Radius = math.clamp(1000 / dist, 3, 22)
+					hc.Position = Vector2.new(sh.X, sh.Y)
+					hc.Color = color
+					hc.Transparency = alpha
+					hc.Visible = true
+				elseif esp.headCircle then
+					esp.headCircle.Visible = false
+				end
+			elseif esp.headCircle then
+				esp.headCircle.Visible = false
+			end
+
+			if ActiveTags.Names or ActiveTags.Health or ActiveTags.Distance or ActiveTags.Tool then
+				local parts = {}
+				if ActiveTags.Names then table.insert(parts, player.DisplayName or player.Name) end
+				if ActiveTags.Health and hum then table.insert(parts, string.format("[%dHP]", math.floor(hum.Health))) end
+				if ActiveTags.Distance then table.insert(parts, string.format("[%dm]", math.floor(dist))) end
+				local textStr = table.concat(parts, " ")
+				if ActiveTags.Tool then
+					local tool = char:FindFirstChildOfClass("Tool")
+					if tool then
+						textStr = textStr ~= "" and (textStr .. "\n[" .. tool.Name .. "]") or ("[" .. tool.Name .. "]")
+					end
+				end
+				if textStr ~= "" then
+					local nt = getDrawing(esp, "nameText", "Text", { Center = true, Outline = true })
+					nt.Position = Vector2.new(boxPos.X + boxWidth / 2, boxPos.Y - 18)
+					nt.Text = textStr
+					nt.Size = CONFIG.NameSize
+					nt.Color = color
+					nt.Transparency = math.max(alpha, 0.85)
+					nt.Visible = true
+				elseif esp.nameText then
+					esp.nameText.Visible = false
+				end
+			elseif esp.nameText then
+				esp.nameText.Visible = false
+			end
+		end
+	end)
+
+	local function GetPlayerNames()
+		local list = { "None" }
+		for _, p in ipairs(Players:GetPlayers()) do
+			if p ~= LocalPlayer then table.insert(list, p.Name) end
+		end
+		return list
+	end
+
+	for _, p in ipairs(Players:GetPlayers()) do
+		if p ~= LocalPlayer then
+			createESP(p)
+			updateCache(p)
+			TrackConn(p.CharacterAdded:Connect(function() task.wait(0.1) updateCache(p) end))
+		end
+	end
+
+	TrackConn(Players.PlayerAdded:Connect(function(p)
+		if p ~= LocalPlayer then
+			createESP(p)
+			TrackConn(p.CharacterAdded:Connect(function() task.wait(0.1) updateCache(p) end))
+			if TargetDropdown then TargetDropdown:SetOptions(GetPlayerNames()) end
+			if Console then Console:Log(p.Name .. " joined the server.") end
+		end
+	end))
+
+	TrackConn(Players.PlayerRemoving:Connect(function(p)
+		removeESP(p)
+		if SpectateTarget == p then
+			SpectateTarget = nil
+			if TargetDropdown then TargetDropdown:SetValue("None", false) end
+		end
+		if TargetDropdown then TargetDropdown:SetOptions(GetPlayerNames()) end
+		if Console then Console:Warn(p.Name .. " left the server.") end
+	end))
+
+	Win = Onyx.Window({
+		Title = "7RQXY Universal",
+		Subtitle = "ONYX V3",
+		Size = UDim2.fromOffset(455, 630),
+		ToggleKey = "Disabled"
+	})
+	Win:SetActiveLED(CONFIG.Enabled)
+	InjectTitleLogo(Win)
+
+	local function ToggleMenu()
+		if not Win or not Win.Instance or not Win.Instance.Parent then return end
+		Win.Instance.Visible = not Win.Instance.Visible
+		if Win.Instance.Visible then
+			Win:SetActiveLED(CONFIG.Enabled)
+		else
+			Onyx.CloseAllLayers()
+		end
+	end
+
+	do
+		FloatPill = Instance.new("Frame", RootGui)
+		FloatPill.Name = "7rqxyFloatBtn"
+		FloatPill.Size = UDim2.fromOffset(122, 48)
+		FloatPill.Position = UDim2.new(0, 18, 0.5, -24)
+		FloatPill.BackgroundTransparency = 1
+		FloatPill.Visible = CONFIG.ShowFloatBtn
+		FloatPill.ZIndex = 400
+
+		local halo = Instance.new("Frame", FloatPill)
+		halo.AnchorPoint = Vector2.new(0.5, 0.5)
+		halo.Position = UDim2.fromScale(0.5, 0.5)
+		halo.Size = UDim2.new(1, 8, 1, 8)
+		halo.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+		halo.BackgroundTransparency = 0.86
+		halo.BorderSizePixel = 0
+		halo.ZIndex = 400
+		Instance.new("UICorner", halo).CornerRadius = UDim.new(1, 0)
+
+		local pillBtn = Instance.new("TextButton", FloatPill)
+		pillBtn.Size = UDim2.fromScale(1, 1)
+		pillBtn.BackgroundColor3 = Color3.new(1, 1, 1)
+		pillBtn.BorderSizePixel = 0
+		pillBtn.Text = ""
+		pillBtn.AutoButtonColor = false
+		pillBtn.ZIndex = 401
+		Instance.new("UICorner", pillBtn).CornerRadius = UDim.new(1, 0)
+
+		local fGrad = Instance.new("UIGradient", pillBtn)
+		fGrad.Rotation = 135
+		fGrad.Color = ColorSequence.new(Color3.fromRGB(34, 37, 47), Color3.fromRGB(16, 18, 24))
+
+		local fStroke = Instance.new("UIStroke", pillBtn)
+		fStroke.Color = Color3.fromRGB(235, 240, 255)
+		fStroke.Thickness = 1.4
+		fStroke.Transparency = 0.55
+
+		local alienIcon = CreateAlienLogo(pillBtn, 28, Color3.fromRGB(28, 31, 40), true)
+		alienIcon.AnchorPoint = Vector2.new(0, 0.5)
+		alienIcon.Position = UDim2.new(0, 12, 0.5, 0)
+
+		local brandLbl = Instance.new("TextLabel", pillBtn)
+		brandLbl.Position = UDim2.fromOffset(48, 8)
+		brandLbl.Size = UDim2.fromOffset(64, 16)
+		brandLbl.BackgroundTransparency = 1
+		brandLbl.Text = "7RQXY"
+		brandLbl.FontFace = Onyx.Fonts.Bold
+		brandLbl.TextSize = 12
+		brandLbl.TextColor3 = Onyx.Theme.Text
+		brandLbl.TextXAlignment = Enum.TextXAlignment.Left
+		brandLbl.ZIndex = 402
+
+		FloatDot = Instance.new("Frame", pillBtn)
+		FloatDot.Size = UDim2.fromOffset(7, 7)
+		FloatDot.Position = UDim2.fromOffset(48, 29)
+		FloatDot.BackgroundColor3 = CONFIG.Enabled and Onyx.Theme.Success or Onyx.Theme.Danger
+		FloatDot.BorderSizePixel = 0
+		FloatDot.ZIndex = 402
+		Instance.new("UICorner", FloatDot).CornerRadius = UDim.new(1, 0)
+
+		FloatSub = Instance.new("TextLabel", pillBtn)
+		FloatSub.Position = UDim2.fromOffset(59, 25)
+		FloatSub.Size = UDim2.fromOffset(56, 14)
+		FloatSub.BackgroundTransparency = 1
+		FloatSub.Text = CONFIG.Enabled and "ACTIVE" or "PAUSED"
+		FloatSub.FontFace = Onyx.Fonts.Bold
+		FloatSub.TextSize = 9
+		FloatSub.TextColor3 = CONFIG.Enabled and Onyx.Theme.Success or Onyx.Theme.TextDim
+		FloatSub.TextXAlignment = Enum.TextXAlignment.Left
+		FloatSub.ZIndex = 402
+
+		task.spawn(function()
+			while not Unloaded and FloatPill and FloatPill.Parent do
+				TweenService:Create(halo, TweenInfo.new(1.2, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut), {
+					BackgroundTransparency = 0.80,
+					Size = UDim2.new(1, 12, 1, 12)
+				}):Play()
+				task.wait(1.2)
+				if Unloaded or not FloatPill.Parent then break end
+				TweenService:Create(halo, TweenInfo.new(1.2, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut), {
+					BackgroundTransparency = 0.92,
+					Size = UDim2.new(1, 6, 1, 6)
+				}):Play()
+				task.wait(1.2)
+			end
+		end)
+
+		pillBtn.MouseEnter:Connect(function()
+			TweenService:Create(fStroke, TweenInfo.new(0.15), { Color = Color3.fromRGB(255, 255, 255), Transparency = 0.2 }):Play()
+		end)
+		pillBtn.MouseLeave:Connect(function()
+			TweenService:Create(fStroke, TweenInfo.new(0.15), { Color = Color3.fromRGB(235, 240, 255), Transparency = 0.55 }):Play()
+		end)
+
+		local dragging, moved, dStart, sPos = false, false, nil, nil
+		TrackConn(pillBtn.InputBegan:Connect(function(input)
+			if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+				dragging = true
+				moved = false
+				dStart = Vector2.new(input.Position.X, input.Position.Y)
+				sPos = Vector2.new(FloatPill.AbsolutePosition.X, FloatPill.AbsolutePosition.Y)
+			end
+		end))
+		TrackConn(UserInputService.InputChanged:Connect(function(input)
+			if not dragging then return end
+			if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+				local delta = Vector2.new(input.Position.X, input.Position.Y) - dStart
+				if delta.Magnitude > 5 then
+					moved = true
+					local vs = Camera and Camera.ViewportSize or Vector2.new(1920, 1080)
+					FloatPill.Position = UDim2.fromOffset(
+						math.clamp(sPos.X + delta.X, 6, math.max(6, vs.X - 128)),
+						math.clamp(sPos.Y + delta.Y, 6, math.max(6, vs.Y - 54))
+					)
+				end
+			end
+		end))
+		TrackConn(UserInputService.InputEnded:Connect(function(input)
+			if dragging and (input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch) then
+				dragging = false
+			end
+		end))
+		pillBtn.Activated:Connect(function()
+			if not moved then ToggleMenu() end
+		end)
+	end
+
+	local TabVisuals = Win:Tab("Visuals")
+	local TabTarget = Win:Tab("Target")
+	local TabMove = Win:Tab("Move")
+	local TabMisc = Win:Tab("Misc")
+
+	local Telemetry, StatHP, StatDist, StatTool, StatTeam, StatWL
+
+	local function UnloadScript()
+		Unloaded = true
+		RunService:UnbindFromRenderStep("7rqxyVision_Main")
+		for _, c in ipairs(Connections) do pcall(function() c:Disconnect() end) end
+		for _, p in ipairs(Players:GetPlayers()) do removeESP(p) end
+		restoreLPCollision()
+		if CONFIG.FlyEnabled then setFlightState(false) end
+		if CONFIG.Freecam then setFreecamState(false) end
+		if CONFIG.Fullbright then applyFullbright(false) end
+		if Camera then
+			Camera.FieldOfView = OriginalFOV
+			Camera.CameraType = Enum.CameraType.Custom
+			if LocalPlayer.Character and LocalPlayer.Character:FindFirstChildOfClass("Humanoid") then
+				Camera.CameraSubject = LocalPlayer.Character:FindFirstChildOfClass("Humanoid")
+			end
+		end
+		if LocalPlayer.Character and LocalPlayer.Character:FindFirstChildOfClass("Humanoid") then
+			LocalPlayer.Character:FindFirstChildOfClass("Humanoid").WalkSpeed = 16
+		end
+		if HighlightFolder then HighlightFolder:Destroy() end
+		if RootGui then RootGui:Destroy() end
+	end
+
+	do
+		Telemetry = TabVisuals:Telemetry({ Text = "Initializing telemetry..." })
+
+		local CardMaster = TabVisuals:Card({ Title = "Master Controls" })
+		CardMaster:Switch({
+			Label = "Enable ESP Master",
+			Value = CONFIG.Enabled,
+			OnChanged = function(v)
+				CONFIG.Enabled = v
+				Win:SetActiveLED(v)
+				if FloatDot then FloatDot.BackgroundColor3 = v and Onyx.Theme.Success or Onyx.Theme.Danger end
+				if FloatSub then
+					FloatSub.Text = v and "ACTIVE" or "PAUSED"
+					FloatSub.TextColor3 = v and Onyx.Theme.Success or Onyx.Theme.TextDim
+				end
+				SaveConfig()
+			end
+		})
+		CardMaster:Switch({
+			Label = "Team Check (RIVALS + Universal)",
+			Value = CONFIG.TeamCheck,
+			OnChanged = function(v) CONFIG.TeamCheck = v SaveConfig() end
+		})
+		CardMaster:Switch({
+			Label = "Use Team Colors",
+			Value = CONFIG.UseTeamColors,
+			OnChanged = function(v) CONFIG.UseTeamColors = v SaveConfig() end
+		})
+		CardMaster:Switch({
+			Label = "Visibility Raycast Check",
+			Value = CONFIG.VisCheck,
+			OnChanged = function(v) CONFIG.VisCheck = v SaveConfig() end
+		})
+		CardMaster:Switch({
+			Label = "Distance Opacity Fade",
+			Value = CONFIG.DistanceFade,
+			OnChanged = function(v) CONFIG.DistanceFade = v SaveConfig() end
+		})
+
+		local CardElements = TabVisuals:Card({ Title = "ESP Elements" })
+		CardElements:Switch({
+			Label = "Chams Highlight",
+			Value = CONFIG.Chams,
+			OnChanged = function(v) CONFIG.Chams = v SaveConfig() end
+		})
+		CardElements:Switch({
+			Label = "Dynamic Bounding Box",
+			Value = CONFIG.BoxESP,
+			OnChanged = function(v) CONFIG.BoxESP = v SaveConfig() end
+		})
+		CardElements:ModeSelector({
+			Label = "Box Style",
+			Options = { "2D Full", "Corner", "3D Box" },
+			Value = CONFIG.BoxStyle,
+			OnChanged = function(mode) CONFIG.BoxStyle = mode SaveConfig() end
+		})
+		CardElements:Switch({
+			Label = "2D Box Outline",
+			Value = CONFIG.BoxOutline,
+			OnChanged = function(v) CONFIG.BoxOutline = v SaveConfig() end
+		})
+		CardElements:Switch({
+			Label = "Skeleton Bones",
+			Value = CONFIG.Skeleton,
+			OnChanged = function(v) CONFIG.Skeleton = v SaveConfig() end
+		})
+		CardElements:Switch({
+			Label = "Head Circle",
+			Value = CONFIG.HeadCircle,
+			OnChanged = function(v) CONFIG.HeadCircle = v SaveConfig() end
+		})
+		CardElements:Switch({
+			Label = "Smooth Health Bar",
+			Value = CONFIG.Health,
+			OnChanged = function(v) CONFIG.Health = v SaveConfig() end
+		})
+		CardElements:MultiSelect({
+			Label = "Info Labels",
+			Options = { "Names", "Health", "Distance", "Tool" },
+			Values = CONFIG.InfoTags,
+			OnChanged = function(list)
+				CONFIG.InfoTags = list
+				rebuildTagMap()
+				SaveConfig()
+			end
+		})
+
+		local CardTracers = TabVisuals:Card({ Title = "Tracers & Alerts" })
+		CardTracers:Switch({
+			Label = "Snapline Tracers",
+			Value = CONFIG.Tracers,
+			OnChanged = function(v) CONFIG.Tracers = v SaveConfig() end
+		})
+		CardTracers:Select({
+			Label = "Tracer Origin",
+			Options = { "Bottom", "Center", "Mouse" },
+			Value = CONFIG.TracerOrigin,
+			OnChanged = function(v) CONFIG.TracerOrigin = v SaveConfig() end
+		})
+		CardTracers:Switch({
+			Label = "Look Direction Tracers",
+			Value = CONFIG.LookTracers,
+			OnChanged = function(v) CONFIG.LookTracers = v SaveConfig() end
+		})
+		CardTracers:Switch({
+			Label = "Proximity Alert Line",
+			Value = CONFIG.ProximityLine,
+			OnChanged = function(v) CONFIG.ProximityLine = v SaveConfig() end
+		})
+
+		local CardStyle = TabVisuals:Card({ Title = "Style & Limits" })
+		CardStyle:Slider({
+			Label = "Max Distance",
+			Min = 100, Max = 3000, Step = 50, Suffix = "m",
+			Value = CONFIG.MaxDistance,
+			OnChanged = function(v) CONFIG.MaxDistance = v SaveConfig() end
+		})
+		CardStyle:Slider({
+			Label = "Proximity Radius",
+			Min = 15, Max = 200, Step = 5, Suffix = "m",
+			Value = CONFIG.NearDistance,
+			OnChanged = function(v) CONFIG.NearDistance = v SaveConfig() end
+		})
+		CardStyle:Slider({
+			Label = "Line Thickness",
+			Min = 1, Max = 4, Step = 0.5, Suffix = "px",
+			Value = CONFIG.LineThickness,
+			OnChanged = function(v) CONFIG.LineThickness = v SaveConfig() end
+		})
+		CardStyle:Slider({
+			Label = "Label Text Size",
+			Min = 10, Max = 22, Step = 1, Suffix = "pt",
+			Value = CONFIG.NameSize,
+			OnChanged = function(v) CONFIG.NameSize = v SaveConfig() end
+		})
+		CardStyle:ColorPicker({
+			Label = "Primary ESP Color",
+			Value = CONFIG.BaseColor,
+			OnChanged = function(c) CONFIG.BaseColor = c SaveConfig() end
+		})
+		CardStyle:ColorPicker({
+			Label = "Teammate Color",
+			Value = CONFIG.TeamColor,
+			OnChanged = function(c) CONFIG.TeamColor = c SaveConfig() end
+		})
+		CardStyle:ColorPicker({
+			Label = "Visible Target Color",
+			Value = CONFIG.VisColor,
+			OnChanged = function(c) CONFIG.VisColor = c SaveConfig() end
+		})
+		CardStyle:ColorPicker({
+			Label = "Proximity Warning Color",
+			Value = CONFIG.NearColor,
+			OnChanged = function(c) CONFIG.NearColor = c SaveConfig() end
+		})
+	end
+
+	do
+		local function CycleTarget(dir)
+			local list = {}
+			for _, p in ipairs(Players:GetPlayers()) do
+				if p ~= LocalPlayer then table.insert(list, p) end
+			end
+			if #list == 0 then
+				Onyx.Notify({ Title = "Target", Text = "No other players in server.", Type = "Warning", Duration = 2 })
+				return
+			end
+			local curIdx = table.find(list, SpectateTarget) or 0
+			local nextIdx = ((curIdx - 1 + dir) % #list) + 1
+			SpectateTarget = list[nextIdx]
+			TargetDropdown:SetValue(SpectateTarget.Name, false)
+		end
+
+		local CardTarget = TabTarget:Card({ Title = "Target Selection" })
+		TargetDropdown = CardTarget:Select({
+			Label = "Select Player (Auto-Syncs)",
+			Options = GetPlayerNames(),
+			Value = "None",
+			OnChanged = function(val)
+				SpectateTarget = (val ~= "None") and Players:FindFirstChild(val) or nil
+			end
+		})
+
+		local CycleRow = CardTarget:Row({ Gap = 8 })
+		CycleRow:Button({
+			Text = "< PREV PLAYER",
+			Size = UDim2.new(0.5, -4, 0, 32),
+			OnClick = function() CycleTarget(-1) end
+		})
+		CycleRow:Button({
+			Text = "NEXT PLAYER >",
+			Size = UDim2.new(0.5, -4, 0, 32),
+			OnClick = function() CycleTarget(1) end
+		})
+
+		CardTarget:Button({
+			Text = "TOGGLE WHITELIST FOR TARGET",
+			OnClick = function()
+				if not SpectateTarget then
+					Onyx.Notify({ Title = "Whitelist", Text = "Select a player first.", Type = "Warning", Duration = 2 })
+					return
+				end
+				local name = SpectateTarget.Name
+				CONFIG.Whitelist[name] = not CONFIG.Whitelist[name] and true or nil
+				SaveConfig()
+				local state = CONFIG.Whitelist[name] and "whitelisted (hidden)" or "removed from whitelist"
+				Onyx.Notify({ Title = "Whitelist", Text = name .. " " .. state, Type = "Success", Duration = 2.2 })
+				if Console then Console:Log(name .. " " .. state) end
+			end
+		})
+
+		local CardInspector = TabTarget:Card({ Title = "Live Target Inspector" })
+		StatHP = CardInspector:StatRow({ Label = "HEALTH", Value = "N/A" })
+		StatDist = CardInspector:StatRow({ Label = "DISTANCE", Value = "N/A" })
+		StatTool = CardInspector:StatRow({ Label = "EQUIPPED", Value = "None" })
+		StatTeam = CardInspector:StatRow({ Label = "RELATION", Value = "N/A" })
+		StatWL = CardInspector:StatRow({ Label = "WHITELISTED", Value = "No" })
+
+		local CardTargetActions = TabTarget:Card({ Title = "Target Actions" })
+		CardTargetActions:Switch({
+			Label = "Spectate Target",
+			Value = false,
+			OnChanged = function(v) CONFIG.Spectating = v end
+		})
+		CardTargetActions:Button({
+			Text = "TELEPORT TO TARGET",
+			Accent = true,
+			OnClick = function()
+				local tRoot = SpectateTarget and SpectateTarget.Character and SpectateTarget.Character:FindFirstChild("HumanoidRootPart")
+				local lpRoot = LocalPlayer.Character and LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+				if tRoot and lpRoot then
+					lpRoot.CFrame = tRoot.CFrame * CFrame.new(0, 0, 3)
+					Onyx.Notify({ Title = "Teleport", Text = "Teleported to " .. SpectateTarget.Name, Type = "Success", Duration = 2.5 })
+					if Console then Console:Success("Teleported to " .. SpectateTarget.Name) end
+				else
+					Onyx.Notify({ Title = "Teleport", Text = "Invalid or missing target.", Type = "Warning", Duration = 2.5 })
+				end
+			end
+		})
+	end
+
+	do
+		local CardMove = TabMove:Card({ Title = "Character Movement" })
+		local NoclipSwitch = CardMove:Switch({
+			Label = "Enable Noclip",
+			Value = CONFIG.Noclip,
+			OnChanged = function(v)
+				CONFIG.Noclip = v
+				if not v then restoreLPCollision() end
+				SaveConfig()
+			end
+		})
+		CardMove:Keybind({
+			Label = "Noclip Hotkey",
+			Value = CONFIG.NoclipKey,
+			OnChanged = function(k) CONFIG.NoclipKey = k SaveConfig() end,
+			OnPressed = function()
+				local nextVal = not CONFIG.Noclip
+				NoclipSwitch:SetValue(nextVal, true)
+				Onyx.Notify({ Title = "Noclip", Text = nextVal and "Enabled" or "Disabled", Type = "Success", Duration = 1.5 })
+			end
+		})
+		CardMove:Switch({
+			Label = "Infinite Jump",
+			Value = CONFIG.InfJump,
+			OnChanged = function(v) CONFIG.InfJump = v SaveConfig() end
+		})
+
+		local CardFly = TabMove:Card({ Title = "Flight & Speed" })
+		local FlySwitch = CardFly:Switch({
+			Label = "Flight (WASD + Space/Ctrl + Shift)",
+			Value = false,
+			OnChanged = function(v) setFlightState(v) end
+		})
+		CardFly:Keybind({
+			Label = "Flight Hotkey",
+			Value = CONFIG.FlyKey,
+			OnChanged = function(k) CONFIG.FlyKey = k SaveConfig() end,
+			OnPressed = function()
+				local nextVal = not CONFIG.FlyEnabled
+				FlySwitch:SetValue(nextVal, true)
+				Onyx.Notify({ Title = "Flight", Text = nextVal and "Enabled" or "Disabled", Type = "Success", Duration = 1.5 })
+			end
+		})
+		CardFly:Slider({
+			Label = "Fly Speed",
+			Min = 20, Max = 200, Step = 5,
+			Value = CONFIG.FlySpeed,
+			OnChanged = function(v) CONFIG.FlySpeed = v SaveConfig() end
+		})
+		CardFly:Switch({
+			Label = "Override WalkSpeed",
+			Value = CONFIG.SpeedEnabled,
+			OnChanged = function(v)
+				CONFIG.SpeedEnabled = v
+				if not v and LocalPlayer.Character and LocalPlayer.Character:FindFirstChildOfClass("Humanoid") then
+					LocalPlayer.Character:FindFirstChildOfClass("Humanoid").WalkSpeed = 16
+				end
+				SaveConfig()
+			end
+		})
+		CardFly:Slider({
+			Label = "WalkSpeed Value",
+			Min = 16, Max = 150, Step = 1,
+			Value = CONFIG.WalkSpeed,
+			OnChanged = function(v) CONFIG.WalkSpeed = v SaveConfig() end
+		})
+
+		local CardFreecam = TabMove:Card({ Title = "Freecam (Scout Mode)" })
+		local FreecamSwitch = CardFreecam:Switch({
+			Label = "Enable Freecam (Hold RMB to Look)",
+			Value = false,
+			OnChanged = function(v) setFreecamState(v) end
+		})
+		CardFreecam:Keybind({
+			Label = "Freecam Hotkey",
+			Value = CONFIG.FreecamKey,
+			OnChanged = function(k) CONFIG.FreecamKey = k SaveConfig() end,
+			OnPressed = function()
+				local nextVal = not CONFIG.Freecam
+				FreecamSwitch:SetValue(nextVal, true)
+				Onyx.Notify({ Title = "Freecam", Text = nextVal and "Enabled" or "Disabled", Type = "Success", Duration = 1.5 })
+			end
+		})
+		CardFreecam:Slider({
+			Label = "Freecam Speed",
+			Min = 15, Max = 200, Step = 5,
+			Value = CONFIG.FreecamSpeed,
+			OnChanged = function(v) CONFIG.FreecamSpeed = v SaveConfig() end
+		})
+	end
+
+	do
+		local function ServerHop()
+			if Console then Console:Log("Searching for an open server...") end
+			Onyx.Notify({ Title = "Server Hop", Text = "Searching for a new server...", Duration = 2 })
+			task.spawn(function()
+				local url = string.format("https://games.roblox.com/v1/games/%d/servers/Public?sortOrder=Asc&limit=100", game.PlaceId)
+				local ok, raw = pcall(HttpGet, url)
+				if not ok or type(raw) ~= "string" then
+					Onyx.Notify({ Title = "Server Hop", Text = "Failed to fetch server list.", Type = "Danger", Duration = 3 })
+					return
+				end
+				local decOk, data = pcall(HttpService.JSONDecode, HttpService, raw)
+				if not decOk or type(data) ~= "table" or type(data.data) ~= "table" then
+					Onyx.Notify({ Title = "Server Hop", Text = "Invalid server response.", Type = "Danger", Duration = 3 })
+					return
+				end
+				local candidates = {}
+				for _, srv in ipairs(data.data) do
+					if type(srv) == "table" and srv.id and srv.id ~= game.JobId and (srv.playing or 0) < (srv.maxPlayers or 0) and (srv.playing or 0) > 0 then
+						table.insert(candidates, srv.id)
+					end
+				end
+				if #candidates == 0 then
+					Onyx.Notify({ Title = "Server Hop", Text = "No open servers found.", Type = "Warning", Duration = 3 })
+					return
+				end
+				local chosen = candidates[math.random(1, #candidates)]
+				Onyx.Notify({ Title = "Server Hop", Text = "Joining new server...", Type = "Success", Duration = 2.5 })
+				local tpOk, tpErr = pcall(function()
+					TeleportService:TeleportToPlaceInstance(game.PlaceId, chosen, LocalPlayer)
+				end)
+				if not tpOk then
+					Onyx.Notify({ Title = "Server Hop", Text = "Teleport failed: " .. tostring(tpErr), Type = "Danger", Duration = 3 })
+				end
+			end)
+		end
+
+		local CardInterface = TabMisc:Card({ Title = "Interface & Controls" })
+		CardInterface:Keybind({
+			Label = "Menu Toggle Hotkey",
+			Value = CONFIG.MenuKey,
+			OnChanged = function(k) CONFIG.MenuKey = k SaveConfig() end,
+			OnPressed = ToggleMenu
+		})
+		CardInterface:Switch({
+			Label = "Floating Alien Toggle",
+			Value = CONFIG.ShowFloatBtn,
+			OnChanged = function(v)
+				CONFIG.ShowFloatBtn = v
+				if FloatPill then FloatPill.Visible = v end
+				SaveConfig()
+			end
+		})
+
+		local CardWorld = TabMisc:Card({ Title = "World & Camera" })
+		CardWorld:Slider({
+			Label = "Camera FOV",
+			Min = 70, Max = 120, Step = 1, Suffix = "°",
+			Value = CONFIG.CameraFOV,
+			OnChanged = function(v)
+				CONFIG.CameraFOV = v
+				if Camera then Camera.FieldOfView = v end
+				SaveConfig()
+			end
+		})
+		CardWorld:Switch({
+			Label = "Fullbright / No Fog",
+			Value = CONFIG.Fullbright,
+			OnChanged = function(v)
+				CONFIG.Fullbright = v
+				applyFullbright(v)
+				SaveConfig()
+			end
+		})
+
+		local CardLogs = TabMisc:Card({ Title = "Event Console" })
+		Console = CardLogs:LogConsole({ Height = 120 })
+		Console:Success("7rqxy Universal initialized.")
+
+		local CardUtils = TabMisc:Card({ Title = "Server & Utilities" })
+		CardUtils:Button({
+			Text = "ENABLE ANTI-AFK",
+			OnClick = function()
+				Onyx.EnableAntiAFK(false)
+				Onyx.Notify({ Title = "Anti-AFK", Text = "Anti-AFK protection active.", Type = "Success", Duration = 2.5 })
+				Console:Success("Anti-AFK enabled.")
+			end
+		})
+
+		local ServerRow = CardUtils:Row({ Gap = 8 })
+		ServerRow:Button({
+			Text = "REJOIN",
+			Size = UDim2.new(0.5, -4, 0, 34),
+			OnClick = function()
+				TeleportService:TeleportToPlaceInstance(game.PlaceId, game.JobId, LocalPlayer)
+			end
+		})
+		ServerRow:Button({
+			Text = "SERVER HOP",
+			Size = UDim2.new(0.5, -4, 0, 34),
+			OnClick = ServerHop
+		})
+
+		local CacheRow = CardUtils:Row({ Gap = 8 })
+		CacheRow:Button({
+			Text = "RESET DEFAULTS",
+			Size = UDim2.new(0.5, -4, 0, 34),
+			OnClick = function()
+				if delfile and isfile and isfile(ConfigFileName) then pcall(delfile, ConfigFileName) end
+				Onyx.Notify({ Title = "Config Reset", Text = "Saved config cleared. Re-execute to apply all defaults.", Type = "Warning", Duration = 3.5 })
+				Console:Warn("Config file deleted.")
+			end
+		})
+		CacheRow:Button({
+			Text = "FORCE UPDATE UI",
+			Size = UDim2.new(0.5, -4, 0, 34),
+			OnClick = function()
+				if delfile and isfile and isfile(ONYX_CACHE) then pcall(delfile, ONYX_CACHE) end
+				if getgenv then getgenv().Onyx = nil end
+				Onyx.Notify({ Title = "UI Cache", Text = "Cache cleared. Next launch will pull latest from GitHub.", Type = "Success", Duration = 3.5 })
+				Console:Success("Cache cleared.")
+			end
+		})
+
+		CardUtils:Button({
+			Text = "CLEAR CONSOLE",
+			OnClick = function() Console:Clear() end
+		})
+
+		local CardSystem = TabMisc:Card({ Title = "System", DangerAccent = true })
+		CardSystem:Button({
+			Text = "UNLOAD 7RQXY UNIVERSAL",
+			OnClick = UnloadScript
+		})
+	end
+
+	task.spawn(function()
+		local frames, lastFpsT, lastInspT = 0, tick(), tick()
+		while not Unloaded and RootGui and RootGui.Parent do
+			frames += 1
+			local now = tick()
+
+			if now - lastFpsT >= 1 then
+				local statusStr = string.format("%s • %d FPS • %d Players", CONFIG.Enabled and "ACTIVE" or "PAUSED", frames, #Players:GetPlayers())
+				Telemetry:SetStatus(statusStr, CONFIG.Enabled)
+				frames = 0
+				lastFpsT = now
+			end
+
+			if now - lastInspT >= 0.2 then
+				lastInspT = now
+				if SpectateTarget and SpectateTarget.Character then
+					local hum = SpectateTarget.Character:FindFirstChildOfClass("Humanoid")
+					local root = SpectateTarget.Character:FindFirstChild("HumanoidRootPart")
+					local tool = SpectateTarget.Character:FindFirstChildOfClass("Tool")
+					StatHP:SetValue(hum and string.format("%d / %d", math.floor(hum.Health), math.floor(hum.MaxHealth)) or "Dead")
+					StatDist:SetValue((root and Camera) and (math.floor((Camera.CFrame.Position - root.Position).Magnitude) .. "m") or "N/A")
+					StatTool:SetValue(tool and tool.Name or "None")
+					StatTeam:SetValue(IsTeammate(SpectateTarget, charCache[SpectateTarget]) and "Teammate" or "Enemy")
+					StatWL:SetValue(CONFIG.Whitelist[SpectateTarget.Name] and "Yes" or "No")
+				else
+					StatHP:SetValue("N/A")
+					StatDist:SetValue("N/A")
+					StatTool:SetValue("None")
+					StatTeam:SetValue("N/A")
+					StatWL:SetValue("No")
+				end
+			end
+
+			RunService.RenderStepped:Wait()
+		end
+	end)
+
+	Onyx.Notify({ Title = "7rqxy Universal", Text = "Suite Loaded.", Type = "Success", Duration = 3 })
+end
+
+-- Key System Gate
+Loader:Set(0.88, "Verifying session")
+local SavedKey = ""
+pcall(function()
+	if readfile and isfile and isfile(KeyFileName) then
+		SavedKey = readfile(KeyFileName)
+	end
+end)
+
+local keyOk = false
+if SavedKey ~= "" then
+	keyOk = VerifyKey(SavedKey)
+end
+
+if keyOk then
+	Loader:Set(1, "Ready")
+	task.wait(0.2)
+	Loader:Close()
+	LoadESP()
+else
+	Loader:Set(1, "Authentication required")
+	task.wait(0.2)
+	Loader:Close()
+
+	local AuthWin = Onyx.Window({
+		Title = "7RQXY AUTHENTICATION",
+		Subtitle = "KEY SYSTEM GATE",
+		Size = UDim2.fromOffset(380, 315),
+		ToggleKey = "Disabled"
+	})
+	InjectTitleLogo(AuthWin)
+
+	local AuthCard = AuthWin:Card({ Title = "Verify Access" })
+	AuthCard:Banner({
+		Text = "Get your key from the link below and paste it to unlock 7rqxy Universal. Key is stored locally after first use.",
+		Color = Onyx.Theme.AccentGlow
+	})
+
+	local KeyBox = AuthCard:TextInput({
+		Placeholder = "Enter access key...",
+		Default = ""
+	})
+
+	AuthCard:Button({
+		Text = "SUBMIT KEY",
+		Accent = true,
+		OnClick = function()
+			local entered = KeyBox:GetValue()
+			local ok, msg = VerifyKey(entered)
+			if ok then
+				pcall(function() if writefile then writefile(KeyFileName, entered) end end)
+				Onyx.Notify({ Title = "Authenticated", Text = "Key verified! Loading suite...", Type = "Success", Duration = 2.5 })
+				AuthWin:Destroy()
+				LoadESP()
+			else
+				Onyx.Notify({ Title = "Access Denied", Text = msg or "Invalid key entered.", Type = "Danger", Duration = 3 })
+			end
+		end
+	})
+
+	AuthCard:Button({
+		Text = "COPY KEY LINK",
+		OnClick = function()
+			if CopyToClipboard(KeyLink) then
+				Onyx.Notify({ Title = "Clipboard", Text = "Key link copied to clipboard!", Type = "Success", Duration = 2.5 })
+			else
+				Onyx.Notify({ Title = "Clipboard", Text = KeyLink, Type = "Warning", Duration = 5 })
+			end
+		end
+	})
+end
